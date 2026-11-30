@@ -1,6 +1,6 @@
 {
-  "versione": 15,
-  "aggiornato": "2026-11-27",
+  "versione": 16,
+  "aggiornato": "2026-11-30",
   "materie": {
     "matematica": {
       "nome": "Matematica",
@@ -9940,6 +9940,910 @@
               "indizio": "Compiti (non numerabile)"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "sto-macedoni",
+      "materia": "storia",
+      "titolo": "I Macedoni: Filippo II, Alessandro Magno e l'Ellenismo",
+      "fonte": "Storia 5, pag. 44-49",
+      "parole": [
+        "filippo",
+        "alessandro",
+        "macedon",
+        "ellenis",
+        "isso"
+      ],
+      "pagine": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "Filippo II e Alessandro",
+          "domande": [
+            {
+              "d": "In che anno divenne re dei Macedoni Filippo II?",
+              "r": [
+                "359 a.C.",
+                "490 a.C.",
+                "323 a.C.",
+                "79 d.C."
+              ]
+            },
+            {
+              "d": "Come si chiamava lo schieramento militare inventato da Filippo II?",
+              "r": [
+                "Falange macedone",
+                "Legione",
+                "Oplita",
+                "Satrapia"
+              ]
+            },
+            {
+              "d": "Da quante file di fanti era formata la falange macedone?",
+              "r": [
+                "16 file di 16 fanti",
+                "4 file di 4 fanti",
+                "100 file di 10 fanti",
+                "2 file di 50 fanti"
+              ]
+            },
+            {
+              "d": "Come si chiamavano le lunghe lance dei soldati della falange?",
+              "r": [
+                "Sarisse",
+                "Scudi",
+                "Falangi",
+                "Alessandrie"
+              ]
+            },
+            {
+              "d": "Che cosa conquistò Filippo II nel 338 a.C.?",
+              "r": [
+                "L'intera Grecia",
+                "L'Impero persiano",
+                "L'Egitto",
+                "L'India"
+              ]
+            },
+            {
+              "d": "Perché Filippo II non riuscì a completare il suo progetto?",
+              "r": [
+                "Morì nel 336 a.C. prima di attaccare i Persiani",
+                "Perse contro Atene",
+                "I Persiani lo sconfissero",
+                "Rinunciò alla conquista"
+              ]
+            },
+            {
+              "d": "Chi fu l'insegnante del giovane Alessandro?",
+              "r": [
+                "Aristotele",
+                "Pericle",
+                "Dario",
+                "Fidia"
+              ]
+            },
+            {
+              "d": "Quanti anni aveva Alessandro quando diventò re di Macedonia?",
+              "r": [
+                "Meno di vent'anni",
+                "Quarant'anni",
+                "Sessant'anni",
+                "Trent'anni"
+              ]
+            },
+            {
+              "d": "Fino a quale fiume si spinse Alessandro, arrivandoci nel 326 a.C.?",
+              "r": [
+                "L'Indo",
+                "Il Nilo",
+                "Il Po",
+                "Il Tevere"
+              ]
+            },
+            {
+              "d": "Che cosa significa \"Magno\" nel nome di Alessandro?",
+              "r": [
+                "Il Grande",
+                "Il Giovane",
+                "Il Coraggioso",
+                "Il Saggio"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Il desiderio di Alessandro",
+          "domande": [
+            {
+              "d": "Che tipo di Impero voleva Alessandro?",
+              "r": [
+                "Pacifico e unito, con popoli che convivono",
+                "Governato solo da Macedoni",
+                "Diviso in tante poleis",
+                "Chiuso agli stranieri"
+              ]
+            },
+            {
+              "d": "Chi nominò Alessandro come governatori?",
+              "r": [
+                "Macedoni e Greci",
+                "Solo Persiani",
+                "Solo Egiziani",
+                "Solo Fenici"
+              ]
+            },
+            {
+              "d": "Chi era Rossane?",
+              "r": [
+                "Una principessa persiana sposata da Alessandro",
+                "Una dea greca",
+                "La madre di Alessandro",
+                "Una sua generale"
+              ]
+            },
+            {
+              "d": "Perché Alessandro mise una moneta unica in tutto l'Impero?",
+              "r": [
+                "Per rendere unito l'Impero",
+                "Per pagare i Persiani",
+                "Per vincere una guerra",
+                "Per fondare Alessandria"
+              ]
+            },
+            {
+              "d": "Che cosa voleva creare Alessandro fondendo la cultura greca con quella orientale?",
+              "r": [
+                "Una civiltà universale",
+                "Una nuova polis",
+                "Un esercito",
+                "Una moneta"
+              ]
+            },
+            {
+              "d": "In che anno morì Alessandro e a quanti anni?",
+              "r": [
+                "323 a.C., a 33 anni",
+                "336 a.C., a 20 anni",
+                "326 a.C., a 40 anni",
+                "359 a.C., a 50 anni"
+              ]
+            },
+            {
+              "d": "Che cosa fece Alessandro nel suo esercito per favorire l'integrazione?",
+              "r": [
+                "Inserì soldati e comandanti persiani",
+                "Cacciò i Persiani",
+                "Usò solo Macedoni",
+                "Sciolse l'esercito"
+              ]
+            },
+            {
+              "d": "Quale organizzazione oggi ha scopi simili: pace e unione tra i popoli?",
+              "r": [
+                "L'ONU",
+                "La falange",
+                "L'ecclesìa",
+                "Il Faro"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Isso e Alessandria",
+          "domande": [
+            {
+              "d": "In che anno si combatté la battaglia di Isso tra Macedoni e Persiani?",
+              "r": [
+                "333 a.C.",
+                "490 a.C.",
+                "79 d.C.",
+                "1831"
+              ]
+            },
+            {
+              "d": "Come si chiamava il cavallo di Alessandro, raffigurato nel mosaico di Isso?",
+              "r": [
+                "Bucefalo",
+                "Pegaso",
+                "Falange",
+                "Sarissa"
+              ]
+            },
+            {
+              "d": "Contro quale re persiano combatté Alessandro a Isso?",
+              "r": [
+                "Dario III",
+                "Serse",
+                "Pericle",
+                "Filippo II"
+              ]
+            },
+            {
+              "d": "In quale città fu ritrovato il mosaico della battaglia di Isso?",
+              "r": [
+                "Pompei",
+                "Atene",
+                "Alessandria",
+                "Roma"
+              ]
+            },
+            {
+              "d": "In quale casa di Pompei fu trovato il mosaico?",
+              "r": [
+                "Nella Casa del Fauno",
+                "Nel Partenone",
+                "Nella Biblioteca",
+                "Nel Faro"
+              ]
+            },
+            {
+              "d": "Dove si trova oggi il mosaico?",
+              "r": [
+                "Al Museo Archeologico Nazionale di Napoli",
+                "Al Louvre",
+                "A Pergamo",
+                "Ad Alessandria d'Egitto"
+              ]
+            },
+            {
+              "d": "Quante tessere sono state usate per il mosaico di Isso?",
+              "r": [
+                "Più di un milione e mezzo",
+                "Circa cento",
+                "Diecimila",
+                "Tre"
+              ]
+            },
+            {
+              "d": "Quale città d'Egitto aveva una famosa biblioteca e il Faro?",
+              "r": [
+                "Alessandria d'Egitto",
+                "Pergamo",
+                "Susa",
+                "Babilonia"
+              ]
+            },
+            {
+              "d": "Che cos'era il Faro di Alessandria?",
+              "r": [
+                "Una torre luminosa alta più di 130 metri",
+                "Un tempio",
+                "Una moneta",
+                "Un tipo di nave"
+              ]
+            },
+            {
+              "d": "Quanto tempo rimase in funzione il Faro prima di essere distrutto da un terremoto?",
+              "r": [
+                "Circa 1600 anni",
+                "Circa 16 anni",
+                "Circa 160 giorni",
+                "Un solo anno"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verofalso",
+          "titolo": "Vero o falso: i Macedoni",
+          "frasi": [
+            {
+              "f": "Filippo II rafforzò anche la cavalleria, che copriva i fianchi della falange.",
+              "v": true
+            },
+            {
+              "f": "Alessandro Magno fu allievo del filosofo Aristotele.",
+              "v": true
+            },
+            {
+              "f": "Alessandro partì per conquistare l'Impero persiano nel 334 a.C.",
+              "v": true
+            },
+            {
+              "f": "Alessandro conquistò la Siria, la Terra di Canaan e l'Egitto.",
+              "v": true
+            },
+            {
+              "f": "Alessandro Magno visse più di 80 anni.",
+              "v": false
+            },
+            {
+              "f": "Alessandro volle che i matrimoni tra Macedoni e popoli conquistati fossero vietati.",
+              "v": false
+            },
+            {
+              "f": "L'ONU è stata creata alla fine della Seconda guerra mondiale per mantenere la pace.",
+              "v": true
+            },
+            {
+              "f": "L'Italia è entrata nell'ONU nel 1955.",
+              "v": true
+            },
+            {
+              "f": "Il mosaico della battaglia di Isso fu realizzato nel 1831.",
+              "v": false
+            },
+            {
+              "f": "A Isso Dario è raffigurato su un carro mentre il cocchiere cerca di allontanarlo dalla battaglia.",
+              "v": true
+            },
+            {
+              "f": "L'Ellenismo è la fine della democrazia in Grecia soltanto.",
+              "v": false
+            },
+            {
+              "f": "La Nike di Samotracia è oggi conservata al Museo del Louvre di Parigi.",
+              "v": true
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Completa: Ellenismo",
+          "frasi": [
+            {
+              "f": "Dopo la morte di Alessandro l'Impero fu diviso in quattro regni, detti ___.",
+              "r": [
+                "ellenistici",
+                "persiani",
+                "macedoni"
+              ]
+            },
+            {
+              "f": "Il termine ellenistico deriva dalla parola greca Hèllenes, con cui i Greci definivano ___.",
+              "r": [
+                "se stessi",
+                "i Persiani",
+                "gli dei"
+              ]
+            },
+            {
+              "f": "Il periodo in cui la cultura greca si diffuse e si fuse con quella orientale si chiama ___.",
+              "r": [
+                "Ellenismo",
+                "Democrazia",
+                "Tirannide"
+              ]
+            },
+            {
+              "f": "Tra i regni ellenistici c'erano Pergamo, Siria, Egitto e ___.",
+              "r": [
+                "Macedonia",
+                "Atene",
+                "Sparta"
+              ]
+            },
+            {
+              "f": "Nel mondo ellenistico ovunque si parlava il ___.",
+              "r": [
+                "greco",
+                "persiano",
+                "latino"
+              ]
+            },
+            {
+              "f": "Nelle scuole di Alessandro si studiavano musica, ginnastica, grammatica, religione, filosofia e ___.",
+              "r": [
+                "politica",
+                "navigazione",
+                "cucina"
+              ]
+            },
+            {
+              "f": "Le città fondate da Alessandro si chiamavano spesso ___.",
+              "r": [
+                "Alessandria",
+                "Pergamo",
+                "Maratona"
+              ]
+            },
+            {
+              "f": "Nel mondo ellenistico ci furono grandi progressi in matematica e ___.",
+              "r": [
+                "astronomia",
+                "pesca",
+                "caccia"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "ordina",
+          "titolo": "La linea del tempo dei Macedoni",
+          "istruzione": "Metti gli eventi in ordine, dal più antico al più recente.",
+          "elementi": [
+            "359 a.C. Filippo II diventa re",
+            "338 a.C. Filippo conquista la Grecia",
+            "336 a.C. Filippo muore, regna Alessandro",
+            "334 a.C. Alessandro parte contro i Persiani",
+            "333 a.C. Battaglia di Isso",
+            "326 a.C. Alessandro arriva al fiume Indo",
+            "323 a.C. Morte di Alessandro"
+          ]
+        },
+        {
+          "tipo": "abbina",
+          "titolo": "Chi o che cosa?",
+          "coppie": [
+            [
+              "Bucefalo",
+              "Il cavallo di Alessandro"
+            ],
+            [
+              "Aristotele",
+              "Maestro di Alessandro"
+            ],
+            [
+              "Rossane",
+              "Principessa persiana"
+            ],
+            [
+              "Dario III",
+              "Re dei Persiani"
+            ],
+            [
+              "Sarisse",
+              "Lunghe lance"
+            ],
+            [
+              "Alessandria d'Egitto",
+              "Biblioteca e Faro"
+            ],
+            [
+              "Pompei",
+              "Dove fu trovato il mosaico"
+            ],
+            [
+              "Pergamo",
+              "Capitale di un regno ellenistico"
+            ]
+          ]
+        },
+        {
+          "tipo": "memory",
+          "titolo": "Memory: date",
+          "coppie": [
+            [
+              "359 a.C.",
+              "Filippo re"
+            ],
+            [
+              "338 a.C.",
+              "Conquista Grecia"
+            ],
+            [
+              "334 a.C.",
+              "Parte Alessandro"
+            ],
+            [
+              "333 a.C.",
+              "Isso"
+            ],
+            [
+              "326 a.C.",
+              "Fiume Indo"
+            ],
+            [
+              "323 a.C.",
+              "Morte Alessandro"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ita-nome-verbi",
+      "materia": "italiano",
+      "titolo": "Ripasso: il nome e i verbi",
+      "fonte": "Grammatica 5, pag. 159 e 162 (Mi alleno)",
+      "parole": [
+        "morfologia"
+      ],
+      "pagine": [
+        159,
+        162
+      ],
+      "libro": "grammatica",
+      "giochi": [
+        {
+          "tipo": "categorie",
+          "titolo": "Il numero dei nomi",
+          "gruppi": {
+            "Invariabili": [
+              "gorilla",
+              "specie",
+              "radio",
+              "città",
+              "caffè",
+              "re"
+            ],
+            "Difettivi": [
+              "miele",
+              "forbici",
+              "latte",
+              "occhiali",
+              "pantaloni",
+              "sete"
+            ],
+            "Sovrabbondanti": [
+              "muro",
+              "ciglio",
+              "filo",
+              "braccio",
+              "dito",
+              "osso"
+            ]
+          }
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Come è fatto il nome",
+          "gruppi": {
+            "Primitivi": [
+              "libro",
+              "porta",
+              "mano",
+              "occhio",
+              "pane"
+            ],
+            "Derivati": [
+              "libreria",
+              "portiere",
+              "panettiere",
+              "occhiale"
+            ],
+            "Alterati": [
+              "libretto",
+              "porticina",
+              "manina",
+              "occhione"
+            ],
+            "Composti": [
+              "portaombrelli",
+              "capostazione",
+              "lavastoviglie",
+              "asciugamano"
+            ]
+          }
+        },
+        {
+          "tipo": "abbina",
+          "titolo": "Tipi di nomi",
+          "coppie": [
+            [
+              "Genere comune",
+              "il giornalista / la giornalista"
+            ],
+            [
+              "Genere promiscuo",
+              "l'aquila"
+            ],
+            [
+              "Genere indipendente",
+              "fratello / sorella"
+            ],
+            [
+              "Nome difettivo",
+              "forbici"
+            ],
+            [
+              "Nome invariabile",
+              "gorilla"
+            ],
+            [
+              "Nome sovrabbondante",
+              "il muro / le mura"
+            ]
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Genere e numero dei nomi",
+          "domande": [
+            {
+              "d": "\"Il giornalista, la giornalista\": di che genere è il nome?",
+              "r": [
+                "Comune",
+                "Promiscuo",
+                "Indipendente",
+                "Collettivo"
+              ]
+            },
+            {
+              "d": "\"L'aquila\" indica sia il maschio sia la femmina con una sola forma: di che genere è?",
+              "r": [
+                "Promiscuo",
+                "Comune",
+                "Indipendente",
+                "Alterato"
+              ]
+            },
+            {
+              "d": "\"Maschio\" e \"femmina\" hanno due parole diverse: di che genere sono?",
+              "r": [
+                "Indipendente",
+                "Comune",
+                "Promiscuo",
+                "Derivato"
+              ]
+            },
+            {
+              "d": "Qual è il plurale di \"esempio\"?",
+              "r": [
+                "Esempi",
+                "Esempii",
+                "Esempie",
+                "Esempio"
+              ]
+            },
+            {
+              "d": "Qual è il plurale di \"cespuglio\"?",
+              "r": [
+                "Cespugli",
+                "Cespuglii",
+                "Cespuglie",
+                "Cespuglia"
+              ]
+            },
+            {
+              "d": "Qual è il plurale di \"amica\"?",
+              "r": [
+                "Amiche",
+                "Amice",
+                "Amici",
+                "Amicie"
+              ]
+            },
+            {
+              "d": "Qual è il plurale di \"vacanza\"?",
+              "r": [
+                "Vacanze",
+                "Vacanzi",
+                "Vacance",
+                "Vacanzie"
+              ]
+            },
+            {
+              "d": "Il nome \"forbici\" esiste solo al plurale: come si chiama questo tipo di nome?",
+              "r": [
+                "Difettivo",
+                "Invariabile",
+                "Sovrabbondante",
+                "Composto"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Gli articoli indeterminati",
+          "frasi": [
+            {
+              "f": "___ albero",
+              "r": [
+                "un",
+                "uno",
+                "una"
+              ]
+            },
+            {
+              "f": "___ altalena",
+              "r": [
+                "un'",
+                "una",
+                "uno"
+              ]
+            },
+            {
+              "f": "___ zoccolo",
+              "r": [
+                "uno",
+                "un",
+                "un'"
+              ]
+            },
+            {
+              "f": "___ gnomo",
+              "r": [
+                "uno",
+                "un",
+                "una"
+              ]
+            },
+            {
+              "f": "___ orma",
+              "r": [
+                "un'",
+                "uno",
+                "un"
+              ]
+            },
+            {
+              "f": "___ elmo",
+              "r": [
+                "un",
+                "uno",
+                "un'"
+              ]
+            },
+            {
+              "f": "___ palla",
+              "r": [
+                "una",
+                "un'",
+                "uno"
+              ]
+            },
+            {
+              "f": "___ pallone",
+              "r": [
+                "un",
+                "uno",
+                "una"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "L'ausiliare giusto",
+          "frasi": [
+            {
+              "f": "Giovanni ___ imparato a leggere velocemente.",
+              "r": [
+                "ha",
+                "è"
+              ]
+            },
+            {
+              "f": "Lo spettacolo ___ finito alle undici.",
+              "r": [
+                "è",
+                "ha"
+              ]
+            },
+            {
+              "f": "Anita ___ finito di leggere il libro.",
+              "r": [
+                "ha",
+                "è"
+              ]
+            },
+            {
+              "f": "Il cielo ___ diventato scuro all'improvviso.",
+              "r": [
+                "è",
+                "ha"
+              ]
+            },
+            {
+              "f": "Oggi ___ rientrato al lavoro dopo le ferie.",
+              "r": [
+                "sono",
+                "ho"
+              ]
+            },
+            {
+              "f": "Indosso sempre il maglione che mi ___ regalato.",
+              "r": [
+                "hanno",
+                "sono"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Che tempo è?",
+          "domande": [
+            {
+              "d": "\"Fra qualche giorno partiremo per l'Australia\": che tempo è \"partiremo\"?",
+              "r": [
+                "Futuro semplice",
+                "Presente",
+                "Passato prossimo",
+                "Imperfetto"
+              ]
+            },
+            {
+              "d": "\"Non ho trovato il libro\": che tempo è \"ho trovato\"?",
+              "r": [
+                "Passato prossimo",
+                "Imperfetto",
+                "Passato remoto",
+                "Futuro anteriore"
+              ]
+            },
+            {
+              "d": "\"Gli avevo detto di comprare le arance\": che tempo è \"avevo detto\"?",
+              "r": [
+                "Trapassato prossimo",
+                "Passato prossimo",
+                "Imperfetto",
+                "Condizionale passato"
+              ]
+            },
+            {
+              "d": "\"Andavamo spesso in quel ristorante\": che tempo è \"andavamo\"?",
+              "r": [
+                "Imperfetto",
+                "Passato remoto",
+                "Presente",
+                "Futuro semplice"
+              ]
+            },
+            {
+              "d": "\"Quando andai a Parigi, ebbi la sensazione di essere a casa\": che tempo è \"andai\"?",
+              "r": [
+                "Passato remoto",
+                "Passato prossimo",
+                "Imperfetto",
+                "Trapassato remoto"
+              ]
+            },
+            {
+              "d": "Qual è il condizionale presente di \"io chiedo\" (\"Fossi in te, ___ scusa\")?",
+              "r": [
+                "chiederei",
+                "chiedevo",
+                "chiederò",
+                "chiedessi"
+              ]
+            },
+            {
+              "d": "\"Mi ___ la tua tuta da sci?\" (prestare, condizionale presente)",
+              "r": [
+                "presteresti",
+                "prestassi",
+                "presterai",
+                "prestavi"
+              ]
+            },
+            {
+              "d": "\"Se fosse stata più attenta, Martina non ___ gli occhiali\" (condizionale passato)",
+              "r": [
+                "avrebbe perso",
+                "perderebbe",
+                "perdeva",
+                "ha perso"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "I tempi del congiuntivo",
+          "gruppi": {
+            "Presente": [
+              "(che) io dorma",
+              "(che) egli mangi"
+            ],
+            "Imperfetto": [
+              "(che) loro studiassero",
+              "(che) noi partissimo",
+              "(che) tu raccontassi"
+            ],
+            "Passato": [
+              "(che) egli sia andato",
+              "(che) voi siate stati",
+              "(che) essi abbiano visto"
+            ],
+            "Trapassato": [
+              "(che) tu avessi preso",
+              "(che) noi avessimo usato"
+            ]
+          }
         }
       ]
     }

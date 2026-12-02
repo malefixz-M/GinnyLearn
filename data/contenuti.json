@@ -1,6 +1,6 @@
 {
-  "versione": 16,
-  "aggiornato": "2026-11-30",
+  "versione": 17,
+  "aggiornato": "2026-12-02",
   "materie": {
     "matematica": {
       "nome": "Matematica",
@@ -10842,6 +10842,1225 @@
             "Trapassato": [
               "(che) tu avessi preso",
               "(che) noi avessimo usato"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mat-quattro-operazioni",
+      "materia": "matematica",
+      "titolo": "Le quattro operazioni",
+      "fonte": "Matematica 5, pag. 22-25 (esercizi pag. 176-179)",
+      "parole": [
+        "quattro operazioni",
+        "operazion"
+      ],
+      "pagine": [
+        22,
+        23,
+        24,
+        25,
+        176,
+        177,
+        178,
+        179
+      ],
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "Le carte d'identità",
+          "domande": [
+            {
+              "d": "A che cosa serve l'addizione?",
+              "r": [
+                "a mettere insieme, sommare, aggiungere due o più numeri",
+                "a trovare quanto resta",
+                "a ripetere una quantità",
+                "a suddividere in parti uguali"
+              ]
+            },
+            {
+              "d": "Come si chiamano i termini dell'addizione?",
+              "r": [
+                "addendi",
+                "minuendo e sottraendo",
+                "fattori",
+                "dividendo e divisore"
+              ]
+            },
+            {
+              "d": "Come si chiama il risultato dell'addizione?",
+              "r": [
+                "somma o totale",
+                "differenza",
+                "prodotto",
+                "quoziente"
+              ]
+            },
+            {
+              "d": "Qual è l'elemento neutro dell'addizione?",
+              "r": [
+                "0",
+                "1",
+                "10",
+                "non esiste"
+              ]
+            },
+            {
+              "d": "Qual è l'operazione inversa dell'addizione?",
+              "r": [
+                "la sottrazione",
+                "la moltiplicazione",
+                "la divisione",
+                "l'addizione stessa"
+              ]
+            },
+            {
+              "d": "Come si chiamano i termini della sottrazione?",
+              "r": [
+                "minuendo e sottraendo",
+                "addendi",
+                "fattori",
+                "dividendo e divisore"
+              ]
+            },
+            {
+              "d": "Come si chiama il risultato della sottrazione?",
+              "r": [
+                "resto o differenza",
+                "somma",
+                "prodotto",
+                "quoziente"
+              ]
+            },
+            {
+              "d": "Qual è l'elemento neutro della sottrazione?",
+              "r": [
+                "0 al sottraendo",
+                "1 al sottraendo",
+                "0 al minuendo",
+                "non esiste"
+              ]
+            },
+            {
+              "d": "A che cosa serve la moltiplicazione?",
+              "r": [
+                "a ripetere, sommare più volte una stessa quantità",
+                "a trovare quanto manca",
+                "a togliere una quantità",
+                "a raggruppare in parti uguali"
+              ]
+            },
+            {
+              "d": "Come si chiamano i termini della moltiplicazione?",
+              "r": [
+                "fattori (moltiplicando e moltiplicatore)",
+                "addendi",
+                "minuendo e sottraendo",
+                "dividendo e divisore"
+              ]
+            },
+            {
+              "d": "Qual è l'elemento neutro della moltiplicazione?",
+              "r": [
+                "1",
+                "0",
+                "10",
+                "2"
+              ]
+            },
+            {
+              "d": "Qual è l'elemento assorbente della moltiplicazione?",
+              "r": [
+                "0",
+                "1",
+                "10",
+                "non esiste"
+              ]
+            },
+            {
+              "d": "A che cosa serve la divisione?",
+              "r": [
+                "a raggruppare, suddividere, distribuire in parti uguali",
+                "a sommare più volte lo stesso numero",
+                "a mettere insieme due numeri",
+                "a trovare una differenza"
+              ]
+            },
+            {
+              "d": "Come si chiama il risultato della divisione?",
+              "r": [
+                "quoziente",
+                "prodotto",
+                "somma",
+                "differenza"
+              ]
+            },
+            {
+              "d": "Qual è l'operazione inversa della divisione?",
+              "r": [
+                "la moltiplicazione",
+                "la sottrazione",
+                "l'addizione",
+                "la divisione stessa"
+              ]
+            },
+            {
+              "d": "Qual è l'elemento neutro della divisione?",
+              "r": [
+                "1 al divisore",
+                "0 al divisore",
+                "1 al dividendo",
+                "0 al dividendo"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verofalso",
+          "titolo": "Vero o falso?",
+          "frasi": [
+            {
+              "f": "L'addizione gode della proprietà commutativa.",
+              "v": true
+            },
+            {
+              "f": "La sottrazione gode della proprietà commutativa.",
+              "v": false
+            },
+            {
+              "f": "La moltiplicazione gode della proprietà distributiva.",
+              "v": true
+            },
+            {
+              "f": "La divisione gode della proprietà distributiva.",
+              "v": false
+            },
+            {
+              "f": "La proprietà invariantiva vale per la sottrazione e per la divisione.",
+              "v": true
+            },
+            {
+              "f": "La proprietà invariantiva vale per l'addizione.",
+              "v": false
+            },
+            {
+              "f": "17 : 0 è impossibile.",
+              "v": true
+            },
+            {
+              "f": "0 : 17 = 0.",
+              "v": true
+            },
+            {
+              "f": "0 : 0 è una forma indeterminata.",
+              "v": true
+            },
+            {
+              "f": "7302 × 0 = 7302.",
+              "v": false
+            },
+            {
+              "f": "Per fare la prova dell'addizione si può usare la proprietà commutativa.",
+              "v": true
+            },
+            {
+              "f": "La prova della sottrazione si fa con l'operazione inversa: si somma il resto al sottraendo.",
+              "v": true
+            },
+            {
+              "f": "Nella divisione 100 : 30 il quoziente è 3 con resto 10.",
+              "v": true
+            },
+            {
+              "f": "Nella sottrazione 5127 − 0 il risultato è 0.",
+              "v": false
+            }
+          ]
+        },
+        {
+          "tipo": "abbina",
+          "titolo": "Termini e risultati",
+          "coppie": [
+            [
+              "Somma o totale",
+              "risultato dell'addizione"
+            ],
+            [
+              "Resto o differenza",
+              "risultato della sottrazione"
+            ],
+            [
+              "Prodotto",
+              "risultato della moltiplicazione"
+            ],
+            [
+              "Quoziente",
+              "risultato della divisione"
+            ],
+            [
+              "Addendi",
+              "termini dell'addizione"
+            ],
+            [
+              "Minuendo e sottraendo",
+              "termini della sottrazione"
+            ],
+            [
+              "Moltiplicando e moltiplicatore",
+              "termini della moltiplicazione"
+            ],
+            [
+              "Dividendo e divisore",
+              "termini della divisione"
+            ]
+          ]
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Quale proprietà è?",
+          "gruppi": {
+            "Commutativa": [
+              "872 + 18 + 51 = 18 + 872 + 51",
+              "11 × 2 × 3 = 3 × 11 × 2",
+              "2 + 5 = 5 + 2"
+            ],
+            "Associativa": [
+              "(35 + 15) + 220 = 50 + 220",
+              "4 × 3 × 10 = 12 × 10",
+              "(7 + 3) + 5 = 10 + 5"
+            ],
+            "Distributiva": [
+              "8 × (20 + 8) = 8 × 20 + 8 × 8",
+              "9 × (100 − 5) = 9 × 100 − 9 × 5",
+              "3 × (10 + 2) = 3 × 10 + 3 × 2"
+            ],
+            "Invariantiva": [
+              "460 − 342 = 468 − 350",
+              "72 : 8 = 36 : 4",
+              "900 : 300 = 450 : 150"
+            ]
+          }
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Completa le frasi",
+          "frasi": [
+            {
+              "f": "L'addizione è l'operazione ___ con la quale si mettono insieme due o più addendi per calcolare la loro somma.",
+              "r": [
+                "aritmetica",
+                "inversa",
+                "neutra"
+              ]
+            },
+            {
+              "f": "La proprietà ___ si usa per fare la prova dell'addizione.",
+              "r": [
+                "commutativa",
+                "invariantiva",
+                "distributiva"
+              ]
+            },
+            {
+              "f": "La sottrazione è l'operazione aritmetica con la quale dal ___ si toglie il sottraendo per ottenere il resto o la differenza.",
+              "r": [
+                "minuendo",
+                "quoziente",
+                "fattore"
+              ]
+            },
+            {
+              "f": "La prova della sottrazione si fa ___ il resto al sottraendo.",
+              "r": [
+                "addizionando",
+                "sottraendo",
+                "dividendo"
+              ]
+            },
+            {
+              "f": "La sottrazione gode della proprietà ___.",
+              "r": [
+                "invariantiva",
+                "commutativa",
+                "associativa"
+              ]
+            },
+            {
+              "f": "2800 − ___ = 1000",
+              "r": [
+                "1800",
+                "1000",
+                "3800"
+              ]
+            },
+            {
+              "f": "5500 − ___ = 5000",
+              "r": [
+                "500",
+                "10500",
+                "5000"
+              ]
+            },
+            {
+              "f": "1430 − ___ = 430",
+              "r": [
+                "1000",
+                "1860",
+                "100"
+              ]
+            },
+            {
+              "f": "___ − 370 = 8000",
+              "r": [
+                "8370",
+                "7630",
+                "8000"
+              ]
+            },
+            {
+              "f": "___ − 58 = 1000",
+              "r": [
+                "1058",
+                "942",
+                "1000"
+              ]
+            },
+            {
+              "f": "___ − 75 = 1600",
+              "r": [
+                "1675",
+                "1525",
+                "1600"
+              ]
+            },
+            {
+              "f": "Nella divisione 968 : 56 il numero 968 si chiama ___.",
+              "r": [
+                "dividendo",
+                "divisore",
+                "quoziente"
+              ]
+            },
+            {
+              "f": "Nell'addizione 3380 + 678 i numeri 3380 e 678 si chiamano ___.",
+              "r": [
+                "addendi",
+                "fattori",
+                "sottraendi"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Calcoli a mente e proprietà",
+          "domande": [
+            {
+              "d": "277 + 200 + 13 =",
+              "r": [
+                "490",
+                "480",
+                "500",
+                "477"
+              ]
+            },
+            {
+              "d": "199 + 101 + 96 =",
+              "r": [
+                "396",
+                "386",
+                "406",
+                "296"
+              ]
+            },
+            {
+              "d": "97 + 3 + 1500 =",
+              "r": [
+                "1600",
+                "1500",
+                "1700",
+                "1597"
+              ]
+            },
+            {
+              "d": "2800 + 3000 + 9 =",
+              "r": [
+                "5809",
+                "5890",
+                "5800",
+                "6809"
+              ]
+            },
+            {
+              "d": "Applica la proprietà commutativa: 150 + 27 + 2700 =",
+              "r": [
+                "2877",
+                "2787",
+                "2977",
+                "2877,5"
+              ]
+            },
+            {
+              "d": "6,3 + 3,2 + 1,7 =",
+              "r": [
+                "11,2",
+                "10,2",
+                "11,12",
+                "12,2"
+              ]
+            },
+            {
+              "d": "2,21 + 200 + 27,09 =",
+              "r": [
+                "229,3",
+                "229,03",
+                "228,3",
+                "249,3"
+              ]
+            },
+            {
+              "d": "Applica la proprietà associativa: 32,5 + 12,5 + 700 =",
+              "r": [
+                "745",
+                "735",
+                "755",
+                "745,5"
+              ]
+            },
+            {
+              "d": "276 + 34 + 22 =",
+              "r": [
+                "332",
+                "322",
+                "342",
+                "312"
+              ]
+            },
+            {
+              "d": "35,3 + 2,6 + 2,4 =",
+              "r": [
+                "40,3",
+                "40,13",
+                "39,3",
+                "41,3"
+              ]
+            },
+            {
+              "d": "2,8 + 6,5 + 5,2 =",
+              "r": [
+                "14,5",
+                "13,5",
+                "15,5",
+                "14,05"
+              ]
+            },
+            {
+              "d": "376 − 125 =",
+              "r": [
+                "251",
+                "241",
+                "261",
+                "501"
+              ]
+            },
+            {
+              "d": "419 − 308 =",
+              "r": [
+                "111",
+                "121",
+                "101",
+                "11"
+              ]
+            },
+            {
+              "d": "98,6 − 53,4 =",
+              "r": [
+                "45,2",
+                "44,2",
+                "46,2",
+                "152"
+              ]
+            },
+            {
+              "d": "2327 − 1421 =",
+              "r": [
+                "906",
+                "916",
+                "896",
+                "1006"
+              ]
+            },
+            {
+              "d": "58,4 − 37,2 =",
+              "r": [
+                "21,2",
+                "20,2",
+                "22,2",
+                "95,6"
+              ]
+            },
+            {
+              "d": "Proprietà invariantiva: sottrai 5 a entrambi i numeri. 757 − 525 = 752 − 520 =",
+              "r": [
+                "232",
+                "242",
+                "222",
+                "1282"
+              ]
+            },
+            {
+              "d": "1256 − 1123 =",
+              "r": [
+                "133",
+                "143",
+                "123",
+                "2379"
+              ]
+            },
+            {
+              "d": "9379 − 2228 =",
+              "r": [
+                "7151",
+                "7251",
+                "7141",
+                "11607"
+              ]
+            },
+            {
+              "d": "528 − 213 =",
+              "r": [
+                "315",
+                "325",
+                "305",
+                "741"
+              ]
+            },
+            {
+              "d": "673 − 125 =",
+              "r": [
+                "548",
+                "558",
+                "538",
+                "798"
+              ]
+            },
+            {
+              "d": "78,4 − 52,1 =",
+              "r": [
+                "26,3",
+                "25,3",
+                "27,3",
+                "130,5"
+              ]
+            },
+            {
+              "d": "950 − 295 =",
+              "r": [
+                "655",
+                "665",
+                "645",
+                "1245"
+              ]
+            },
+            {
+              "d": "84,8 − 41,5 =",
+              "r": [
+                "43,3",
+                "42,3",
+                "44,3",
+                "126,3"
+              ]
+            },
+            {
+              "d": "Addizione in colonna: 450 + 323 + 120 =",
+              "r": [
+                "893",
+                "883",
+                "903",
+                "793"
+              ]
+            },
+            {
+              "d": "Addizione in colonna: 1223 + 1160 + 574 =",
+              "r": [
+                "2957",
+                "2947",
+                "3957",
+                "2857"
+              ]
+            },
+            {
+              "d": "Addizione in colonna: 250,12 + 43,30 + 5,70 =",
+              "r": [
+                "299,12",
+                "298,12",
+                "299,02",
+                "289,12"
+              ]
+            },
+            {
+              "d": "Sottrazione in colonna: 2769 − 1754 =",
+              "r": [
+                "1015",
+                "1025",
+                "1115",
+                "4523"
+              ]
+            },
+            {
+              "d": "Sottrazione in colonna: 5844 − 1222 =",
+              "r": [
+                "4622",
+                "4632",
+                "4522",
+                "7066"
+              ]
+            },
+            {
+              "d": "Sottrazione in colonna: 749000 − 65000 =",
+              "r": [
+                "684000",
+                "694000",
+                "684100",
+                "814000"
+              ]
+            },
+            {
+              "d": "Sottrazione in colonna: 579,1 − 33,4 =",
+              "r": [
+                "545,7",
+                "546,7",
+                "535,7",
+                "612,5"
+              ]
+            },
+            {
+              "d": "Sottrazione in colonna: 168,10 − 58,05 =",
+              "r": [
+                "110,05",
+                "110,15",
+                "109,05",
+                "226,15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-abruzzo",
+      "materia": "geografia",
+      "titolo": "L'Abruzzo",
+      "fonte": "Geografia 5, pag. 71-73",
+      "parole": [
+        "abruzz"
+      ],
+      "pagine": [
+        71,
+        72,
+        73
+      ],
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "Quiz sull'Abruzzo",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo dell'Abruzzo?",
+              "r": [
+                "L'Aquila",
+                "Pescara",
+                "Chieti",
+                "Teramo"
+              ]
+            },
+            {
+              "d": "Quali sono le quattro province dell'Abruzzo?",
+              "r": [
+                "L'Aquila, Chieti, Pescara, Teramo",
+                "L'Aquila, Campobasso, Pescara, Teramo",
+                "Chieti, Pescara, Isernia, Teramo",
+                "L'Aquila, Chieti, Vasto, Lanciano"
+              ]
+            },
+            {
+              "d": "Con quale Regione confina l'Abruzzo a nord?",
+              "r": [
+                "Le Marche",
+                "Il Lazio",
+                "Il Molise",
+                "La Puglia"
+              ]
+            },
+            {
+              "d": "Con quale Regione confina l'Abruzzo a ovest?",
+              "r": [
+                "Il Lazio",
+                "Le Marche",
+                "Il Molise",
+                "La Campania"
+              ]
+            },
+            {
+              "d": "Con quale Regione confina l'Abruzzo a sud?",
+              "r": [
+                "Il Molise",
+                "Il Lazio",
+                "Le Marche",
+                "La Basilicata"
+              ]
+            },
+            {
+              "d": "Quale mare bagna l'Abruzzo a est?",
+              "r": [
+                "Il Mar Adriatico",
+                "Il Mar Tirreno",
+                "Il Mar Ionio",
+                "Il Mar Ligure"
+              ]
+            },
+            {
+              "d": "Come è il territorio dell'Abruzzo?",
+              "r": [
+                "quasi interamente montuoso",
+                "quasi interamente pianeggiante",
+                "quasi interamente collinare",
+                "fatto di isole"
+              ]
+            },
+            {
+              "d": "Qual è la cima più alta dell'Appennino Abruzzese?",
+              "r": [
+                "il Corno Grande (2912 m), nel Gran Sasso",
+                "la Maiella (2795 m)",
+                "il Monte Bianco",
+                "l'Etna"
+              ]
+            },
+            {
+              "d": "Qual è la seconda cima dell'Appennino Abruzzese?",
+              "r": [
+                "la Maiella (2795 m)",
+                "il Corno Grande (2912 m)",
+                "il Gennargentu",
+                "il Matese"
+              ]
+            },
+            {
+              "d": "Che cos'è la Piana del Fucino?",
+              "r": [
+                "una conca pianeggiante, un tempo occupata da un lago e poi bonificata",
+                "un alto massiccio montuoso",
+                "un fiume",
+                "un'isola"
+              ]
+            },
+            {
+              "d": "Com'è la zona collinare a est, verso il mare?",
+              "r": [
+                "brulla e arida, con terreni argillosi soggetti a frane",
+                "verde e piena di laghi",
+                "coperta di ghiacciai",
+                "ricca di foreste di conifere"
+              ]
+            },
+            {
+              "d": "Com'è la costa abruzzese?",
+              "r": [
+                "bassa e sabbiosa a nord, un po' più frastagliata a sud",
+                "alta e rocciosa ovunque",
+                "piena di fiordi",
+                "con grandi isole"
+              ]
+            },
+            {
+              "d": "Come sono i fiumi abruzzesi?",
+              "r": [
+                "brevi, con scarsa portata d'acqua, paralleli, sfociano nell'Adriatico",
+                "lunghi e con tanta acqua",
+                "sfociano nel Tirreno",
+                "sono grandi fiumi navigabili"
+              ]
+            },
+            {
+              "d": "Che clima c'è lungo la costa dell'Abruzzo?",
+              "r": [
+                "adriatico, mite grazie al mare",
+                "appenninico, con inverni freddi",
+                "alpino",
+                "desertico"
+              ]
+            },
+            {
+              "d": "Com'è il clima sulle montagne abruzzesi?",
+              "r": [
+                "appenninico, con inverni freddi e lunghi e abbondanti precipitazioni",
+                "mite e senza pioggia",
+                "caldo tutto l'anno",
+                "tropicale"
+              ]
+            },
+            {
+              "d": "Che cosa si trova a 2200 metri sul Gran Sasso, a Campo Imperatore?",
+              "r": [
+                "l'Osservatorio astronomico",
+                "i Laboratori di Fisica Nucleare",
+                "un porto",
+                "un grande lago"
+              ]
+            },
+            {
+              "d": "Dove si trovano i Laboratori dell'Istituto Nazionale di Fisica Nucleare?",
+              "r": [
+                "a 1400 metri di profondità nella roccia del Gran Sasso",
+                "sulla cima della Maiella",
+                "sulla costa adriatica",
+                "nella Piana del Fucino"
+              ]
+            },
+            {
+              "d": "Perché l'Abruzzo ha una bassa densità di popolazione?",
+              "r": [
+                "a causa del territorio montano",
+                "perché è molto piccolo",
+                "perché ha pochi mari",
+                "perché è tutto pianura"
+              ]
+            },
+            {
+              "d": "Dove vive la maggior parte della popolazione abruzzese?",
+              "r": [
+                "lungo la costa",
+                "sulle cime dei monti",
+                "nelle isole",
+                "lungo il Po"
+              ]
+            },
+            {
+              "d": "Che cosa ha collegato bene l'Abruzzo al resto d'Italia?",
+              "r": [
+                "le autostrade",
+                "i canali",
+                "le ferrovie a vapore",
+                "i battelli"
+              ]
+            },
+            {
+              "d": "Quali sono i prodotti più tipici dell'agricoltura abruzzese?",
+              "r": [
+                "lo zafferano e la liquirizia",
+                "gli agrumi e il cotone",
+                "il riso e il mais",
+                "le banane"
+              ]
+            },
+            {
+              "d": "Che cos'è il Montepulciano d'Abruzzo?",
+              "r": [
+                "un vino molto noto",
+                "un formaggio",
+                "un monte",
+                "un fiume"
+              ]
+            },
+            {
+              "d": "Che cos'è la transumanza?",
+              "r": [
+                "lo spostamento delle greggi dai pascoli di altura alle pianure",
+                "la raccolta dello zafferano",
+                "la pesca in mare",
+                "la lavorazione della liquirizia"
+              ]
+            },
+            {
+              "d": "Che cosa è successo a L'Aquila nel 2009?",
+              "r": [
+                "è stata colpita da un forte terremoto",
+                "è stata allagata da un fiume",
+                "è stata distrutta da un'eruzione",
+                "è diventata porto"
+              ]
+            },
+            {
+              "d": "Che cos'è il trabocco, tipico della costa adriatica?",
+              "r": [
+                "un'antica macchina con cui si manovrano le reti da pesca",
+                "un tipo di vino",
+                "un monte",
+                "una pianta"
+              ]
+            },
+            {
+              "d": "Guarda la foto. Che cos'è questa costruzione, tipica della costa adriatica?",
+              "r": [
+                "un trabocco: una macchina per manovrare le reti da pesca",
+                "una torre di un osservatorio",
+                "un mulino a vento",
+                "un faro"
+              ],
+              "img": "geo-abruzzo/trabocco.jpg"
+            },
+            {
+              "d": "Guarda la cartina dell'Abruzzo. Quale mare si trova a est?",
+              "r": [
+                "il Mar Adriatico",
+                "il Mar Tirreno",
+                "il Mar Ionio",
+                "il Mar Ligure"
+              ],
+              "img": "geo-abruzzo/cartina-abruzzo.jpg"
+            }
+          ]
+        },
+        {
+          "tipo": "verofalso",
+          "titolo": "Vero o falso?",
+          "frasi": [
+            {
+              "f": "L'Abruzzo si trova nell'Italia settentrionale.",
+              "v": false
+            },
+            {
+              "f": "L'Abruzzo è prevalentemente montuoso.",
+              "v": true
+            },
+            {
+              "f": "Il 65% del territorio abruzzese è montagna.",
+              "v": true
+            },
+            {
+              "f": "L'Abruzzo è in prevalenza pianeggiante.",
+              "v": false
+            },
+            {
+              "f": "La pianura occupa solo il 4% del territorio dell'Abruzzo.",
+              "v": true
+            },
+            {
+              "f": "L'Abruzzo ha una superficie di circa 10 831 km².",
+              "v": true
+            },
+            {
+              "f": "L'Abruzzo ha circa 1 266 979 abitanti.",
+              "v": true
+            },
+            {
+              "f": "Il Corno Grande fa parte del massiccio del Gran Sasso.",
+              "v": true
+            },
+            {
+              "f": "La Maiella è la cima più alta dell'Appennino Abruzzese.",
+              "v": false
+            },
+            {
+              "f": "I fiumi abruzzesi sono lunghi e con molta acqua.",
+              "v": false
+            },
+            {
+              "f": "Il clima sulla costa abruzzese è mite.",
+              "v": true
+            },
+            {
+              "f": "L'agricoltura si pratica soprattutto sulle cime dei monti.",
+              "v": false
+            },
+            {
+              "f": "L'agricoltura è praticata nelle aree pianeggianti costiere, nella Piana del Fucino e nelle conche vicino a L'Aquila.",
+              "v": true
+            },
+            {
+              "f": "Le industrie abruzzesi si trovano prevalentemente lungo le coste.",
+              "v": true
+            },
+            {
+              "f": "Nei tre Parchi Nazionali si pratica il turismo naturalistico.",
+              "v": true
+            },
+            {
+              "f": "Oggi in Abruzzo si alleva solo il bestiame ovino.",
+              "v": false
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Studio e imparo",
+          "frasi": [
+            {
+              "f": "La Regione Abruzzo ha una bassa densità a causa del suo territorio ___.",
+              "r": [
+                "montuoso",
+                "pianeggiante",
+                "desertico"
+              ]
+            },
+            {
+              "f": "La maggior parte della popolazione abruzzese vive lungo la ___.",
+              "r": [
+                "costa",
+                "montagna",
+                "Piana del Fucino"
+              ]
+            },
+            {
+              "f": "L'economia abruzzese si è sviluppata anche grazie alle ___ che collegano bene la Regione al resto d'Italia.",
+              "r": [
+                "autostrade",
+                "ferrovie",
+                "navi"
+              ]
+            },
+            {
+              "f": "I prodotti più tipici dell'Abruzzo sono lo ___ e la liquirizia.",
+              "r": [
+                "zafferano",
+                "zucchero",
+                "caffè"
+              ]
+            },
+            {
+              "f": "Si coltivano frumento, ortaggi e ___ da zucchero.",
+              "r": [
+                "barbabietole",
+                "banane",
+                "arance"
+              ]
+            },
+            {
+              "f": "Dai vigneti si ricava il ___ d'Abruzzo, vino molto noto.",
+              "r": [
+                "Montepulciano",
+                "Chianti",
+                "Barolo"
+              ]
+            },
+            {
+              "f": "Un tempo la ___ era l'attività più diffusa, praticata con la transumanza.",
+              "r": [
+                "pastorizia",
+                "pesca",
+                "industria"
+              ]
+            },
+            {
+              "f": "Lungo le coste si pratica la ___.",
+              "r": [
+                "pesca",
+                "transumanza",
+                "caccia"
+              ]
+            },
+            {
+              "f": "Nel settore ___ è in crescita il turismo.",
+              "r": [
+                "terziario",
+                "primario",
+                "secondario"
+              ]
+            },
+            {
+              "f": "Il turismo è balneare sulla costa, sciistico ed escursionistico in montagna e naturalistico nei tre ___ Nazionali.",
+              "r": [
+                "Parchi",
+                "Laghi",
+                "Porti"
+              ]
+            },
+            {
+              "f": "Il Corno Grande, la cima più alta dell'Appennino Abruzzese, misura 2912 ___.",
+              "r": [
+                "metri",
+                "chilometri",
+                "centimetri"
+              ]
+            },
+            {
+              "f": "La Piana del Fucino, un tempo occupata da un lago, è stata ___ e trasformata in fertile pianura.",
+              "r": [
+                "bonificata",
+                "prosciugata dal sole",
+                "ghiacciata"
+              ]
+            },
+            {
+              "f": "Gli Appennini digradano verso il mare e formano a est una zona ___ brulla e arida.",
+              "r": [
+                "collinare",
+                "pianeggiante",
+                "lagunare"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "abbina",
+          "titolo": "Luoghi e cose",
+          "coppie": [
+            [
+              "Corno Grande",
+              "cima più alta, 2912 m"
+            ],
+            [
+              "Maiella",
+              "seconda cima, 2795 m"
+            ],
+            [
+              "Piana del Fucino",
+              "ex lago, oggi pianura fertile"
+            ],
+            [
+              "Campo Imperatore",
+              "Osservatorio astronomico"
+            ],
+            [
+              "Trabocco",
+              "macchina da pesca"
+            ],
+            [
+              "Montepulciano",
+              "vino abruzzese"
+            ],
+            [
+              "Zafferano e liquirizia",
+              "prodotti tipici"
+            ],
+            [
+              "L'Aquila",
+              "capoluogo, terremoto 2009"
+            ]
+          ]
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Attività economiche",
+          "gruppi": {
+            "Agricoltura": [
+              "frumento",
+              "ortaggi",
+              "barbabietole da zucchero",
+              "zafferano",
+              "liquirizia"
+            ],
+            "Industrie": [
+              "tessili",
+              "alimentari",
+              "chimiche",
+              "meccaniche",
+              "della carta",
+              "dell'abbigliamento"
+            ],
+            "Turismo": [
+              "balneare",
+              "sciistico",
+              "escursionistico",
+              "naturalistico"
+            ],
+            "Allevamento": [
+              "ovini",
+              "bovini",
+              "transumanza"
             ]
           }
         }

@@ -1,6 +1,6 @@
 {
-  "versione": 17,
-  "aggiornato": "2026-12-02",
+  "versione": 18,
+  "aggiornato": "2026-12-07",
   "materie": {
     "matematica": {
       "nome": "Matematica",
@@ -12063,6 +12063,507 @@
               "transumanza"
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "sci-cellula",
+      "materia": "scienze",
+      "titolo": "Dalla cellula all'organismo",
+      "fonte": "Schede di scienze (mappe in cartellina): dalla cellula all'organismo, i tessuti, cellula vegetale e animale",
+      "parole": [
+        "cellul",
+        "tessut",
+        "organism",
+        "apparat"
+      ],
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "Cellula vegetale: attacca i nomi",
+          "domande": [
+            {
+              "d": "Nel disegno di una cellula vegetale, il numero 1 (la parte verde) indica...",
+              "r": [
+                "i cloroplasti",
+                "i lisosomi",
+                "il nucleo",
+                "i mitocondri"
+              ],
+              "img": "sci-cellula/cellula-vegetale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula vegetale, il numero 2 (la parte arancione) indica...",
+              "r": [
+                "i mitocondri",
+                "i cloroplasti",
+                "il vacuolo",
+                "il nucleo"
+              ],
+              "img": "sci-cellula/cellula-vegetale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula vegetale, il numero 3 (il cerchio bianco con il puntino scuro) indica...",
+              "r": [
+                "il nucleo",
+                "il vacuolo",
+                "il citoplasma",
+                "la membrana"
+              ],
+              "img": "sci-cellula/cellula-vegetale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula vegetale, il numero 4 (la grande parte azzurra) indica...",
+              "r": [
+                "il vacuolo",
+                "il nucleo",
+                "i cloroplasti",
+                "i lisosomi"
+              ],
+              "img": "sci-cellula/cellula-vegetale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula vegetale, il numero 5 (il liquido che riempie la cellula) indica...",
+              "r": [
+                "il citoplasma",
+                "la membrana",
+                "il nucleo",
+                "il vacuolo"
+              ],
+              "img": "sci-cellula/cellula-vegetale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula vegetale, il numero 6 (il bordo giallo che circonda la cellula) indica...",
+              "r": [
+                "la membrana",
+                "il citoplasma",
+                "il vacuolo",
+                "i mitocondri"
+              ],
+              "img": "sci-cellula/cellula-vegetale.png"
+            }
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Cellula animale: attacca i nomi",
+          "domande": [
+            {
+              "d": "Nel disegno di una cellula animale, il numero 1 (il cerchio bianco con il puntino scuro) indica...",
+              "r": [
+                "il nucleo",
+                "i lisosomi",
+                "il citoplasma",
+                "i mitocondri"
+              ],
+              "img": "sci-cellula/cellula-animale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula animale, il numero 2 (la parte arancione) indica...",
+              "r": [
+                "i mitocondri",
+                "i lisosomi",
+                "il nucleo",
+                "la membrana"
+              ],
+              "img": "sci-cellula/cellula-animale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula animale, il numero 3 (i puntini viola) indica...",
+              "r": [
+                "i lisosomi",
+                "i mitocondri",
+                "il nucleo",
+                "i cloroplasti"
+              ],
+              "img": "sci-cellula/cellula-animale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula animale, il numero 4 (la parte rosa che riempie la cellula) indica...",
+              "r": [
+                "il citoplasma",
+                "la membrana",
+                "il nucleo",
+                "i lisosomi"
+              ],
+              "img": "sci-cellula/cellula-animale.png"
+            },
+            {
+              "d": "Nel disegno di una cellula animale, il numero 5 (il bordo scuro che circonda la cellula) indica...",
+              "r": [
+                "la membrana",
+                "il citoplasma",
+                "il nucleo",
+                "i mitocondri"
+              ],
+              "img": "sci-cellula/cellula-animale.png"
+            },
+            {
+              "d": "Quale parte c'è nella cellula vegetale ma NON in quella animale?",
+              "r": [
+                "i cloroplasti",
+                "il nucleo",
+                "i mitocondri",
+                "la membrana"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "ordina",
+          "titolo": "Dalla cellula all'organismo",
+          "istruzione": "Metti in ordine, dal più piccolo al più grande",
+          "elementi": [
+            "Cellula",
+            "Tessuto",
+            "Organo",
+            "Apparato",
+            "Organismo"
+          ]
+        },
+        {
+          "tipo": "abbina",
+          "titolo": "Chi sono?",
+          "coppie": [
+            [
+              "Cellula",
+              "la più piccola parte di un vivente"
+            ],
+            [
+              "Tessuto",
+              "tante cellule con la stessa funzione"
+            ],
+            [
+              "Organo",
+              "diversi tessuti, ognuno con una funzione"
+            ],
+            [
+              "Apparato",
+              "più organi che collaborano per uno scopo comune"
+            ],
+            [
+              "Organismo",
+              "un vivente: si muove, si riproduce, cresce e muore"
+            ],
+            [
+              "Sistema",
+              "tessuti molto simili"
+            ]
+          ]
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Animale, vegetale o tutte e due?",
+          "gruppi": {
+            "Solo cellula vegetale": [
+              "Cloroplasti",
+              "Vacuoli"
+            ],
+            "Solo cellula animale": [
+              "Lisosomi"
+            ],
+            "In tutte e due": [
+              "Nucleo",
+              "Membrana",
+              "Citoplasma",
+              "Mitocondri"
+            ]
+          }
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "I quattro tipi di tessuto",
+          "gruppi": {
+            "Tessuti": [
+              "Tessuto connettivo",
+              "Tessuto muscolare",
+              "Tessuto nervoso",
+              "Tessuto epiteliale"
+            ],
+            "Non sono tessuti": [
+              "Cellula",
+              "Apparato",
+              "Organismo",
+              "Organo"
+            ]
+          }
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Completa le frasi",
+          "frasi": [
+            {
+              "f": "La ___ è la più piccola parte di un vivente.",
+              "r": [
+                "cellula",
+                "molecola",
+                "pelle"
+              ]
+            },
+            {
+              "f": "Un ___ è formato da tante cellule che hanno la stessa funzione.",
+              "r": [
+                "tessuto",
+                "organo",
+                "apparato"
+              ]
+            },
+            {
+              "f": "Un organo è formato da diversi ___.",
+              "r": [
+                "tessuti",
+                "apparati",
+                "organismi"
+              ]
+            },
+            {
+              "f": "Un ___ è formato da più organi che collaborano per uno scopo comune.",
+              "r": [
+                "apparato",
+                "tessuto",
+                "organismo"
+              ]
+            },
+            {
+              "f": "Il tessuto ___ è uno dei quattro tipi: gli altri sono muscolare, nervoso ed epiteliale.",
+              "r": [
+                "connettivo",
+                "osseo",
+                "liquido"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verofalso",
+          "titolo": "Vero o falso?",
+          "frasi": [
+            {
+              "f": "La cellula si muove, si nutre, si riproduce e cresce.",
+              "v": true
+            },
+            {
+              "f": "Ogni organo ha la stessa funzione degli altri.",
+              "v": false
+            },
+            {
+              "f": "I cloroplasti si trovano nella cellula vegetale.",
+              "v": true
+            },
+            {
+              "f": "I lisosomi sono nella cellula vegetale ma non in quella animale.",
+              "v": false
+            },
+            {
+              "f": "L'organismo è formato da apparati.",
+              "v": true
+            },
+            {
+              "f": "Il tessuto nervoso è formato da organi.",
+              "v": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ita-volgare",
+      "materia": "italiano",
+      "titolo": "Placito capuano e Indovinello veronese",
+      "fonte": "Le prime testimonianze del volgare (latino e italiano), per mercoledì 9 dicembre",
+      "parole": [
+        "placit",
+        "indovinell",
+        "volgare",
+        "latino"
+      ],
+      "testo": {
+        "tipo": "poesia",
+        "titolo": "Placito capuano e Indovinello veronese",
+        "autore": "Anonimo",
+        "righe": [
+          "Sao ko kelle terre,",
+          "per kelle fini que ki contene,",
+          "trenta anni le possette parte sancti Benedicti",
+          "",
+          "So che quelle terre,",
+          "entro quei confini che qui si descrivono,",
+          "le possedette per 30 anni",
+          "il monastero di san Benedetto.",
+          "",
+          "Se pareba boves,",
+          "alba pratalia araba",
+          "et albo versorio teneba",
+          "et negro semen seminaba",
+          "",
+          "Spingeva avanti a sé i buoi,",
+          "arava bianchi prati",
+          "e seminava un nero seme."
+        ]
+      },
+      "giochi": [
+        {
+          "tipo": "ordina",
+          "titolo": "Indovinello veronese: i versi",
+          "istruzione": "Metti in ordine i versi dell'Indovinello veronese",
+          "elementi": [
+            "Se pareba boves,",
+            "alba pratalia araba",
+            "et albo versorio teneba",
+            "et negro semen seminaba"
+          ]
+        },
+        {
+          "tipo": "ordina",
+          "titolo": "Placito capuano: la traduzione",
+          "istruzione": "Metti in ordine la traduzione del Placito capuano",
+          "elementi": [
+            "So che quelle terre,",
+            "entro quei confini che qui si descrivono,",
+            "le possedette per 30 anni",
+            "il monastero di san Benedetto."
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Placito capuano: parole mancanti",
+          "frasi": [
+            {
+              "f": "Sao ko kelle ___,",
+              "r": [
+                "terre",
+                "fini",
+                "anni"
+              ]
+            },
+            {
+              "f": "per kelle ___ que ki contene,",
+              "r": [
+                "fini",
+                "terre",
+                "parte"
+              ]
+            },
+            {
+              "f": "trenta ___ le possette parte sancti Benedicti",
+              "r": [
+                "anni",
+                "terre",
+                "fini"
+              ]
+            },
+            {
+              "f": "trenta anni le possette parte sancti ___",
+              "r": [
+                "Benedicti",
+                "Martini",
+                "Pauli"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Indovinello veronese: parole mancanti",
+          "frasi": [
+            {
+              "f": "Se pareba ___,",
+              "r": [
+                "boves",
+                "pratalia",
+                "semen"
+              ]
+            },
+            {
+              "f": "alba ___ araba",
+              "r": [
+                "pratalia",
+                "boves",
+                "versorio"
+              ]
+            },
+            {
+              "f": "et albo ___ teneba",
+              "r": [
+                "versorio",
+                "semen",
+                "negro"
+              ]
+            },
+            {
+              "f": "et negro ___ seminaba",
+              "r": [
+                "semen",
+                "boves",
+                "albo"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Le traduzioni: parole mancanti",
+          "frasi": [
+            {
+              "f": "Spingeva avanti a sé i ___,",
+              "r": [
+                "buoi",
+                "prati",
+                "semi"
+              ]
+            },
+            {
+              "f": "arava bianchi ___",
+              "r": [
+                "prati",
+                "buoi",
+                "campi"
+              ]
+            },
+            {
+              "f": "e seminava un ___ seme.",
+              "r": [
+                "nero",
+                "bianco",
+                "buon"
+              ]
+            },
+            {
+              "f": "le possedette per ___ anni il monastero di san Benedetto.",
+              "r": [
+                "30",
+                "20",
+                "300"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "componi",
+          "titolo": "Componi i versi originali",
+          "istruzione": "Tocca le parole nell'ordine del verso",
+          "frasi": [
+            "Sao ko kelle terre",
+            "per kelle fini que ki contene",
+            "trenta anni le possette parte sancti Benedicti",
+            "Se pareba boves",
+            "alba pratalia araba",
+            "et albo versorio teneba",
+            "et negro semen seminaba"
+          ]
+        },
+        {
+          "tipo": "componi",
+          "titolo": "Componi le traduzioni",
+          "istruzione": "Tocca le parole nell'ordine giusto",
+          "frasi": [
+            "So che quelle terre",
+            "entro quei confini che qui si descrivono",
+            "le possedette per 30 anni il monastero di san Benedetto",
+            "Spingeva avanti a sé i buoi",
+            "arava bianchi prati",
+            "e seminava un nero seme"
+          ]
         }
       ]
     }

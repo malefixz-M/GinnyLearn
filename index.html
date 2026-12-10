@@ -95,6 +95,7 @@ nav button.on{opacity:1;background:rgba(255,255,255,.14)}
 .avatars{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 .avatars button{font-size:34px;width:58px;height:58px;border-radius:50%;background:#fff;border:3px solid transparent}
 .avatars button.on{border-color:var(--inchiostro)}
+input[type=text].giusta{background:#d8f5e3;border-color:#2BB673}input[type=text].sbagliata{background:#fde0e0;border-color:#E5383B}
 input[type=text]{font:inherit;font-size:22px;padding:8px 14px;border:3px solid var(--inchiostro);border-radius:var(--r-s);width:min(320px,100%);color:var(--inchiostro)}
 
 /* ===== GIOCO ===== */
@@ -416,7 +417,8 @@ const TIPI = {
   anagramma: { nome: 'Parole mescolate', ico: '🔤' },
   componi:   { nome: 'Componi la frase', ico: '🧩' },
   categorie: { nome: 'Dividi in gruppi', ico: '🗂️' },
-  cartina:   { nome: 'Cartina muta', ico: '🗺️' }
+  cartina:   { nome: 'Cartina muta', ico: '🗺️' },
+  scrivi:    { nome: 'Scrivi la risposta', ico: '⌨️' }
 };
 // Cartine mute: lat/lon -> posizione in % sull'immagine (proiezione dello script che ha fatto l'SVG)
 const MAPPE = {
@@ -1391,6 +1393,37 @@ const MOTORI = {
         scelte.push(n); tasti[n].classList.add('usata'); aiuti++; G.serie = 0; hud(); disegna(); controlla();
       };
       $('#salta', p).onclick = () => { G.errori++; G.serie = 0; scelte = []; caselle.forEach((c, n) => c.textContent = P[n]); suono('ko'); avanza(); i++; setTimeout(giro, 1400); };
+    };
+    giro();
+  },
+
+  /* scrivi la risposta: nessun timer. domande: [{ d, r: ["giusta", "variante", ...], img }] */
+  scrivi(p, g) {
+    G.usaVite = true;
+    const lista = mescola(g.domande || []).slice(0, 10); G.totale = lista.length; hud(); let i = 0;
+    const norm = x => String(x ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[’']/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim()
+      .replace(/^(il|lo|la|l|i|gli|le|un|uno|una|di|del|della|dello|dei|delle|degli) (?=.)/, '');
+    $('.timer', G.el).hidden = true;
+    const giro = () => {
+      if (i >= lista.length) return fine();
+      const d = lista[i], accette = (Array.isArray(d.r) ? d.r : [d.r]).map(norm);
+      p.innerHTML = `${figuraHTML(d.img)}<div class="domanda">${esc(d.d)}</div>
+        <input type="text" id="risp" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Scrivi qui la risposta" aria-label="Risposta">
+        <div class="azioni" style="justify-content:center;margin-top:14px"><button class="btn" id="invia">✔️ Controlla</button><button class="btn bianco" id="nonso">Non lo so</button></div>
+        <div id="esito" class="domanda" style="font-size:24px;margin:14px 0 0;min-height:34px"></div>`;
+      const inp = $('#risp', p), esito = $('#esito', p); let chiuso = false;
+      const chiudi = ok => {
+        chiuso = true; inp.disabled = true; $('#invia', p).disabled = true; $('#nonso', p).disabled = true;
+        if (ok) { inp.classList.add('giusta'); esito.textContent = '✅ ' + d.r[0]; bene(inp, 0); }
+        else { inp.classList.add('sbagliata'); esito.textContent = 'La risposta era: ' + (Array.isArray(d.r) ? d.r[0] : d.r); if (!male(inp)) return; }
+        avanza(); i++; setTimeout(giro, ok ? 900 : 2200);
+      };
+      const invia = () => { if (chiuso) return; const v = norm(inp.value); if (!v) { inp.focus(); return; } chiudi(accette.includes(v)); };
+      $('#invia', p).onclick = invia;
+      $('#nonso', p).onclick = () => { if (chiuso) return; inp.value = ''; chiudi(false); };
+      inp.onkeydown = e => { if (e.key === 'Enter') invia(); };
+      setTimeout(() => inp.focus(), 50);
     };
     giro();
   }

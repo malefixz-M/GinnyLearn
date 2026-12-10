@@ -1,5 +1,5 @@
 {
-  "versione": 19,
+  "versione": 20,
   "aggiornato": "2026-12-10",
   "materie": {
     "matematica": {
@@ -3208,6 +3208,75 @@
               "indizio": "Il capoluogo"
             }
           ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo della Puglia?",
+              "r": [
+                "Bari"
+              ]
+            },
+            {
+              "d": "Come si chiama il promontorio roccioso della Puglia, coperto da una foresta, che si protende nell'Adriatico?",
+              "r": [
+                "Gargano",
+                "il Gargano"
+              ]
+            },
+            {
+              "d": "Come si chiama la penisola della Puglia chiamata \"tacco d'Italia\"?",
+              "r": [
+                "Salento",
+                "il Salento"
+              ]
+            },
+            {
+              "d": "Come si chiama l'unico fiume importante della Puglia?",
+              "r": [
+                "Ofanto",
+                "il fiume Ofanto"
+              ]
+            },
+            {
+              "d": "In quale città pugliese ci sono le case a cono chiamate trulli?",
+              "r": [
+                "Alberobello"
+              ]
+            },
+            {
+              "d": "Che forma ha Castel del Monte, il castello di Andria?",
+              "r": [
+                "ottagono",
+                "ottagonale",
+                "un ottagono"
+              ]
+            },
+            {
+              "d": "Come si chiamano le antiche aziende agricole pugliesi che oggi spesso sono agriturismi?",
+              "r": [
+                "masserie",
+                "le masserie"
+              ]
+            },
+            {
+              "d": "Come si chiama l'arcipelago che fa parte della Puglia, nel Mar Adriatico?",
+              "r": [
+                "Isole Tremiti",
+                "Tremiti",
+                "le Tremiti"
+              ]
+            },
+            {
+              "d": "Con quale cereale coltivato in Puglia si produce la pasta?",
+              "r": [
+                "grano duro",
+                "il grano duro"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3571,6 +3640,78 @@
             {
               "p": "FIUMARE",
               "indizio": "Corsi d'acqua spesso asciutti"
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo della Basilicata?",
+              "r": [
+                "Potenza"
+              ]
+            },
+            {
+              "d": "Qual è l'altro nome della Basilicata?",
+              "r": [
+                "Lucania",
+                "la Lucania"
+              ]
+            },
+            {
+              "d": "Come si chiama la cima più alta della Basilicata, nel Parco Nazionale che ha per simbolo il pino loricato?",
+              "r": [
+                "Monte Pollino",
+                "Pollino",
+                "il Pollino"
+              ]
+            },
+            {
+              "d": "Qual è l'unica zona pianeggiante della Basilicata, sulla costa ionica?",
+              "r": [
+                "Piana di Metaponto",
+                "Metaponto",
+                "la Piana di Metaponto"
+              ]
+            },
+            {
+              "d": "Come si chiamano i corsi d'acqua che sono asciutti per buona parte dell'anno?",
+              "r": [
+                "fiumare",
+                "le fiumare"
+              ]
+            },
+            {
+              "d": "Come si chiamano le antiche abitazioni scavate nel tufo a Matera?",
+              "r": [
+                "Sassi",
+                "i Sassi",
+                "Sassi di Matera",
+                "i Sassi di Matera"
+              ]
+            },
+            {
+              "d": "In quale anno Matera è stata Capitale europea della cultura?",
+              "r": [
+                "2019"
+              ]
+            },
+            {
+              "d": "Come si chiama il vulcano spento della Basilicata?",
+              "r": [
+                "Monte Vulture",
+                "Vulture",
+                "il Vulture"
+              ]
+            },
+            {
+              "d": "Quali due giacimenti di combustibili sono stati scoperti in Basilicata? (scrivi: metano e ...)",
+              "r": [
+                "petrolio",
+                "metano e petrolio"
+              ]
             }
           ]
         }
@@ -3974,6 +4115,76 @@
               "indizio": "Si fa con il latte di bufala"
             }
           ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo della Campania?",
+              "r": [
+                "Napoli"
+              ]
+            },
+            {
+              "d": "Come si chiama il vulcano che nel 79 d.C. distrusse Pompei ed Ercolano?",
+              "r": [
+                "Vesuvio",
+                "il Vesuvio"
+              ]
+            },
+            {
+              "d": "Come si chiama l'isola dell'Arcipelago Campano famosa per la Grotta Azzurra?",
+              "r": [
+                "Capri"
+              ]
+            },
+            {
+              "d": "Come si chiama l'area vulcanica vicino a Napoli con molte solfatare?",
+              "r": [
+                "Campi Flegrei",
+                "i Campi Flegrei"
+              ]
+            },
+            {
+              "d": "Come si chiama il fiume che forma la Pianura Campana?",
+              "r": [
+                "Volturno",
+                "il Volturno"
+              ]
+            },
+            {
+              "d": "Come si chiama la penisola tra il Golfo di Napoli e il Golfo di Salerno?",
+              "r": [
+                "Penisola Sorrentina",
+                "Sorrentina",
+                "la Penisola Sorrentina"
+              ]
+            },
+            {
+              "d": "Quale famoso formaggio si ottiene dal latte di bufala?",
+              "r": [
+                "mozzarella",
+                "mozzarella di bufala",
+                "la mozzarella"
+              ]
+            },
+            {
+              "d": "Come si chiama la grande reggia fatta costruire dai re di Napoli, vicino a Caserta?",
+              "r": [
+                "Reggia di Caserta",
+                "la Reggia di Caserta"
+              ]
+            },
+            {
+              "d": "Come si chiamano i pomodori campani famosi per la salsa?",
+              "r": [
+                "San Marzano",
+                "pomodori San Marzano",
+                "i pomodori di San Marzano"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4363,6 +4574,75 @@
             {
               "p": "BERGAMOTTO",
               "indizio": "Agrume caratteristico"
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo della Calabria?",
+              "r": [
+                "Catanzaro"
+              ]
+            },
+            {
+              "d": "Come si chiama lo stretto che separa la Calabria dalla Sicilia?",
+              "r": [
+                "Stretto di Messina",
+                "Messina",
+                "lo Stretto di Messina"
+              ]
+            },
+            {
+              "d": "L'Appennino Calabro ha tre gruppi montuosi: Pollino, Sila e un terzo, più a sud. Come si chiama?",
+              "r": [
+                "Aspromonte",
+                "l'Aspromonte"
+              ]
+            },
+            {
+              "d": "Qual è il fiume più lungo della Calabria?",
+              "r": [
+                "Crati",
+                "il Crati"
+              ]
+            },
+            {
+              "d": "Qual è la pianura più grande della costa ionica calabrese?",
+              "r": [
+                "Piana di Sibari",
+                "Sibari",
+                "la Piana di Sibari"
+              ]
+            },
+            {
+              "d": "Qual è il simbolo piccante della Calabria?",
+              "r": [
+                "peperoncino",
+                "il peperoncino"
+              ]
+            },
+            {
+              "d": "Come si chiama l'agrume tipico della Calabria che si usa per i profumi?",
+              "r": [
+                "bergamotto",
+                "il bergamotto"
+              ]
+            },
+            {
+              "d": "Da quale cittadina calabrese partono i traghetti per la Sicilia?",
+              "r": [
+                "Villa San Giovanni"
+              ]
+            },
+            {
+              "d": "Come si chiamano le famose statue greche conservate nel Museo di Reggio Calabria?",
+              "r": [
+                "Bronzi di Riace",
+                "i Bronzi di Riace"
+              ]
             }
           ]
         }
@@ -4759,6 +5039,77 @@
             {
               "p": "AGRUMI",
               "indizio": "Arance, mandarini e limoni"
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo della Sicilia?",
+              "r": [
+                "Palermo"
+              ]
+            },
+            {
+              "d": "Come si chiama il maggior vulcano attivo d'Europa, in Sicilia?",
+              "r": [
+                "Etna",
+                "l'Etna"
+              ]
+            },
+            {
+              "d": "Qual è la pianura più vasta della Sicilia?",
+              "r": [
+                "Piana di Catania",
+                "la Piana di Catania"
+              ]
+            },
+            {
+              "d": "Come si chiama il vento caldo che arriva dall'Africa?",
+              "r": [
+                "scirocco",
+                "lo scirocco"
+              ]
+            },
+            {
+              "d": "Come si chiamano le isole di fronte a Trapani?",
+              "r": [
+                "Egadi",
+                "Isole Egadi",
+                "le Egadi"
+              ]
+            },
+            {
+              "d": "Come si chiamano le isole vulcaniche a nord della Sicilia, nel Tirreno?",
+              "r": [
+                "Eolie",
+                "Isole Eolie",
+                "le Eolie"
+              ]
+            },
+            {
+              "d": "In quale città siciliana si trova la Valle dei Templi?",
+              "r": [
+                "Agrigento"
+              ]
+            },
+            {
+              "d": "Come si chiamano le marionette di legno con l'armatura, tipiche della Sicilia?",
+              "r": [
+                "pupi",
+                "i pupi",
+                "Pupi",
+                "i Pupi"
+              ]
+            },
+            {
+              "d": "Arance, limoni e mandarini sono frutti di cui la Sicilia è la prima produttrice italiana. Come si chiama questo gruppo di frutti?",
+              "r": [
+                "agrumi",
+                "gli agrumi"
+              ]
             }
           ]
         }
@@ -5166,6 +5517,79 @@
             {
               "p": "TIRSO",
               "indizio": "Uno dei fiumi principali"
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo della Sardegna?",
+              "r": [
+                "Cagliari"
+              ]
+            },
+            {
+              "d": "Come si chiama il monte più alto della Sardegna?",
+              "r": [
+                "Gennargentu",
+                "il Gennargentu"
+              ]
+            },
+            {
+              "d": "Come si chiama la pianura più vasta della Sardegna, tra Oristano e Cagliari?",
+              "r": [
+                "Campidano",
+                "il Campidano"
+              ]
+            },
+            {
+              "d": "Come si chiama lo stretto che separa la Sardegna dalla Corsica?",
+              "r": [
+                "Bocche di Bonifacio",
+                "le Bocche di Bonifacio"
+              ]
+            },
+            {
+              "d": "Come si chiamano le antiche costruzioni di pietra dell'Età del Bronzo, tipiche della Sardegna?",
+              "r": [
+                "nuraghi",
+                "nuraghe",
+                "i nuraghi",
+                "il nuraghe"
+              ]
+            },
+            {
+              "d": "Da quale albero si ricava il sughero?",
+              "r": [
+                "quercia da sughero",
+                "quercia",
+                "la quercia da sughero"
+              ]
+            },
+            {
+              "d": "Quale lingua minoritaria si parla ad Alghero?",
+              "r": [
+                "catalano",
+                "il catalano"
+              ]
+            },
+            {
+              "d": "Qual è la maggiore risorsa economica della Sardegna, concentrata sulle coste?",
+              "r": [
+                "turismo",
+                "il turismo"
+              ]
+            },
+            {
+              "d": "Quali animali, allevati in grandi greggi, danno il latte per i formaggi sardi?",
+              "r": [
+                "pecore",
+                "le pecore",
+                "ovini",
+                "gli ovini"
+              ]
             }
           ]
         }
@@ -6799,6 +7223,73 @@
             {
               "p": "TRANSUMANZA",
               "indizio": "Spostamento stagionale delle greggi"
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo del Molise?",
+              "r": [
+                "Campobasso"
+              ]
+            },
+            {
+              "d": "Qual è l'altra provincia del Molise, oltre a Campobasso?",
+              "r": [
+                "Isernia"
+              ]
+            },
+            {
+              "d": "Fino a quale anno il Molise ha fatto parte dell'Abruzzo?",
+              "r": [
+                "1963"
+              ]
+            },
+            {
+              "d": "Come si chiamano i monti del Molise che confinano con la Campania?",
+              "r": [
+                "Matese",
+                "Monti del Matese",
+                "il Matese",
+                "i Monti del Matese"
+              ]
+            },
+            {
+              "d": "Come si chiama il fiume che attraversa il Molise e forma un'ampia vallata?",
+              "r": [
+                "Biferno",
+                "il Biferno"
+              ]
+            },
+            {
+              "d": "Come si chiama lo spostamento stagionale delle greggi tra montagna e pianura?",
+              "r": [
+                "transumanza",
+                "la transumanza"
+              ]
+            },
+            {
+              "d": "In quale località del Molise si producono campane in bronzo?",
+              "r": [
+                "Agnone"
+              ]
+            },
+            {
+              "d": "Quale cittadina costiera è la principale località turistica balneare del Molise?",
+              "r": [
+                "Termoli"
+              ]
+            },
+            {
+              "d": "Quale mare bagna il breve tratto di costa del Molise?",
+              "r": [
+                "Adriatico",
+                "Mar Adriatico",
+                "il Mar Adriatico"
+              ]
             }
           ]
         }
@@ -12063,6 +12554,76 @@
               "transumanza"
             ]
           }
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Scrivi la risposta",
+          "domande": [
+            {
+              "d": "Qual è il capoluogo dell'Abruzzo?",
+              "r": [
+                "L'Aquila",
+                "Aquila"
+              ]
+            },
+            {
+              "d": "Come si chiama la cima più alta dell'Appennino Abruzzese, nel Gran Sasso?",
+              "r": [
+                "Corno Grande",
+                "il Corno Grande"
+              ]
+            },
+            {
+              "d": "Come si chiama la seconda cima più alta dell'Appennino Abruzzese?",
+              "r": [
+                "Maiella",
+                "la Maiella"
+              ]
+            },
+            {
+              "d": "Come si chiama la conca pianeggiante abruzzese un tempo occupata da un lago e poi bonificata?",
+              "r": [
+                "Piana del Fucino",
+                "Fucino",
+                "la Piana del Fucino"
+              ]
+            },
+            {
+              "d": "Come si chiama l'antica macchina da pesca tipica della costa abruzzese?",
+              "r": [
+                "trabocco",
+                "il trabocco"
+              ]
+            },
+            {
+              "d": "Quale vino rosso abruzzese è molto noto? (Montepulciano d'...)",
+              "r": [
+                "Montepulciano d'Abruzzo",
+                "Abruzzo",
+                "Montepulciano"
+              ]
+            },
+            {
+              "d": "Quale spezia gialla, usata anche in cucina, è uno dei prodotti agricoli più tipici dell'Abruzzo?",
+              "r": [
+                "zafferano",
+                "lo zafferano"
+              ]
+            },
+            {
+              "d": "In quale anno un forte terremoto colpì L'Aquila?",
+              "r": [
+                "2009"
+              ]
+            },
+            {
+              "d": "Con quale Regione confina l'Abruzzo a nord?",
+              "r": [
+                "Marche",
+                "le Marche"
+              ]
+            }
+          ]
         }
       ]
     },

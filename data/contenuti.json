@@ -1,6 +1,6 @@
 {
-  "versione": 18,
-  "aggiornato": "2026-12-07",
+  "versione": 19,
+  "aggiornato": "2026-12-10",
   "materie": {
     "matematica": {
       "nome": "Matematica",
@@ -12563,6 +12563,859 @@
             "Spingeva avanti a sé i buoi",
             "arava bianchi prati",
             "e seminava un nero seme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ing-whatsthematter",
+      "materia": "inglese",
+      "titolo": "What's the matter? (i malanni)",
+      "fonte": "Libro di inglese, Unit 3, pag. 46-47 e 58",
+      "parole": [
+        "what's the matter",
+        "ache",
+        "sore throat",
+        "temperature",
+        "cough"
+      ],
+      "pagine": [
+        46,
+        47,
+        58
+      ],
+      "giochi": [
+        {
+          "tipo": "abbina",
+          "titolo": "Che cosa hai?",
+          "coppie": [
+            [
+              "headache",
+              "mal di testa"
+            ],
+            [
+              "toothache",
+              "mal di denti"
+            ],
+            [
+              "earache",
+              "mal d'orecchio"
+            ],
+            [
+              "sore throat",
+              "mal di gola"
+            ],
+            [
+              "cough",
+              "tosse"
+            ],
+            [
+              "cold",
+              "raffreddore"
+            ],
+            [
+              "backache",
+              "mal di schiena"
+            ],
+            [
+              "stomach ache",
+              "mal di pancia"
+            ],
+            [
+              "temperature",
+              "febbre"
+            ],
+            [
+              "pain in the knee",
+              "dolore al ginocchio"
+            ]
+          ]
+        },
+        {
+          "tipo": "memory",
+          "titolo": "Parte del corpo e malanno",
+          "coppie": [
+            [
+              "tooth",
+              "toothache"
+            ],
+            [
+              "ear",
+              "earache"
+            ],
+            [
+              "head",
+              "headache"
+            ],
+            [
+              "back",
+              "backache"
+            ],
+            [
+              "stomach",
+              "stomach ache"
+            ],
+            [
+              "throat",
+              "sore throat"
+            ]
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Come si dice?",
+          "domande": [
+            {
+              "d": "Hai la tosse. Come lo dici in inglese?",
+              "r": [
+                "cough",
+                "cold",
+                "headache",
+                "earache"
+              ]
+            },
+            {
+              "d": "Che cosa significa \"temperature\" parlando di salute?",
+              "r": [
+                "febbre",
+                "temperatura del forno",
+                "tosse",
+                "mal di gola"
+              ]
+            },
+            {
+              "d": "Hai male a un ginocchio. Quale espressione usi?",
+              "r": [
+                "pain in the knee",
+                "pain in the foot",
+                "sore throat",
+                "backache"
+              ]
+            },
+            {
+              "d": "Il tuo amico non riesce a mangiare perché gli fa male un dente. Che cosa ha?",
+              "r": [
+                "He has got a toothache.",
+                "He has got a headache.",
+                "He has got a cold.",
+                "He has got an earache."
+              ]
+            },
+            {
+              "d": "Come si dice \"mal di gola\" in inglese?",
+              "r": [
+                "sore throat",
+                "toothache",
+                "stomach ache",
+                "cough"
+              ]
+            },
+            {
+              "d": "Come si dice \"raffreddore\"?",
+              "r": [
+                "cold",
+                "cough",
+                "temperature",
+                "backache"
+              ]
+            },
+            {
+              "d": "Come si chiede \"Che cosa hai?\" a un amico che sta male?",
+              "r": [
+                "What's the matter?",
+                "What's your name?",
+                "How old are you?",
+                "Where are you from?"
+              ]
+            },
+            {
+              "d": "Una bambina ha una mano sulla pancia e fa una smorfia. Che cosa ha?",
+              "r": [
+                "a stomach ache",
+                "a backache",
+                "an earache",
+                "a cough"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Have got",
+          "frasi": [
+            {
+              "f": "She has got a ___ . (la bambina ha la febbre)",
+              "r": [
+                "temperature",
+                "cough",
+                "knee"
+              ]
+            },
+            {
+              "f": "I've got a ___ and an earache. (ho la tosse)",
+              "r": [
+                "cough",
+                "knee",
+                "medicine"
+              ]
+            },
+            {
+              "f": "I've got a pain in my ___ . (nel ginocchio)",
+              "r": [
+                "knee",
+                "throat",
+                "tooth"
+              ]
+            },
+            {
+              "f": "Have you got any ___ for me? (medicine = medicina)",
+              "r": [
+                "medicine",
+                "matter",
+                "knee"
+              ]
+            },
+            {
+              "f": "What's the ___ with number 8? (cosa succede al numero 8?)",
+              "r": [
+                "matter",
+                "ache",
+                "cough"
+              ]
+            },
+            {
+              "f": "He has got a sore ___ . (mal di gola)",
+              "r": [
+                "throat",
+                "ear",
+                "back"
+              ]
+            },
+            {
+              "f": "She's got a pain in her ___ . (nel ginocchio)",
+              "r": [
+                "knee",
+                "cold",
+                "cough"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "componi",
+          "titolo": "Let's rhyme!",
+          "istruzione": "Metti le parole in ordine e rimetti insieme la filastrocca.",
+          "frasi": [
+            "I've got a cough, and an earache",
+            "I've got a pain in my knee",
+            "I've got a temperature and a backache",
+            "Have you got any medicine for me"
+          ]
+        },
+        {
+          "tipo": "anagramma",
+          "titolo": "Lettere in disordine",
+          "parole": [
+            {
+              "p": "HEADACHE",
+              "indizio": "mal di testa"
+            },
+            {
+              "p": "TOOTHACHE",
+              "indizio": "mal di denti"
+            },
+            {
+              "p": "COUGH",
+              "indizio": "tosse"
+            },
+            {
+              "p": "BACKACHE",
+              "indizio": "mal di schiena"
+            },
+            {
+              "p": "EARACHE",
+              "indizio": "mal d'orecchio"
+            },
+            {
+              "p": "TEMPERATURE",
+              "indizio": "febbre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sci-ossa-scheletro",
+      "materia": "scienze",
+      "titolo": "Le ossa e lo scheletro",
+      "fonte": "Scienze 5, pag. 46-47",
+      "parole": [
+        "ossa",
+        "osso",
+        "scheletro",
+        "articolazion"
+      ],
+      "pagine": [
+        46,
+        47
+      ],
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "Le nostre ossa",
+          "domande": [
+            {
+              "d": "Quali sono le ossa lunghe?",
+              "r": [
+                "quelle delle braccia e delle gambe",
+                "quelle del cranio",
+                "quelle della mano",
+                "quelle della colonna vertebrale"
+              ]
+            },
+            {
+              "d": "Le ossa del cranio e del bacino che tipo di ossa sono?",
+              "r": [
+                "piatte",
+                "lunghe",
+                "corte",
+                "irregolari"
+              ]
+            },
+            {
+              "d": "Le ossa che formano la mano che tipo di ossa sono?",
+              "r": [
+                "corte",
+                "lunghe",
+                "piatte",
+                "irregolari"
+              ]
+            },
+            {
+              "d": "Le ossa della colonna vertebrale sono ossa…",
+              "r": [
+                "irregolari",
+                "lunghe",
+                "piatte",
+                "corte"
+              ]
+            },
+            {
+              "d": "Che cosa si trova nella parte centrale di un osso?",
+              "r": [
+                "il midollo osseo",
+                "l'osso compatto",
+                "il muscolo",
+                "la pelle"
+              ]
+            },
+            {
+              "d": "Com'è l'esterno di un osso?",
+              "r": [
+                "duro, liscio e compatto",
+                "morbido e spugnoso",
+                "vuoto",
+                "pieno di midollo"
+              ]
+            },
+            {
+              "d": "Che cosa sono le articolazioni?",
+              "r": [
+                "le parti dove le ossa si congiungono",
+                "i muscoli delle gambe",
+                "le ossa più lunghe",
+                "gli organi protetti dallo scheletro"
+              ]
+            },
+            {
+              "d": "A che cosa servono insieme le ossa e le articolazioni?",
+              "r": [
+                "a formare lo scheletro",
+                "a digerire il cibo",
+                "a respirare",
+                "a vedere"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Che tipo di osso è?",
+          "gruppi": {
+            "Lunghe": [
+              "braccia",
+              "gambe",
+              "femore",
+              "omero"
+            ],
+            "Piatte": [
+              "cranio",
+              "bacino",
+              "costole",
+              "sterno"
+            ],
+            "Corte": [
+              "ossa della mano",
+              "ossa del piede"
+            ],
+            "Irregolari": [
+              "colonna vertebrale",
+              "vertebre"
+            ]
+          }
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Articolazioni",
+          "gruppi": {
+            "Mobili": [
+              "ginocchio",
+              "gomito",
+              "mascelle"
+            ],
+            "Semimobili": [
+              "colonna vertebrale"
+            ],
+            "Fisse": [
+              "ossa del cranio"
+            ]
+          }
+        },
+        {
+          "tipo": "verofalso",
+          "titolo": "Vero o falso?",
+          "frasi": [
+            {
+              "f": "Lo scheletro di un adulto è formato da circa 200-212 ossa.",
+              "v": true
+            },
+            {
+              "f": "Appena nati abbiamo meno ossa di un adulto.",
+              "v": false
+            },
+            {
+              "f": "Le ossa dei neonati sono molli e flessibili e con la crescita si induriscono.",
+              "v": true
+            },
+            {
+              "f": "Lo scheletro protegge i nostri organi interni.",
+              "v": true
+            },
+            {
+              "f": "Le ossa della mano sono 27.",
+              "v": true
+            },
+            {
+              "f": "All'interno dell'osso c'è solo osso compatto, senza midollo.",
+              "v": false
+            },
+            {
+              "f": "Il cranio ha articolazioni mobili.",
+              "v": false
+            },
+            {
+              "f": "Le ossa non sono tutte uguali: ci sono ossa lunghe, piatte, corte e irregolari.",
+              "v": true
+            }
+          ]
+        },
+        {
+          "tipo": "abbina",
+          "titolo": "Ossa e nomi",
+          "coppie": [
+            [
+              "cranio",
+              "la testa"
+            ],
+            [
+              "omero",
+              "il braccio"
+            ],
+            [
+              "femore",
+              "la coscia"
+            ],
+            [
+              "rotula",
+              "il ginocchio"
+            ],
+            [
+              "costole",
+              "il torace"
+            ],
+            [
+              "radio e ulna",
+              "l'avambraccio"
+            ],
+            [
+              "tibia e perone",
+              "la gamba sotto il ginocchio"
+            ],
+            [
+              "clavicola",
+              "la spalla"
+            ]
+          ]
+        },
+        {
+          "tipo": "completa",
+          "titolo": "Completa lo scheletro",
+          "frasi": [
+            {
+              "f": "Lo scheletro ci sostiene, ci permette di muoverci e ___ i nostri organi interni.",
+              "r": [
+                "protegge",
+                "digerisce",
+                "scalda"
+              ]
+            },
+            {
+              "f": "Le ossa dei neonati sono molto più molli e ___ .",
+              "r": [
+                "flessibili",
+                "dure",
+                "spugnose"
+              ]
+            },
+            {
+              "f": "Appena nati abbiamo più di ___ ossa, poi alcune si uniscono.",
+              "r": [
+                "300",
+                "100",
+                "27"
+              ]
+            },
+            {
+              "f": "Le articolazioni ___ , come quelle del cranio, non permettono movimento.",
+              "r": [
+                "fisse",
+                "mobili",
+                "semimobili"
+              ]
+            },
+            {
+              "f": "Nella parte centrale di ogni osso si trova il ___ osseo.",
+              "r": [
+                "midollo",
+                "muscolo",
+                "sangue"
+              ]
+            },
+            {
+              "f": "L'interno dell'osso è ___ , l'esterno è duro e compatto.",
+              "r": [
+                "spugnoso",
+                "liscio",
+                "vuoto"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "anagramma",
+          "titolo": "Parole di ossa",
+          "parole": [
+            {
+              "p": "SCHELETRO",
+              "indizio": "sostiene il corpo"
+            },
+            {
+              "p": "ROTULA",
+              "indizio": "l'osso del ginocchio"
+            },
+            {
+              "p": "MIDOLLO",
+              "indizio": "sta dentro l'osso"
+            },
+            {
+              "p": "CRANIO",
+              "indizio": "protegge il cervello"
+            },
+            {
+              "p": "FEMORE",
+              "indizio": "l'osso più lungo della gamba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ita-racconto-storico",
+      "materia": "italiano",
+      "titolo": "Il racconto storico: Tra maggiore e minore e Nell'insula",
+      "fonte": "Letture 5, pag. 30-31 e 34-35",
+      "parole": [
+        "racconto storico",
+        "insula",
+        "tra maggiore e minore"
+      ],
+      "pagine": [
+        30,
+        31,
+        34,
+        35
+      ],
+      "libro": "letture",
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "Tra maggiore e minore",
+          "domande": [
+            {
+              "d": "Nel racconto \"Tra maggiore e minore\" il protagonista sta su un albero. Che cosa gli succede all'improvviso?",
+              "r": [
+                "ha un capogiro e gli sembra che l'albero giri",
+                "cade dall'albero",
+                "vede un uccello rarissimo",
+                "si addormenta"
+              ]
+            },
+            {
+              "d": "A chi pensa il protagonista quando chiude gli occhi?",
+              "r": [
+                "ai suoi fratelli, maggiore e minore, e alla sua pagella",
+                "ai suoi amici di scuola",
+                "ai nonni",
+                "al suo cane"
+              ]
+            },
+            {
+              "d": "Che cosa faceva il fratello maggiore tutto il giorno?",
+              "r": [
+                "stava sdraiato a bordo piscina",
+                "studiava",
+                "giocava a calcio",
+                "aiutava in cucina"
+              ]
+            },
+            {
+              "d": "Che cosa ordinava il fratello minore al protagonista in cambio di una mancetta?",
+              "r": [
+                "di rifargli il letto e mettere a posto la stanza",
+                "di portargli la merenda",
+                "di fare i compiti",
+                "di giocare con lui"
+              ]
+            },
+            {
+              "d": "Perché il padre non si era accorto della bella pagella del protagonista?",
+              "r": [
+                "era occupato con i voti penosi di Donovan e con i complimenti ad Adrian",
+                "era in viaggio",
+                "non gli importava la scuola",
+                "non l'aveva ricevuta"
+              ]
+            },
+            {
+              "d": "Quando il protagonista apre gli occhi, che cosa si accorge di avere ancora sulla spalla?",
+              "r": [
+                "uno strofinaccio bianco e rosso",
+                "un cappello",
+                "uno zaino",
+                "una foglia"
+              ]
+            },
+            {
+              "d": "Il protagonista si sente \"schiacciato\" tra i fratelli. Che cosa significa?",
+              "r": [
+                "che nessuno si accorge di lui",
+                "che i fratelli lo picchiano",
+                "che ha poco spazio in casa",
+                "che è il più piccolo"
+              ]
+            },
+            {
+              "d": "Che cosa significa il verbo \"balenare\" in \"fasci di luce balenavano tra le foglie\"?",
+              "r": [
+                "apparire improvvisamente",
+                "nuotare come una balena",
+                "scomparire",
+                "diventare grandi"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "ordina",
+          "titolo": "Che cosa succede?",
+          "istruzione": "Metti i fatti nell'ordine in cui accadono nel racconto.",
+          "elementi": [
+            "Il protagonista guarda verso l'alto tra i rami",
+            "Ha un capogiro e chiude gli occhi",
+            "Pensa ai fratelli e alla pagella",
+            "Apre gli occhi e vede lo strofinaccio sulla spalla",
+            "Pensa alla pila di piatti che lo aspetta a casa"
+          ]
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Nell'insula",
+          "domande": [
+            {
+              "d": "Come si chiama il protagonista del racconto \"Nell'insula\"?",
+              "r": [
+                "Demetrio",
+                "Setia",
+                "Caio",
+                "Amulio"
+              ]
+            },
+            {
+              "d": "In quale quartiere di Roma antica si svolge la scena?",
+              "r": [
+                "la Suburra",
+                "il Colosseo",
+                "il Foro",
+                "il Campidoglio"
+              ]
+            },
+            {
+              "d": "Che cos'è un'insula nell'antica Roma?",
+              "r": [
+                "un grande fabbricato diviso in piccoli appartamenti in affitto",
+                "una piccola isola",
+                "una villa con giardino",
+                "un tempio"
+              ]
+            },
+            {
+              "d": "Perché nessun Romano benestante si sarebbe avventurato nella Suburra senza scorta?",
+              "r": [
+                "era una zona pericolosa",
+                "era troppo lontana",
+                "c'era una guerra",
+                "era vietato"
+              ]
+            },
+            {
+              "d": "Che cosa compra Demetrio da Amulio?",
+              "r": [
+                "frutta secca, pane, formaggio e dolcetti al miele",
+                "armi",
+                "stoffe",
+                "vino"
+              ]
+            },
+            {
+              "d": "Chi abitava nell'insula di Aurelia Fabia?",
+              "r": [
+                "cittadini romani e stranieri di condizioni modeste",
+                "solo senatori",
+                "solo schiavi",
+                "solo soldati"
+              ]
+            },
+            {
+              "d": "Come riuscivano a comunicare i bambini di origini diverse che giocavano insieme?",
+              "r": [
+                "parlavano lingue diverse ma si capivano sempre",
+                "parlavano tutti latino",
+                "non si parlavano",
+                "usavano solo disegni"
+              ]
+            },
+            {
+              "d": "Perché i racconti storici sono \"verosimili\"?",
+              "r": [
+                "i fatti potrebbero essere davvero accaduti in quell'epoca",
+                "sono scritti da storici",
+                "sono tutti veri",
+                "non hanno personaggi"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "categorie",
+          "titolo": "Storico o inventato?",
+          "gruppi": {
+            "Personaggio storico": [
+              "Nerone",
+              "l'imperatore di Roma"
+            ],
+            "Personaggio inventato": [
+              "Demetrio",
+              "Setia l'egiziano",
+              "Lina",
+              "Caxilla",
+              "Clelia"
+            ]
+          }
+        },
+        {
+          "tipo": "completa",
+          "titolo": "L'ambientazione",
+          "frasi": [
+            {
+              "f": "La Suburra era la zona dei quartieri ___ dell'antica Roma.",
+              "r": [
+                "popolari",
+                "ricchi",
+                "nuovi"
+              ]
+            },
+            {
+              "f": "Un'insula è un grande fabbricato diviso in piccoli ___ .",
+              "r": [
+                "appartamenti",
+                "templi",
+                "giardini"
+              ]
+            },
+            {
+              "f": "Nel racconto storico i fatti sono ___ per l'epoca storica.",
+              "r": [
+                "verosimili",
+                "impossibili",
+                "fantastici"
+              ]
+            },
+            {
+              "f": "Caio Flavio, il padre di Clelia, morì combattendo contro i ___ .",
+              "r": [
+                "Parti",
+                "Greci",
+                "Persiani"
+              ]
+            },
+            {
+              "f": "Caio Flavio era stato mandato in guerra per ___ perché aveva sfidato l'imperatore Nerone.",
+              "r": [
+                "vendetta",
+                "premio",
+                "gioco"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verofalso",
+          "titolo": "Vero o falso?",
+          "frasi": [
+            {
+              "f": "Demetrio ha tredici anni.",
+              "v": true
+            },
+            {
+              "f": "Nel racconto storico compaiono sia personaggi storici sia personaggi inventati.",
+              "v": true
+            },
+            {
+              "f": "Aurelia Fabia, la madre di Demetrio, apparteneva a una delle più antiche e nobili famiglie romane.",
+              "v": true
+            },
+            {
+              "f": "Demetrio nasconde il broncio perché non vuole parlare di Clelia con la madre e Caxilla.",
+              "v": true
+            },
+            {
+              "f": "Le mamme dell'insula gareggiavano per stabilire quale minestra fosse la più buona.",
+              "v": true
+            },
+            {
+              "f": "Nerone è un personaggio inventato dall'autrice.",
+              "v": false
+            }
           ]
         }
       ]

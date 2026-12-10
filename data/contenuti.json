@@ -1,5 +1,5 @@
 {
-  "versione": 20,
+  "versione": 21,
   "aggiornato": "2026-12-10",
   "materie": {
     "matematica": {
@@ -12275,7 +12275,7 @@
               ]
             },
             {
-              "d": "Che cos'è il trabocco, tipico della costa adriatica?",
+              "d": "Che cos'è il trabucco, tipico della costa adriatica?",
               "r": [
                 "un'antica macchina con cui si manovrano le reti da pesca",
                 "un tipo di vino",
@@ -12286,7 +12286,7 @@
             {
               "d": "Guarda la foto. Che cos'è questa costruzione, tipica della costa adriatica?",
               "r": [
-                "un trabocco: una macchina per manovrare le reti da pesca",
+                "un trabucco: una macchina per manovrare le reti da pesca",
                 "una torre di un osservatorio",
                 "un mulino a vento",
                 "un faro"
@@ -12506,7 +12506,7 @@
               "Osservatorio astronomico"
             ],
             [
-              "Trabocco",
+              "Trabucco",
               "macchina da pesca"
             ],
             [
@@ -12591,6 +12591,8 @@
             {
               "d": "Come si chiama l'antica macchina da pesca tipica della costa abruzzese?",
               "r": [
+                "trabucco",
+                "il trabucco",
                 "trabocco",
                 "il trabocco"
               ]

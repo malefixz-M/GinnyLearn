@@ -1,6 +1,6 @@
 {
-  "versione": 21,
-  "aggiornato": "2026-12-10",
+  "versione": 22,
+  "aggiornato": "2026-12-12",
   "materie": {
     "matematica": {
       "nome": "Matematica",
@@ -125,52 +125,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "I santuari erano un elemento di unione del popolo greco.",
-              "v": true
-            },
-            {
-              "f": "Ogni santuario apparteneva a una sola polis.",
-              "v": false
-            },
-            {
-              "f": "I santuari erano aree piccole, con un solo tempio.",
-              "v": false
-            },
-            {
-              "f": "I santuari non potevano essere violati dalla guerra.",
-              "v": true
-            },
-            {
-              "f": "Gli oracoli potevano cambiare le decisioni di una polis.",
-              "v": true
-            },
-            {
-              "f": "Tutti potevano entrare nella cella del tempio.",
-              "v": false
-            },
-            {
-              "f": "L'altare si trovava all'esterno del tempio.",
-              "v": true
-            },
-            {
-              "f": "Nell'antichità i templi erano tutti bianchi.",
-              "v": false
-            },
-            {
-              "f": "I Greci erano politeisti: credevano in molti dèi.",
-              "v": true
-            },
-            {
-              "f": "Nei santuari nessuno saccheggiava i tesori per paura degli dèi.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Le parti del tempio",
           "frasi": [
@@ -269,30 +223,6 @@
               "area sacra"
             ]
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Atene, Sparta o santuari?",
-          "gruppi": {
-            "Atene": [
-              "democrazia",
-              "ecclesia",
-              "nascita del teatro",
-              "tutti i cittadini governano"
-            ],
-            "Sparta": [
-              "oligarchia",
-              "spartiati",
-              "pochi cittadini governano"
-            ],
-            "Santuari": [
-              "Olimpia",
-              "Delfi",
-              "oracoli",
-              "tesori",
-              "stadio"
-            ]
-          }
         },
         {
           "tipo": "anagramma",
@@ -523,66 +453,6 @@
               ]
             }
           ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Giusta o sbagliata?",
-          "frasi": [
-            {
-              "f": "\"There are some pens on the desk.\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"I haven't got some friends here.\" è corretta.",
-              "v": false
-            },
-            {
-              "f": "\"Is there any milk?\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"There aren't any trees in the park.\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"Are there some chairs?\" è la forma più giusta per una domanda normale.",
-              "v": false
-            },
-            {
-              "f": "\"Would you like some tea?\" è corretta, perché è un'offerta.",
-              "v": true
-            },
-            {
-              "f": "Any si usa nelle frasi affermative.",
-              "v": false
-            },
-            {
-              "f": "Some e any si usano con i nomi plurali e con quelli che non si contano (milk, water, bread).",
-              "v": true
-            }
-          ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Metti some o any",
-          "gruppi": {
-            "some": [
-              "There are ___ dogs.",
-              "I've got ___ crayons.",
-              "There is ___ rice.",
-              "Would you like ___ tea?",
-              "She has ___ friends.",
-              "Can I have ___ bread?"
-            ],
-            "any": [
-              "Are there ___ dogs?",
-              "I haven't got ___ crayons.",
-              "Is there ___ rice?",
-              "There isn't ___ tea.",
-              "Has she got ___ friends?",
-              "We don't need ___ bread."
-            ]
-          }
         },
         {
           "tipo": "abbina",
@@ -1062,44 +932,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La mediana è il valore intermedio in una serie ordinata di numeri.",
-              "v": true
-            },
-            {
-              "f": "La moda è il dato con la frequenza minore.",
-              "v": false
-            },
-            {
-              "f": "La media aritmetica riassume un insieme di dati con un solo numero.",
-              "v": true
-            },
-            {
-              "f": "Per trovare la mediana non serve mettere i dati in ordine.",
-              "v": false
-            },
-            {
-              "f": "La frequenza è il numero di volte che un dato si presenta.",
-              "v": true
-            },
-            {
-              "f": "Nel libro, la media delle altezze della classe è 138,8 cm.",
-              "v": true
-            },
-            {
-              "f": "Nel libro, la moda delle altezze è 150 cm.",
-              "v": false
-            },
-            {
-              "f": "La media di 5, 5, 5 è 5.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "abbina",
           "titolo": "Parola e significato",
           "coppie": [
@@ -1350,44 +1182,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "7,3 è uguale a 7,300.",
-              "v": true
-            },
-            {
-              "f": "0,57 è maggiore di 0,571.",
-              "v": false
-            },
-            {
-              "f": "3,62 è uguale a 3,620.",
-              "v": true
-            },
-            {
-              "f": "15,02 è maggiore di 16,001.",
-              "v": false
-            },
-            {
-              "f": "16,3 arrotondato alle unità diventa 16.",
-              "v": true
-            },
-            {
-              "f": "16,5 arrotondato alle unità diventa 16.",
-              "v": false
-            },
-            {
-              "f": "Se la cifra a destra è 5 o più, si arrotonda per eccesso.",
-              "v": true
-            },
-            {
-              "f": "€ 100,80 arrotondato alle unità diventa € 100.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "ordina",
           "titolo": "In ordine crescente",
           "istruzione": "Tocca i numeri dal più piccolo al più grande",
@@ -1401,28 +1195,6 @@
             "2,88",
             "3,175"
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Per difetto o per eccesso?",
-          "gruppi": {
-            "Per difetto": [
-              "35,3 → 35",
-              "327,12 → 327,1",
-              "159,341 → 159,34",
-              "15,3 → 15",
-              "164 → 160",
-              "83 442 → 83 440"
-            ],
-            "Per eccesso": [
-              "123,79 → 123,80",
-              "68,8 → 69",
-              "5,99 → 6",
-              "89,7 → 90",
-              "87,009 → 87,01",
-              "19,99 → 20"
-            ]
-          }
         },
         {
           "tipo": "abbina",
@@ -1645,24 +1417,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Rocciosi o giganti?",
-          "gruppi": {
-            "Pianeti rocciosi": [
-              "Mercurio",
-              "Venere",
-              "Terra",
-              "Marte"
-            ],
-            "Pianeti giganti": [
-              "Giove",
-              "Saturno",
-              "Urano",
-              "Nettuno"
-            ]
-          }
-        },
-        {
           "tipo": "abbina",
           "titolo": "Chi sono?",
           "coppie": [
@@ -1690,40 +1444,6 @@
               "Urano",
               "gigante di ghiaccio"
             ]
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Il disegno del libro è un modello: le misure reali sono enormi.",
-              "v": true
-            },
-            {
-              "f": "Giove pesa più del doppio di tutti gli altri pianeti insieme.",
-              "v": true
-            },
-            {
-              "f": "Saturno è un pianeta roccioso.",
-              "v": false
-            },
-            {
-              "f": "Su Mercurio di giorno ci sono 430 °C e di notte -180 °C.",
-              "v": true
-            },
-            {
-              "f": "Marte ha un'atmosfera molto densa.",
-              "v": false
-            },
-            {
-              "f": "Sotto le nuvole di Nettuno potrebbe esserci un oceano.",
-              "v": true
-            },
-            {
-              "f": "Tra Marte e Giove c'è la fascia di asteroidi.",
-              "v": true
-            }
           ]
         },
         {
@@ -1873,36 +1593,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Infinito, participio o gerundio?",
-          "gruppi": {
-            "Infinito": [
-              "cercare",
-              "avere visto",
-              "dare",
-              "essere andato",
-              "ridere",
-              "avere studiato"
-            ],
-            "Participio": [
-              "conosciuto",
-              "residente",
-              "invitato",
-              "sbagliato",
-              "invitante",
-              "ripetente"
-            ],
-            "Gerundio": [
-              "dormendo",
-              "essendo arrivati",
-              "avendo raggiunto",
-              "colorando",
-              "cucinando",
-              "saltellando"
-            ]
-          }
-        },
-        {
           "tipo": "abbina",
           "titolo": "Participio presente e passato",
           "coppie": [
@@ -1983,61 +1673,6 @@
                 "Nuotato",
                 "Nuotante"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Verbo, aggettivo o nome?",
-          "gruppi": {
-            "Verbo": [
-              "Perso l'aereo, abbiamo preso il treno",
-              "Il piatto che hai cucinato",
-              "Ho studiato tanto"
-            ],
-            "Aggettivo": [
-              "un piatto invitante",
-              "atleti vincenti",
-              "barare è deludente"
-            ],
-            "Nome": [
-              "la nostra insegnante",
-              "quel cantante",
-              "un ripetente"
-            ]
-          }
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "L'infinito dà informazioni sul numero e sulla persona.",
-              "v": false
-            },
-            {
-              "f": "\"Mangiare\" è un infinito presente.",
-              "v": true
-            },
-            {
-              "f": "\"Perduto\" è un participio presente.",
-              "v": false
-            },
-            {
-              "f": "Il gerundio esprime un'azione legata a un'altra azione.",
-              "v": true
-            },
-            {
-              "f": "\"Andando\" è un infinito.",
-              "v": false
-            },
-            {
-              "f": "\"Essere andato\" è un infinito passato.",
-              "v": true
-            },
-            {
-              "f": "\"Detto\" è un participio passato.",
-              "v": true
             }
           ]
         }
@@ -2170,34 +1805,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Si contano o no?",
-          "gruppi": {
-            "How many (si contano)": [
-              "biscuits",
-              "apples",
-              "tomatoes",
-              "bananas",
-              "oranges",
-              "sandwiches",
-              "pencils",
-              "bars of chocolate"
-            ],
-            "How much (non si contano)": [
-              "salt",
-              "sugar",
-              "milk",
-              "butter",
-              "bread",
-              "water",
-              "ice cream",
-              "homework",
-              "food",
-              "cheese"
-            ]
-          }
-        },
-        {
           "tipo": "completa",
           "titolo": "Some, any, much o many?",
           "frasi": [
@@ -2280,52 +1887,6 @@
                 "much",
                 "some"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Giusta o sbagliata?",
-          "frasi": [
-            {
-              "f": "\"How many food is there for dinner?\" è corretta.",
-              "v": false
-            },
-            {
-              "f": "\"How much is this T-shirt?\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"How many is this T-shirt?\" è corretta.",
-              "v": false
-            },
-            {
-              "f": "\"Are there some sandwiches?\" è corretta.",
-              "v": false
-            },
-            {
-              "f": "\"How many biscuits can you eat?\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"How much salt is there in this soup?\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"How much apples have we got?\" è corretta.",
-              "v": false
-            },
-            {
-              "f": "\"There isn't any ice cream.\" è corretta.",
-              "v": true
-            },
-            {
-              "f": "\"We haven't got some apple juice.\" è corretta.",
-              "v": false
-            },
-            {
-              "f": "Per chiedere il prezzo si usa How much is / How much are.",
-              "v": true
             }
           ]
         },
@@ -2647,86 +2208,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Euro sì o no?",
-          "gruppi": {
-            "Nell'UE con l'euro": [
-              "Italia",
-              "Francia",
-              "Germania",
-              "Spagna",
-              "Grecia",
-              "Croazia",
-              "Bulgaria",
-              "Irlanda"
-            ],
-            "Nell'UE senza euro": [
-              "Svezia",
-              "Danimarca",
-              "Polonia",
-              "Ungheria",
-              "Repubblica Ceca",
-              "Romania"
-            ],
-            "Fuori dall'UE": [
-              "Svizzera",
-              "Norvegia",
-              "Regno Unito",
-              "Islanda"
-            ]
-          }
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "L'Italia è uno dei 6 paesi fondatori.",
-              "v": true
-            },
-            {
-              "f": "Le stelle della bandiera sono tante quanti i paesi.",
-              "v": false
-            },
-            {
-              "f": "Il Parlamento europeo è eletto dai cittadini.",
-              "v": true
-            },
-            {
-              "f": "Tutti i paesi dell'UE usano l'euro.",
-              "v": false
-            },
-            {
-              "f": "La Svizzera fa parte dell'Unione Europea.",
-              "v": false
-            },
-            {
-              "f": "Grazie a Schengen si viaggia tra molti paesi senza controlli alle frontiere.",
-              "v": true
-            },
-            {
-              "f": "La Banca centrale europea ha sede a Roma.",
-              "v": false
-            },
-            {
-              "f": "Il Trattato di Maastricht ha fatto nascere l'Unione Europea.",
-              "v": true
-            },
-            {
-              "f": "Il Regno Unito è uscito dall'Unione Europea.",
-              "v": true
-            },
-            {
-              "f": "Nell'UE ci sono 24 lingue ufficiali.",
-              "v": true
-            },
-            {
-              "f": "La Commissione europea propone le nuove leggi.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa la frase",
           "frasi": [
@@ -2926,52 +2407,6 @@
                 "Le Isole Egadi",
                 "L'Arcipelago Campano"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La Puglia si trova nell'Italia meridionale.",
-              "v": true
-            },
-            {
-              "f": "Il territorio della Puglia è per lo più montuoso.",
-              "v": false
-            },
-            {
-              "f": "Il Gargano è un promontorio roccioso ricoperto da una foresta.",
-              "v": true
-            },
-            {
-              "f": "La Puglia è attraversata da lunghi fiumi.",
-              "v": false
-            },
-            {
-              "f": "Il Tavoliere è un antico fondo marino emerso.",
-              "v": true
-            },
-            {
-              "f": "Le coste sono quasi tutte alte e rocciose.",
-              "v": false
-            },
-            {
-              "f": "I laghi di Varano e di Lesina sono laghi costieri.",
-              "v": true
-            },
-            {
-              "f": "La Puglia è fra le prime Regioni per la produzione di olio e vino.",
-              "v": true
-            },
-            {
-              "f": "Il turismo in Puglia ha poca importanza.",
-              "v": false
-            },
-            {
-              "f": "Il grano duro si usa per produrre la pasta.",
-              "v": true
             }
           ]
         },
@@ -3413,52 +2848,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La Basilicata confina con uno Stato straniero.",
-              "v": false
-            },
-            {
-              "f": "È una delle Regioni meno estese d'Italia.",
-              "v": true
-            },
-            {
-              "f": "Il territorio è soprattutto pianeggiante.",
-              "v": false
-            },
-            {
-              "f": "La costa ionica è bassa e sabbiosa.",
-              "v": true
-            },
-            {
-              "f": "La costa tirrenica è alta e rocciosa.",
-              "v": true
-            },
-            {
-              "f": "È ricca di grandi laghi glaciali.",
-              "v": false
-            },
-            {
-              "f": "Sulle colline argillose ci sono molti calanchi.",
-              "v": true
-            },
-            {
-              "f": "La Basilicata ha una densità di popolazione molto alta.",
-              "v": false
-            },
-            {
-              "f": "A Metaponto c'è un tempio greco dedicato alla dea Era.",
-              "v": true
-            },
-            {
-              "f": "Maratea si trova sul breve tratto di costa tirrenica.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa le frasi",
           "frasi": [
@@ -3590,28 +2979,6 @@
               "viti e ulivi"
             ]
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Territorio o economia?",
-          "gruppi": {
-            "Territorio": [
-              "Monte Pollino",
-              "Monte Vulture",
-              "calanchi",
-              "Piana di Metaponto",
-              "fiumare",
-              "Appennino Lucano"
-            ],
-            "Economia": [
-              "allevamento di bovini",
-              "petrolio e metano",
-              "orticoltura",
-              "artigianato del rame",
-              "pesca",
-              "turismo"
-            ]
-          }
         },
         {
           "tipo": "anagramma",
@@ -3849,52 +3216,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La Campania confina a nord con il Lazio e il Molise.",
-              "v": true
-            },
-            {
-              "f": "La Campania si affaccia sul Mar Adriatico.",
-              "v": false
-            },
-            {
-              "f": "L'Appennino occupa la parte nord-orientale della Regione.",
-              "v": true
-            },
-            {
-              "f": "Il Vesuvio è spento per sempre.",
-              "v": false
-            },
-            {
-              "f": "Napoli si estende su colline, come il Vomero e Posillipo.",
-              "v": true
-            },
-            {
-              "f": "Sulla costa ci sono tre golfi: Napoli, Salerno e Policastro.",
-              "v": true
-            },
-            {
-              "f": "In Campania la disoccupazione è bassa.",
-              "v": false
-            },
-            {
-              "f": "Nelle zone costiere si coltivano i pomodori di San Marzano.",
-              "v": true
-            },
-            {
-              "f": "Il turismo è poco importante.",
-              "v": false
-            },
-            {
-              "f": "Il Parco Nazionale del Vesuvio è nato nel 1995.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa le frasi",
           "frasi": [
@@ -4055,36 +3376,6 @@
               "tipo": "regione"
             }
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Dove lo metto?",
-          "gruppi": {
-            "Agricoltura e allevamento": [
-              "pomodori San Marzano",
-              "tabacco",
-              "agrumi",
-              "bufale",
-              "patate",
-              "suini"
-            ],
-            "Industria e artigianato": [
-              "pastifici",
-              "caseifici",
-              "salsa di pomodoro",
-              "industrie navali",
-              "presepi napoletani",
-              "porcellane"
-            ],
-            "Turismo": [
-              "Pompei",
-              "Ercolano",
-              "Paestum",
-              "Reggia di Caserta",
-              "Capri",
-              "Costa sorrentina"
-            ]
-          }
         },
         {
           "tipo": "anagramma",
@@ -4316,48 +3607,6 @@
                 "Da Crotone",
                 "Da Tropea"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La Calabria è situata nel Centro Italia.",
-              "v": false
-            },
-            {
-              "f": "È in prevalenza pianeggiante.",
-              "v": false
-            },
-            {
-              "f": "È separata dalla Sicilia dallo Stretto di Messina.",
-              "v": true
-            },
-            {
-              "f": "Sul Mar Tirreno le coste sono alte e rocciose.",
-              "v": true
-            },
-            {
-              "f": "I fiumi sono lunghi e sempre pieni d'acqua.",
-              "v": false
-            },
-            {
-              "f": "Ci sono piccole comunità di origine greca e albanese.",
-              "v": true
-            },
-            {
-              "f": "L'industria è molto sviluppata.",
-              "v": false
-            },
-            {
-              "f": "Il porto di Gioia Tauro è molto importante.",
-              "v": true
-            },
-            {
-              "f": "Il turismo è una risorsa fondamentale.",
-              "v": true
             }
           ]
         },
@@ -4780,52 +4029,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La Sicilia è la Regione più grande d'Italia.",
-              "v": true
-            },
-            {
-              "f": "Il territorio è soprattutto pianeggiante.",
-              "v": false
-            },
-            {
-              "f": "La Sicilia è una Regione a statuto speciale.",
-              "v": true
-            },
-            {
-              "f": "È ricca di grandi laghi.",
-              "v": false
-            },
-            {
-              "f": "L'Etna è il maggior vulcano attivo d'Europa.",
-              "v": true
-            },
-            {
-              "f": "Il settore economico più sviluppato è quello primario.",
-              "v": true
-            },
-            {
-              "f": "Fra Trapani e Marsala ci sono ancora molte saline.",
-              "v": true
-            },
-            {
-              "f": "Il turismo è poco importante.",
-              "v": false
-            },
-            {
-              "f": "L'entroterra è la zona più abitata.",
-              "v": false
-            },
-            {
-              "f": "Le Isole Eolie sono la parte emersa di vulcani sottomarini.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa le frasi",
           "frasi": [
@@ -4986,31 +4189,6 @@
               "tipo": "regione"
             }
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Dove lo metto?",
-          "gruppi": {
-            "Agricoltura": [
-              "arance",
-              "limoni",
-              "mandorli",
-              "pistacchi",
-              "ulivi",
-              "viti"
-            ],
-            "Mare": [
-              "tonno",
-              "pesce spada",
-              "saline"
-            ],
-            "Artigianato e arte": [
-              "Pupi",
-              "ceramiche di Caltagirone",
-              "Valle dei Templi",
-              "Barocco di Noto"
-            ]
-          }
         },
         {
           "tipo": "anagramma",
@@ -5243,52 +4421,6 @@
                 "Il greco",
                 "L'albanese"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La Sardegna è una Regione a statuto speciale.",
-              "v": true
-            },
-            {
-              "f": "Il territorio è fatto soprattutto di colline attorno a massicci montuosi.",
-              "v": true
-            },
-            {
-              "f": "I fiumi sono lunghi e navigabili.",
-              "v": false
-            },
-            {
-              "f": "Lungo i fiumi sono stati creati laghi artificiali.",
-              "v": true
-            },
-            {
-              "f": "In Sardegna le piogge sono abbondanti.",
-              "v": false
-            },
-            {
-              "f": "L'allevamento di ovini e caprini è tra le principali risorse.",
-              "v": true
-            },
-            {
-              "f": "Si coltivano soprattutto riso e mais.",
-              "v": false
-            },
-            {
-              "f": "L'industria è molto sviluppata.",
-              "v": false
-            },
-            {
-              "f": "Il sardo è una vera e propria lingua.",
-              "v": true
-            },
-            {
-              "f": "Vicino a Olbia vivono i fenicotteri rosa.",
-              "v": true
             }
           ]
         },
@@ -5784,52 +4916,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "L'Impero persiano si estendeva dall'Egitto fino all'India settentrionale.",
-              "v": true
-            },
-            {
-              "f": "I Persiani vivevano all'inizio tra la Mesopotamia e il fiume Indo.",
-              "v": true
-            },
-            {
-              "f": "Durante le guerre persiane le poleis greche combatterono unite per la prima e unica volta.",
-              "v": true
-            },
-            {
-              "f": "A Maratona i Persiani vinsero perché erano più numerosi.",
-              "v": false
-            },
-            {
-              "f": "Alle Termopili gli Spartani combatterono fino alla fine, ma furono sconfitti.",
-              "v": true
-            },
-            {
-              "f": "Dopo Platea i Persiani lasciarono la Grecia per sempre.",
-              "v": true
-            },
-            {
-              "f": "Lungo la Strada Reale c'erano locande e stazioni per cambiare i cavalli.",
-              "v": true
-            },
-            {
-              "f": "Il palazzo di Persepoli era costruito sottoterra.",
-              "v": false
-            },
-            {
-              "f": "Le triremi avevano due file di remi.",
-              "v": false
-            },
-            {
-              "f": "Il rostro era lo sperone appuntito sulla prua della trireme.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Parole mancanti",
           "frasi": [
@@ -5939,28 +5025,6 @@
       ],
       "libro": "grammatica",
       "giochi": [
-        {
-          "tipo": "categorie",
-          "titolo": "Diretto o indiretto?",
-          "gruppi": {
-            "Discorso diretto": [
-              "Il papà ha detto: “Chiedi alla mamma!”",
-              "Il poeta declama: – Che fai tu, luna, in ciel?",
-              "La mamma ha urlato: “Hai preso le chiavi?”",
-              "Il dottore ha detto: “Il bambino ha l'influenza.”",
-              "Lei esclama: “Non mi arrenderò mai!”",
-              "Il capogruppo ha detto: “Seguite il sentiero!”"
-            ],
-            "Discorso indiretto": [
-              "Giulia mi ha chiesto se le potevo portare la borsa.",
-              "Il preside ha chiesto di non essere disturbato.",
-              "Le ho detto che sbaglia a comportarsi così.",
-              "La maestra dice che se facciamo in fretta le cose non vengono bene.",
-              "La guida ci ha chiesto di fare silenzio.",
-              "Il postino chiede se gli possiamo aprire il portone."
-            ]
-          }
-        },
         {
           "tipo": "quiz",
           "titolo": "Le regole",
@@ -6158,36 +5222,6 @@
               ]
             }
           ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Nel discorso diretto le parole sono racchiuse tra virgolette o introdotte da due punti e trattino.",
-              "v": true
-            },
-            {
-              "f": "«Giulia mi ha chiesto se le potevo portare la borsa» è un discorso diretto.",
-              "v": false
-            },
-            {
-              "f": "«Ha detto che le avrebbe portate lui» è un discorso indiretto.",
-              "v": true
-            },
-            {
-              "f": "Nel discorso indiretto si usano le virgolette.",
-              "v": false
-            },
-            {
-              "f": "Nel passaggio al discorso indiretto può cambiare il pronome: «tuoi» diventa «miei».",
-              "v": true
-            },
-            {
-              "f": "«Il preside ha chiesto di non essere disturbato» è un discorso diretto.",
-              "v": false
-            }
-          ]
         }
       ]
     },
@@ -6290,58 +5324,6 @@
               ]
             }
           ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Wangari fu la prima donna africana a ricevere il premio Nobel per la pace.",
-              "v": true
-            },
-            {
-              "f": "Quando tornò in campagna, le mucche erano grasse e sane.",
-              "v": false
-            },
-            {
-              "f": "Il ruscello delle rane si era prosciugato.",
-              "v": true
-            },
-            {
-              "f": "Tè e caffè servivano a sfamare la popolazione.",
-              "v": false
-            },
-            {
-              "f": "Secondo Wangari il vero problema della sua terra era ambientale.",
-              "v": true
-            },
-            {
-              "f": "Le frane erano diventate più frequenti.",
-              "v": true
-            },
-            {
-              "f": "All'inizio il suo progetto era già chiaro e preciso.",
-              "v": false
-            }
-          ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Prima e dopo",
-          "gruppi": {
-            "Quando Wangari era piccola": [
-              "campi fertili",
-              "ruscello con acque trasparenti",
-              "tante rane",
-              "colture tradizionali"
-            ],
-            "Quando Wangari torna da adulta": [
-              "mucche magre",
-              "gente debole e smagrita",
-              "frane frequenti",
-              "alberi abbattuti"
-            ]
-          }
         },
         {
           "tipo": "abbina",
@@ -6649,88 +5631,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Il 50% è la metà dell'intero.",
-              "v": true
-            },
-            {
-              "f": "Il 25% corrisponde a un quarto dell'intero.",
-              "v": true
-            },
-            {
-              "f": "Il 50% di 600 e il 50% di 80 sono lo stesso numero.",
-              "v": false
-            },
-            {
-              "f": "Il 50% di un intero dipende dal valore dell'intero.",
-              "v": true
-            },
-            {
-              "f": "Il 10% di 750 è 75.",
-              "v": true
-            },
-            {
-              "f": "Il 40% di 840 è 336.",
-              "v": true
-            },
-            {
-              "f": "Il 3% di 900 è 270.",
-              "v": false
-            },
-            {
-              "f": "Il 20% di 500 è 100.",
-              "v": true
-            },
-            {
-              "f": "Il 15% di 1000 è 150.",
-              "v": true
-            },
-            {
-              "f": "Il 25% corrisponde alla frazione 1/2.",
-              "v": false
-            },
-            {
-              "f": "Per trovare l'1% di un numero si divide per 100.",
-              "v": true
-            },
-            {
-              "f": "Il 100% di un numero è il numero stesso.",
-              "v": true
-            },
-            {
-              "f": "Il 6% di 4000 è 24.",
-              "v": false
-            }
-          ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Metà, quarto o tutto?",
-          "gruppi": {
-            "Corrisponde alla metà": [
-              "50%",
-              "50 su 100",
-              "1/2",
-              "0,5"
-            ],
-            "Corrisponde a un quarto": [
-              "25%",
-              "25 su 100",
-              "1/4",
-              "0,25"
-            ],
-            "Corrisponde alla totalità": [
-              "100%",
-              "100 su 100",
-              "1/1",
-              "1"
-            ]
-          }
-        },
-        {
           "tipo": "ordina",
           "titolo": "Calcolare il 35% di 600",
           "istruzione": "Metti in ordine i passaggi",
@@ -7021,56 +5921,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Il Molise è la Regione più giovane d'Italia.",
-              "v": true
-            },
-            {
-              "f": "Il Molise ha circa 288 000 abitanti.",
-              "v": true
-            },
-            {
-              "f": "Il Molise ha una lunghissima costa sul Mar Tirreno.",
-              "v": false
-            },
-            {
-              "f": "Il Biferno attraversa la Regione e forma un'ampia vallata.",
-              "v": true
-            },
-            {
-              "f": "Il Volturno prosegue il suo corso in Campania.",
-              "v": true
-            },
-            {
-              "f": "Nel Molise le pianure occupano quasi tutto il territorio.",
-              "v": false
-            },
-            {
-              "f": "Il Molise è l'unica Regione dove si pratica ancora la transumanza.",
-              "v": true
-            },
-            {
-              "f": "Le campane di Agnone sono un prodotto dell'artigianato molisano.",
-              "v": true
-            },
-            {
-              "f": "Il turismo balneare è sviluppato soprattutto a Termoli.",
-              "v": true
-            },
-            {
-              "f": "Nel Molise sono presenti minoranze linguistiche croate e albanesi.",
-              "v": true
-            },
-            {
-              "f": "La capitale del Molise è Isernia.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa le frasi",
           "frasi": [
@@ -7177,28 +6027,6 @@
               "area archeologica romana"
             ]
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Territorio ed economia",
-          "gruppi": {
-            "Territorio": [
-              "Appennini",
-              "Monti del Matese",
-              "Biferno",
-              "Volturno",
-              "Calanchi",
-              "Costa bassa e sabbiosa"
-            ],
-            "Economia": [
-              "Transumanza",
-              "Allevamento",
-              "Artigianato",
-              "Barbabietole da zucchero",
-              "Girasoli",
-              "Campane in bronzo"
-            ]
-          }
         },
         {
           "tipo": "anagramma",
@@ -7534,56 +6362,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "10³ = 10 × 10 × 10.",
-              "v": true
-            },
-            {
-              "f": "10³ = 10 × 3.",
-              "v": false
-            },
-            {
-              "f": "2⁵ vuol dire 2 × 5.",
-              "v": false
-            },
-            {
-              "f": "2⁵ = 32.",
-              "v": true
-            },
-            {
-              "f": "L'esponente dice quante volte si moltiplica la base per sé stessa.",
-              "v": true
-            },
-            {
-              "f": "10⁰ = 0.",
-              "v": false
-            },
-            {
-              "f": "10⁰ = 1.",
-              "v": true
-            },
-            {
-              "f": "Le potenze del 10 servono per scrivere numeri molto grandi.",
-              "v": true
-            },
-            {
-              "f": "Un miliardo è 10⁹.",
-              "v": true
-            },
-            {
-              "f": "3² è uguale a 6.",
-              "v": false
-            },
-            {
-              "f": "Il googol è 10¹⁰⁰.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa",
           "frasi": [
@@ -7803,44 +6581,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "A occhio nudo possiamo vedere al massimo qualche migliaio di stelle.",
-              "v": true
-            },
-            {
-              "f": "La Via Lattea contiene solo il Sistema Solare.",
-              "v": false
-            },
-            {
-              "f": "Non possiamo fotografare la Via Lattea intera perché ci siamo dentro.",
-              "v": true
-            },
-            {
-              "f": "Più una stella è massiccia, più luce emette.",
-              "v": true
-            },
-            {
-              "f": "Più una stella è massiccia, più a lungo vive.",
-              "v": false
-            },
-            {
-              "f": "Le stelle nascono da nubi di gas e polveri che si addensano.",
-              "v": true
-            },
-            {
-              "f": "Il Sole è una stella abbastanza grande.",
-              "v": false
-            },
-            {
-              "f": "La nascita di una stella dura pochi giorni.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "abbina",
           "titolo": "Che cos'è?",
           "coppie": [
@@ -8042,28 +6782,6 @@
               ]
             }
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Via Lattea o buco nero?",
-          "gruppi": {
-            "Via Lattea": [
-              "È la galassia in cui si trova il Sole",
-              "Contiene almeno 100 miliardi di stelle",
-              "Di notte si vede come una striscia chiara",
-              "Ha bracci che girano intorno al centro",
-              "Contiene nubi di gas e polveri",
-              "Ha molti sistemi planetari"
-            ],
-            "Buco nero": [
-              "La sua materia è stretta in una palla piccolissima",
-              "Attira con forza tutto ciò che ha intorno",
-              "Nemmeno la luce riesce a uscirne",
-              "Uno gigante sta al centro della nostra galassia",
-              "Non si può vedere perché non manda luce",
-              "La sua attrazione è fortissima"
-            ]
-          }
         }
       ]
     },
@@ -8364,52 +7082,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Durante l'età di Pericle la polis di Atene visse un periodo di pace e di splendore.",
-              "v": true
-            },
-            {
-              "f": "Pericle fu l'unico a non ammalarsi durante la pestilenza.",
-              "v": false
-            },
-            {
-              "f": "Il Partenone fu ricostruito in legno.",
-              "v": false
-            },
-            {
-              "f": "La guerra del Peloponneso si chiama così perché coinvolse tutte le poleis greche.",
-              "v": true
-            },
-            {
-              "f": "Dopo le guerre persiane Atene e Sparta restarono alleate per sempre.",
-              "v": false
-            },
-            {
-              "f": "Nel 404 a.C. Atene si arrese a Sparta.",
-              "v": true
-            },
-            {
-              "f": "La vittoria di Sparta durò a lungo.",
-              "v": false
-            },
-            {
-              "f": "Gli opliti si proteggevano con uno scudo rotondo.",
-              "v": true
-            },
-            {
-              "f": "Le continue guerre indebolirono tutte le poleis.",
-              "v": true
-            },
-            {
-              "f": "Le statue greche originali in bronzo sono molto comuni.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "ordina",
           "titolo": "Dalla guerra ai Macedoni",
           "istruzione": "Metti in ordine gli eventi",
@@ -8647,44 +7319,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La somma di 1 500 e 2 500 è 4 000.",
-              "v": true
-            },
-            {
-              "f": "3 000 − 1 200 = 1 900",
-              "v": false
-            },
-            {
-              "f": "Il risultato di un'addizione si chiama somma.",
-              "v": true
-            },
-            {
-              "f": "Il risultato di una sottrazione si chiama differenza.",
-              "v": true
-            },
-            {
-              "f": "La proprietà commutativa vale anche per la sottrazione.",
-              "v": false
-            },
-            {
-              "f": "Se aggiungo 0 a un numero, il numero non cambia.",
-              "v": true
-            },
-            {
-              "f": "La sottrazione è l'operazione inversa dell'addizione.",
-              "v": true
-            },
-            {
-              "f": "5 640 + 2 360 = 7 900",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "abbina",
           "titolo": "Operazione e risultato",
           "coppie": [
@@ -8858,72 +7492,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Di che tipo è l'avverbio?",
-          "gruppi": {
-            "Di modo": [
-              "bene",
-              "male",
-              "piano",
-              "velocemente",
-              "lentamente",
-              "forte"
-            ],
-            "Di tempo": [
-              "adesso",
-              "dopo",
-              "prima",
-              "sempre",
-              "spesso",
-              "raramente"
-            ],
-            "Di luogo": [
-              "qui",
-              "là",
-              "laggiù",
-              "lassù",
-              "davanti",
-              "dietro",
-              "sopra",
-              "sotto"
-            ],
-            "Di quantità": [
-              "molto",
-              "poco",
-              "tanto",
-              "troppo",
-              "parecchio",
-              "abbastanza"
-            ]
-          }
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Affermazione, negazione, dubbio",
-          "gruppi": {
-            "Di affermazione": [
-              "sì",
-              "certamente",
-              "sicuramente",
-              "certo",
-              "sicuro"
-            ],
-            "Di negazione": [
-              "no",
-              "non",
-              "neppure",
-              "nemmeno",
-              "neanche"
-            ],
-            "Di dubbio": [
-              "forse",
-              "magari",
-              "probabilmente",
-              "eventualmente"
-            ]
-          }
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa con l'avverbio",
           "frasi": [
@@ -8990,44 +7558,6 @@
                 "persona",
                 "colore"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso sugli avverbi",
-          "frasi": [
-            {
-              "f": "Gli avverbi sono parole invariabili.",
-              "v": true
-            },
-            {
-              "f": "Gli avverbi modificano o precisano il significato di altre parole.",
-              "v": true
-            },
-            {
-              "f": "\"Sempre\", \"spesso\" e \"raramente\" sono avverbi di luogo.",
-              "v": false
-            },
-            {
-              "f": "\"Davanti\", \"dietro\" e \"sopra\" sono avverbi di luogo.",
-              "v": true
-            },
-            {
-              "f": "\"Troppo\" e \"parecchio\" sono avverbi di quantità.",
-              "v": true
-            },
-            {
-              "f": "\"Forse\" è un avverbio di affermazione.",
-              "v": false
-            },
-            {
-              "f": "\"Certamente\" e \"sicuramente\" sono avverbi di affermazione.",
-              "v": true
-            },
-            {
-              "f": "Un avverbio può accompagnare anche un aggettivo o un altro avverbio.",
-              "v": true
             }
           ]
         },
@@ -9537,92 +8067,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Nomi: tipi diversi",
-          "gruppi": {
-            "Concreti": [
-              "artista",
-              "dottore",
-              "cane",
-              "casa",
-              "quadro",
-              "mamma"
-            ],
-            "Astratti": [
-              "coraggio",
-              "gentilezza",
-              "libertà",
-              "paura",
-              "fiducia",
-              "bellezza"
-            ],
-            "Collettivi": [
-              "classe",
-              "flora",
-              "coro",
-              "folla",
-              "bosco",
-              "ciurma"
-            ]
-          }
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Nomi alterati e composti",
-          "gruppi": {
-            "Diminutivi": [
-              "borsina",
-              "casetta",
-              "fogliolina"
-            ],
-            "Accrescitivi": [
-              "borsona",
-              "barcone",
-              "librone"
-            ],
-            "Dispregiativi": [
-              "borsaccia",
-              "postaccio",
-              "ragazzaccio"
-            ],
-            "Composti": [
-              "pescespada",
-              "saliscendi",
-              "altopiano",
-              "sempreverde"
-            ]
-          }
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Articoli e modi del verbo",
-          "gruppi": {
-            "Articoli determinativi": [
-              "il",
-              "lo",
-              "la",
-              "gli"
-            ],
-            "Articoli indeterminativi": [
-              "un",
-              "uno",
-              "una",
-              "un'"
-            ],
-            "Articoli partitivi": [
-              "del",
-              "dello",
-              "della",
-              "degli"
-            ],
-            "Modi indefiniti": [
-              "infinito",
-              "gerundio",
-              "participio"
-            ]
-          }
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa: nomi e articoli",
           "frasi": [
@@ -9827,106 +8271,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso: nomi",
-          "frasi": [
-            {
-              "f": "Il nome è una parte variabile della frase.",
-              "v": true
-            },
-            {
-              "f": "\"Nozze\" è un nome difettivo del plurale.",
-              "v": false
-            },
-            {
-              "f": "\"Fame\" è un nome difettivo del plurale (ha solo il singolare).",
-              "v": true
-            },
-            {
-              "f": "\"Tigre\" è un nome di genere promiscuo.",
-              "v": true
-            },
-            {
-              "f": "\"Dentifricio\" è un nome derivato.",
-              "v": false
-            },
-            {
-              "f": "I nomi concreti indicano qualcosa che si può percepire con i sensi.",
-              "v": true
-            },
-            {
-              "f": "\"Coraggio\" è un nome concreto.",
-              "v": false
-            },
-            {
-              "f": "\"Roseto\" è un nome collettivo (insieme di piante di rosa).",
-              "v": true
-            },
-            {
-              "f": "\"Flora\" indica l'insieme delle specie vegetali.",
-              "v": true
-            },
-            {
-              "f": "\"Clero\" indica l'equipaggio di un bastimento.",
-              "v": false
-            },
-            {
-              "f": "\"Ciurma\" è l'equipaggio di un bastimento.",
-              "v": true
-            },
-            {
-              "f": "\"Bacione\" è un nome accrescitivo.",
-              "v": true
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso: articoli e verbi",
-          "frasi": [
-            {
-              "f": "Gli articoli concordano con il nome in genere e numero.",
-              "v": true
-            },
-            {
-              "f": "\"Un\", \"uno\", \"una\" sono articoli determinativi.",
-              "v": false
-            },
-            {
-              "f": "\"Del\" e \"delle\" possono essere articoli partitivi.",
-              "v": true
-            },
-            {
-              "f": "\"Il verbo\" è una parte invariabile del discorso.",
-              "v": false
-            },
-            {
-              "f": "Infinito, gerundio e participio sono modi indefiniti.",
-              "v": true
-            },
-            {
-              "f": "Il congiuntivo esprime un comando.",
-              "v": false
-            },
-            {
-              "f": "Il condizionale esprime un avvenimento che potrebbe accadere a una condizione.",
-              "v": true
-            },
-            {
-              "f": "L'imperativo esprime un comando, un invito o un suggerimento.",
-              "v": true
-            },
-            {
-              "f": "\"Avere\" ha significato proprio quando significa possedere.",
-              "v": true
-            },
-            {
-              "f": "\"Essere\" non può mai avere significato proprio.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "abbina",
           "titolo": "Abbina nome e definizione",
           "coppie": [
@@ -10014,6 +8358,310 @@
               "posapiano",
               "verbo + avverbio"
             ]
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Analisi grammaticale: che cos'è ogni parola?",
+          "domande": [
+            {
+              "d": "Analisi grammaticale della frase «Il gatto dorme tranquillamente». Che cos'è la parola «Il»?",
+              "r": [
+                "articolo determinativo"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Il gatto dorme tranquillamente». Che cos'è la parola «dorme»?",
+              "r": [
+                "verbo"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Il gatto dorme tranquillamente». Che cos'è la parola «tranquillamente»?",
+              "r": [
+                "avverbio"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Una bambina legge un libro». Che cos'è la parola «Una»?",
+              "r": [
+                "articolo indeterminativo"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Una bambina legge un libro». Che cos'è la parola «bambina»?",
+              "r": [
+                "nome comune",
+                "nome"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Domani andiamo al mare con gli amici». Che cos'è la parola «Domani»?",
+              "r": [
+                "avverbio"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Domani andiamo al mare con gli amici». Che cos'è la parola «al»?",
+              "r": [
+                "preposizione articolata"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Domani andiamo al mare con gli amici». Che cos'è la parola «con»?",
+              "r": [
+                "preposizione semplice",
+                "preposizione"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Mario mangia una mela rossa». Che cos'è la parola «Mario»?",
+              "r": [
+                "nome proprio"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Mario mangia una mela rossa». Che cos'è la parola «rossa»?",
+              "r": [
+                "aggettivo qualificativo",
+                "aggettivo"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Maria è felice e canta». Che cos'è la parola «e»?",
+              "r": [
+                "congiunzione"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Lui legge sempre il giornale». Che cos'è la parola «Lui»?",
+              "r": [
+                "pronome personale",
+                "pronome"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Lui legge sempre il giornale». Che cos'è la parola «sempre»?",
+              "r": [
+                "avverbio"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Analisi grammaticale: genere e numero",
+          "domande": [
+            {
+              "d": "Analisi grammaticale della frase «Le bambine giocano nel giardino». Che cos'è la parola «Le»? Scrivi anche genere e numero.",
+              "r": [
+                "articolo determinativo femminile plurale",
+                "articolo determinativo f p",
+                "articolo determinativo plurale femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Le bambine giocano nel giardino». Che cos'è la parola «bambine»? Scrivi anche genere e numero.",
+              "r": [
+                "nome comune femminile plurale",
+                "nome comune f p",
+                "nome comune plurale femminile",
+                "nome femminile plurale",
+                "nome f p",
+                "nome plurale femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Le bambine giocano nel giardino». Che cos'è la parola «giardino»? Scrivi anche genere e numero.",
+              "r": [
+                "nome comune maschile singolare",
+                "nome comune m s",
+                "nome comune singolare maschile",
+                "nome maschile singolare",
+                "nome m s",
+                "nome singolare maschile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Un cane nero corre nel parco». Che cos'è la parola «Un»? Scrivi anche genere e numero.",
+              "r": [
+                "articolo indeterminativo maschile singolare",
+                "articolo indeterminativo m s",
+                "articolo indeterminativo singolare maschile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Un cane nero corre nel parco». Che cos'è la parola «nero»? Scrivi anche genere e numero.",
+              "r": [
+                "aggettivo qualificativo maschile singolare",
+                "aggettivo qualificativo m s",
+                "aggettivo qualificativo singolare maschile",
+                "aggettivo maschile singolare",
+                "aggettivo m s",
+                "aggettivo singolare maschile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Lo zio di Anna compra un libro». Che cos'è la parola «Lo»? Scrivi anche genere e numero.",
+              "r": [
+                "articolo determinativo maschile singolare",
+                "articolo determinativo m s",
+                "articolo determinativo singolare maschile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Lo zio di Anna compra un libro». Che cos'è la parola «Anna»? Scrivi anche genere e numero.",
+              "r": [
+                "nome proprio femminile singolare",
+                "nome proprio f s",
+                "nome proprio singolare femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Oggi le amiche mangiano una torta buona». Che cos'è la parola «amiche»? Scrivi anche genere e numero.",
+              "r": [
+                "nome comune femminile plurale",
+                "nome comune f p",
+                "nome comune plurale femminile",
+                "nome femminile plurale",
+                "nome f p",
+                "nome plurale femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Oggi le amiche mangiano una torta buona». Che cos'è la parola «una»? Scrivi anche genere e numero.",
+              "r": [
+                "articolo indeterminativo femminile singolare",
+                "articolo indeterminativo f s",
+                "articolo indeterminativo singolare femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Oggi le amiche mangiano una torta buona». Che cos'è la parola «buona»? Scrivi anche genere e numero.",
+              "r": [
+                "aggettivo qualificativo femminile singolare",
+                "aggettivo qualificativo f s",
+                "aggettivo qualificativo singolare femminile",
+                "aggettivo femminile singolare",
+                "aggettivo f s",
+                "aggettivo singolare femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «I bambini mangiano mele rosse». Che cos'è la parola «I»? Scrivi anche genere e numero.",
+              "r": [
+                "articolo determinativo maschile plurale",
+                "articolo determinativo m p",
+                "articolo determinativo plurale maschile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «I bambini mangiano mele rosse». Che cos'è la parola «mele»? Scrivi anche genere e numero.",
+              "r": [
+                "nome comune femminile plurale",
+                "nome comune f p",
+                "nome comune plurale femminile",
+                "nome femminile plurale",
+                "nome f p",
+                "nome plurale femminile"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «I bambini mangiano mele rosse». Che cos'è la parola «rosse»? Scrivi anche genere e numero.",
+              "r": [
+                "aggettivo qualificativo femminile plurale",
+                "aggettivo qualificativo f p",
+                "aggettivo qualificativo plurale femminile",
+                "aggettivo femminile plurale",
+                "aggettivo f p",
+                "aggettivo plurale femminile"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Analisi grammaticale: verbi, pronomi e altre parole",
+          "domande": [
+            {
+              "d": "Analisi grammaticale della frase «Il libro è sul tavolo». Che cos'è la parola «è»?",
+              "r": [
+                "verbo",
+                "verbo essere"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Il libro è sul tavolo». Che cos'è la parola «sul»?",
+              "r": [
+                "preposizione articolata"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «Io»?",
+              "r": [
+                "pronome personale",
+                "pronome"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «ho»?",
+              "r": [
+                "verbo",
+                "verbo avere"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «ma»?",
+              "r": [
+                "congiunzione"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «non»?",
+              "r": [
+                "avverbio"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Mangiare frutta fa bene». Che cos'è la parola «Mangiare»?",
+              "r": [
+                "verbo",
+                "verbo infinito"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Mangiare frutta fa bene». Che cos'è la parola «bene»?",
+              "r": [
+                "avverbio"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «Noi»?",
+              "r": [
+                "pronome personale",
+                "pronome"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «siamo»?",
+              "r": [
+                "verbo",
+                "verbo essere"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «a»?",
+              "r": [
+                "preposizione semplice",
+                "preposizione"
+              ]
+            },
+            {
+              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «la»?",
+              "r": [
+                "articolo determinativo"
+              ]
+            }
           ]
         }
       ]
@@ -10275,86 +8923,6 @@
               ]
             }
           ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Apple è un nome numerabile.",
-              "v": true
-            },
-            {
-              "f": "Milk ha la forma plurale \"milks\".",
-              "v": false
-            },
-            {
-              "f": "Si può dire \"two pears\".",
-              "v": true
-            },
-            {
-              "f": "Money è un nome numerabile.",
-              "v": false
-            },
-            {
-              "f": "Con i nomi numerabili si usa How many.",
-              "v": true
-            },
-            {
-              "f": "Con i nomi non numerabili si usa How many.",
-              "v": false
-            },
-            {
-              "f": "Trousers ha solo la forma plurale.",
-              "v": true
-            },
-            {
-              "f": "Hair, food, homework e information sono non numerabili in inglese.",
-              "v": true
-            },
-            {
-              "f": "\"There is some bread in the cupboard\" è una frase corretta.",
-              "v": true
-            },
-            {
-              "f": "\"There are a umbrellas near the table\" è una frase corretta.",
-              "v": false
-            },
-            {
-              "f": "\"How much apples are there?\" è una domanda corretta.",
-              "v": false
-            },
-            {
-              "f": "Il plurale di tomato è tomatoes.",
-              "v": true
-            }
-          ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Si contano o no?",
-          "gruppi": {
-            "Numerabili": [
-              "apple",
-              "pear",
-              "carrot",
-              "potato",
-              "tomato",
-              "umbrella",
-              "scooter",
-              "biscuit"
-            ],
-            "Non numerabili": [
-              "milk",
-              "bread",
-              "money",
-              "homework",
-              "salad",
-              "ham",
-              "chocolate",
-              "rain"
-            ]
-          }
         },
         {
           "tipo": "abbina",
@@ -10726,60 +9294,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso: i Macedoni",
-          "frasi": [
-            {
-              "f": "Filippo II rafforzò anche la cavalleria, che copriva i fianchi della falange.",
-              "v": true
-            },
-            {
-              "f": "Alessandro Magno fu allievo del filosofo Aristotele.",
-              "v": true
-            },
-            {
-              "f": "Alessandro partì per conquistare l'Impero persiano nel 334 a.C.",
-              "v": true
-            },
-            {
-              "f": "Alessandro conquistò la Siria, la Terra di Canaan e l'Egitto.",
-              "v": true
-            },
-            {
-              "f": "Alessandro Magno visse più di 80 anni.",
-              "v": false
-            },
-            {
-              "f": "Alessandro volle che i matrimoni tra Macedoni e popoli conquistati fossero vietati.",
-              "v": false
-            },
-            {
-              "f": "L'ONU è stata creata alla fine della Seconda guerra mondiale per mantenere la pace.",
-              "v": true
-            },
-            {
-              "f": "L'Italia è entrata nell'ONU nel 1955.",
-              "v": true
-            },
-            {
-              "f": "Il mosaico della battaglia di Isso fu realizzato nel 1831.",
-              "v": false
-            },
-            {
-              "f": "A Isso Dario è raffigurato su un carro mentre il cocchiere cerca di allontanarlo dalla battaglia.",
-              "v": true
-            },
-            {
-              "f": "L'Ellenismo è la fine della democrazia in Grecia soltanto.",
-              "v": false
-            },
-            {
-              "f": "La Nike di Samotracia è oggi conservata al Museo del Louvre di Parigi.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa: Ellenismo",
           "frasi": [
@@ -10947,67 +9461,6 @@
       ],
       "libro": "grammatica",
       "giochi": [
-        {
-          "tipo": "categorie",
-          "titolo": "Il numero dei nomi",
-          "gruppi": {
-            "Invariabili": [
-              "gorilla",
-              "specie",
-              "radio",
-              "città",
-              "caffè",
-              "re"
-            ],
-            "Difettivi": [
-              "miele",
-              "forbici",
-              "latte",
-              "occhiali",
-              "pantaloni",
-              "sete"
-            ],
-            "Sovrabbondanti": [
-              "muro",
-              "ciglio",
-              "filo",
-              "braccio",
-              "dito",
-              "osso"
-            ]
-          }
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Come è fatto il nome",
-          "gruppi": {
-            "Primitivi": [
-              "libro",
-              "porta",
-              "mano",
-              "occhio",
-              "pane"
-            ],
-            "Derivati": [
-              "libreria",
-              "portiere",
-              "panettiere",
-              "occhiale"
-            ],
-            "Alterati": [
-              "libretto",
-              "porticina",
-              "manina",
-              "occhione"
-            ],
-            "Composti": [
-              "portaombrelli",
-              "capostazione",
-              "lavastoviglie",
-              "asciugamano"
-            ]
-          }
-        },
         {
           "tipo": "abbina",
           "titolo": "Tipi di nomi",
@@ -11311,30 +9764,6 @@
               ]
             }
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "I tempi del congiuntivo",
-          "gruppi": {
-            "Presente": [
-              "(che) io dorma",
-              "(che) egli mangi"
-            ],
-            "Imperfetto": [
-              "(che) loro studiassero",
-              "(che) noi partissimo",
-              "(che) tu raccontassi"
-            ],
-            "Passato": [
-              "(che) egli sia andato",
-              "(che) voi siate stati",
-              "(che) essi abbiano visto"
-            ],
-            "Trapassato": [
-              "(che) tu avessi preso",
-              "(che) noi avessimo usato"
-            ]
-          }
         }
       ]
     },
@@ -11509,68 +9938,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "L'addizione gode della proprietà commutativa.",
-              "v": true
-            },
-            {
-              "f": "La sottrazione gode della proprietà commutativa.",
-              "v": false
-            },
-            {
-              "f": "La moltiplicazione gode della proprietà distributiva.",
-              "v": true
-            },
-            {
-              "f": "La divisione gode della proprietà distributiva.",
-              "v": false
-            },
-            {
-              "f": "La proprietà invariantiva vale per la sottrazione e per la divisione.",
-              "v": true
-            },
-            {
-              "f": "La proprietà invariantiva vale per l'addizione.",
-              "v": false
-            },
-            {
-              "f": "17 : 0 è impossibile.",
-              "v": true
-            },
-            {
-              "f": "0 : 17 = 0.",
-              "v": true
-            },
-            {
-              "f": "0 : 0 è una forma indeterminata.",
-              "v": true
-            },
-            {
-              "f": "7302 × 0 = 7302.",
-              "v": false
-            },
-            {
-              "f": "Per fare la prova dell'addizione si può usare la proprietà commutativa.",
-              "v": true
-            },
-            {
-              "f": "La prova della sottrazione si fa con l'operazione inversa: si somma il resto al sottraendo.",
-              "v": true
-            },
-            {
-              "f": "Nella divisione 100 : 30 il quoziente è 3 con resto 10.",
-              "v": true
-            },
-            {
-              "f": "Nella sottrazione 5127 − 0 il risultato è 0.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "abbina",
           "titolo": "Termini e risultati",
           "coppie": [
@@ -11607,32 +9974,6 @@
               "termini della divisione"
             ]
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Quale proprietà è?",
-          "gruppi": {
-            "Commutativa": [
-              "872 + 18 + 51 = 18 + 872 + 51",
-              "11 × 2 × 3 = 3 × 11 × 2",
-              "2 + 5 = 5 + 2"
-            ],
-            "Associativa": [
-              "(35 + 15) + 220 = 50 + 220",
-              "4 × 3 × 10 = 12 × 10",
-              "(7 + 3) + 5 = 10 + 5"
-            ],
-            "Distributiva": [
-              "8 × (20 + 8) = 8 × 20 + 8 × 8",
-              "9 × (100 − 5) = 9 × 100 − 9 × 5",
-              "3 × (10 + 2) = 3 × 10 + 3 × 2"
-            ],
-            "Invariantiva": [
-              "460 − 342 = 468 − 350",
-              "72 : 8 = 36 : 4",
-              "900 : 300 = 450 : 150"
-            ]
-          }
         },
         {
           "tipo": "completa",
@@ -12306,76 +10647,6 @@
           ]
         },
         {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "L'Abruzzo si trova nell'Italia settentrionale.",
-              "v": false
-            },
-            {
-              "f": "L'Abruzzo è prevalentemente montuoso.",
-              "v": true
-            },
-            {
-              "f": "Il 65% del territorio abruzzese è montagna.",
-              "v": true
-            },
-            {
-              "f": "L'Abruzzo è in prevalenza pianeggiante.",
-              "v": false
-            },
-            {
-              "f": "La pianura occupa solo il 4% del territorio dell'Abruzzo.",
-              "v": true
-            },
-            {
-              "f": "L'Abruzzo ha una superficie di circa 10 831 km².",
-              "v": true
-            },
-            {
-              "f": "L'Abruzzo ha circa 1 266 979 abitanti.",
-              "v": true
-            },
-            {
-              "f": "Il Corno Grande fa parte del massiccio del Gran Sasso.",
-              "v": true
-            },
-            {
-              "f": "La Maiella è la cima più alta dell'Appennino Abruzzese.",
-              "v": false
-            },
-            {
-              "f": "I fiumi abruzzesi sono lunghi e con molta acqua.",
-              "v": false
-            },
-            {
-              "f": "Il clima sulla costa abruzzese è mite.",
-              "v": true
-            },
-            {
-              "f": "L'agricoltura si pratica soprattutto sulle cime dei monti.",
-              "v": false
-            },
-            {
-              "f": "L'agricoltura è praticata nelle aree pianeggianti costiere, nella Piana del Fucino e nelle conche vicino a L'Aquila.",
-              "v": true
-            },
-            {
-              "f": "Le industrie abruzzesi si trovano prevalentemente lungo le coste.",
-              "v": true
-            },
-            {
-              "f": "Nei tre Parchi Nazionali si pratica il turismo naturalistico.",
-              "v": true
-            },
-            {
-              "f": "Oggi in Abruzzo si alleva solo il bestiame ovino.",
-              "v": false
-            }
-          ]
-        },
-        {
           "tipo": "completa",
           "titolo": "Studio e imparo",
           "frasi": [
@@ -12522,38 +10793,6 @@
               "capoluogo, terremoto 2009"
             ]
           ]
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Attività economiche",
-          "gruppi": {
-            "Agricoltura": [
-              "frumento",
-              "ortaggi",
-              "barbabietole da zucchero",
-              "zafferano",
-              "liquirizia"
-            ],
-            "Industrie": [
-              "tessili",
-              "alimentari",
-              "chimiche",
-              "meccaniche",
-              "della carta",
-              "dell'abbigliamento"
-            ],
-            "Turismo": [
-              "balneare",
-              "sciistico",
-              "escursionistico",
-              "naturalistico"
-            ],
-            "Allevamento": [
-              "ovini",
-              "bovini",
-              "transumanza"
-            ]
-          }
         },
         {
           "tipo": "scrivi",
@@ -12815,43 +11054,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Animale, vegetale o tutte e due?",
-          "gruppi": {
-            "Solo cellula vegetale": [
-              "Cloroplasti",
-              "Vacuoli"
-            ],
-            "Solo cellula animale": [
-              "Lisosomi"
-            ],
-            "In tutte e due": [
-              "Nucleo",
-              "Membrana",
-              "Citoplasma",
-              "Mitocondri"
-            ]
-          }
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "I quattro tipi di tessuto",
-          "gruppi": {
-            "Tessuti": [
-              "Tessuto connettivo",
-              "Tessuto muscolare",
-              "Tessuto nervoso",
-              "Tessuto epiteliale"
-            ],
-            "Non sono tessuti": [
-              "Cellula",
-              "Apparato",
-              "Organismo",
-              "Organo"
-            ]
-          }
-        },
-        {
           "tipo": "completa",
           "titolo": "Completa le frasi",
           "frasi": [
@@ -12894,36 +11096,6 @@
                 "osseo",
                 "liquido"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "La cellula si muove, si nutre, si riproduce e cresce.",
-              "v": true
-            },
-            {
-              "f": "Ogni organo ha la stessa funzione degli altri.",
-              "v": false
-            },
-            {
-              "f": "I cloroplasti si trovano nella cellula vegetale.",
-              "v": true
-            },
-            {
-              "f": "I lisosomi sono nella cellula vegetale ma non in quella animale.",
-              "v": false
-            },
-            {
-              "f": "L'organismo è formato da apparati.",
-              "v": true
-            },
-            {
-              "f": "Il tessuto nervoso è formato da organi.",
-              "v": false
             }
           ]
         }
@@ -13502,87 +11674,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Che tipo di osso è?",
-          "gruppi": {
-            "Lunghe": [
-              "braccia",
-              "gambe",
-              "femore",
-              "omero"
-            ],
-            "Piatte": [
-              "cranio",
-              "bacino",
-              "costole",
-              "sterno"
-            ],
-            "Corte": [
-              "ossa della mano",
-              "ossa del piede"
-            ],
-            "Irregolari": [
-              "colonna vertebrale",
-              "vertebre"
-            ]
-          }
-        },
-        {
-          "tipo": "categorie",
-          "titolo": "Articolazioni",
-          "gruppi": {
-            "Mobili": [
-              "ginocchio",
-              "gomito",
-              "mascelle"
-            ],
-            "Semimobili": [
-              "colonna vertebrale"
-            ],
-            "Fisse": [
-              "ossa del cranio"
-            ]
-          }
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Lo scheletro di un adulto è formato da circa 200-212 ossa.",
-              "v": true
-            },
-            {
-              "f": "Appena nati abbiamo meno ossa di un adulto.",
-              "v": false
-            },
-            {
-              "f": "Le ossa dei neonati sono molli e flessibili e con la crescita si induriscono.",
-              "v": true
-            },
-            {
-              "f": "Lo scheletro protegge i nostri organi interni.",
-              "v": true
-            },
-            {
-              "f": "Le ossa della mano sono 27.",
-              "v": true
-            },
-            {
-              "f": "All'interno dell'osso c'è solo osso compatto, senza midollo.",
-              "v": false
-            },
-            {
-              "f": "Il cranio ha articolazioni mobili.",
-              "v": false
-            },
-            {
-              "f": "Le ossa non sono tutte uguali: ci sono ossa lunghe, piatte, corte e irregolari.",
-              "v": true
-            }
-          ]
-        },
-        {
           "tipo": "abbina",
           "titolo": "Ossa e nomi",
           "coppie": [
@@ -13889,23 +11980,6 @@
           ]
         },
         {
-          "tipo": "categorie",
-          "titolo": "Storico o inventato?",
-          "gruppi": {
-            "Personaggio storico": [
-              "Nerone",
-              "l'imperatore di Roma"
-            ],
-            "Personaggio inventato": [
-              "Demetrio",
-              "Setia l'egiziano",
-              "Lina",
-              "Caxilla",
-              "Clelia"
-            ]
-          }
-        },
-        {
           "tipo": "completa",
           "titolo": "L'ambientazione",
           "frasi": [
@@ -13948,36 +12022,6 @@
                 "premio",
                 "gioco"
               ]
-            }
-          ]
-        },
-        {
-          "tipo": "verofalso",
-          "titolo": "Vero o falso?",
-          "frasi": [
-            {
-              "f": "Demetrio ha tredici anni.",
-              "v": true
-            },
-            {
-              "f": "Nel racconto storico compaiono sia personaggi storici sia personaggi inventati.",
-              "v": true
-            },
-            {
-              "f": "Aurelia Fabia, la madre di Demetrio, apparteneva a una delle più antiche e nobili famiglie romane.",
-              "v": true
-            },
-            {
-              "f": "Demetrio nasconde il broncio perché non vuole parlare di Clelia con la madre e Caxilla.",
-              "v": true
-            },
-            {
-              "f": "Le mamme dell'insula gareggiavano per stabilire quale minestra fosse la più buona.",
-              "v": true
-            },
-            {
-              "f": "Nerone è un personaggio inventato dall'autrice.",
-              "v": false
             }
           ]
         }

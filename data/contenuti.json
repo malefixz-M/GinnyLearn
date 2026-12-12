@@ -1,5 +1,5 @@
 {
-  "versione": 22,
+  "versione": 23,
   "aggiornato": "2026-12-12",
   "materie": {
     "matematica": {
@@ -122,7 +122,8 @@
                 "Nello stadio"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -184,7 +185,8 @@
                 "mercanti"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "abbina",
@@ -222,7 +224,8 @@
               "Santuario",
               "area sacra"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "anagramma",
@@ -256,7 +259,8 @@
               "p": "ORACOLO",
               "indizio": "Risposta degli dèi"
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -382,7 +386,8 @@
                 "Solo con i numeri"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -452,7 +457,8 @@
                 "a"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -490,7 +496,8 @@
               "I haven't got any pets.",
               "Non ho animali."
             ]
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "ordina",
@@ -504,7 +511,8 @@
             "in",
             "the",
             "garden?"
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "memory",
@@ -538,7 +546,8 @@
               "some juice",
               "del succo"
             ]
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -561,7 +570,8 @@
             "piovigginando sale,",
             "e sotto il maestrale",
             "urla e biancheggia il mar;"
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "ordina",
@@ -572,7 +582,8 @@
             "dal ribollir de' tini",
             "va l'aspro odor dei vini",
             "l'anime a rallegrar."
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "ordina",
@@ -583,7 +594,8 @@
             "lo spiedo scoppiettando:",
             "sta il cacciator fischiando",
             "su l'uscio a rimirar"
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "ordina",
@@ -594,7 +606,8 @@
             "stormi d'uccelli neri,",
             "com'esuli pensieri,",
             "nel vespero migrar."
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "ordina",
@@ -605,7 +618,8 @@
             "ma per le vie del borgo",
             "Gira su' ceppi accesi",
             "tra le rossastre nubi"
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "completa",
@@ -675,7 +689,8 @@
                 "giardino"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "completa",
@@ -745,7 +760,8 @@
                 "guerrieri"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "componi",
@@ -756,7 +772,8 @@
             "e sotto il maestrale urla e biancheggia il mar",
             "ma per le vie del borgo dal ribollir de' tini",
             "va l'aspro odor dei vini l'anime a rallegrar"
-          ]
+          ],
+          "id": "g7"
         },
         {
           "tipo": "componi",
@@ -767,7 +784,8 @@
             "sta il cacciator fischiando su l'uscio a rimirar",
             "tra le rossastre nubi stormi d'uccelli neri",
             "com'esuli pensieri nel vespero migrar"
-          ]
+          ],
+          "id": "g8"
         }
       ],
       "testo": {
@@ -929,7 +947,8 @@
                 "sempre zero"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -959,7 +978,8 @@
               "Grafico a barre",
               "rappresenta i dati con barre"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "ordina",
@@ -971,7 +991,8 @@
             "Conto quanti sono i dati",
             "Divido la somma per il numero dei dati",
             "Scrivo il risultato: è la media"
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -1017,7 +1038,8 @@
                 "stretta"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "abbina",
@@ -1047,7 +1069,8 @@
               "Moda di 7, 1, 7",
               "7"
             ]
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -1179,7 +1202,8 @@
                 "92"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "ordina",
@@ -1194,7 +1218,8 @@
             "2,5",
             "2,88",
             "3,175"
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "abbina",
@@ -1224,7 +1249,8 @@
               "€ 100,80 alle unità",
               "€ 101"
             ]
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "completa",
@@ -1278,7 +1304,8 @@
                 "millesimi"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -1399,7 +1426,8 @@
                 "temperature estreme"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "ordina",
@@ -1414,7 +1442,8 @@
             "Saturno",
             "Urano",
             "Nettuno"
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -1444,7 +1473,8 @@
               "Urano",
               "gigante di ghiaccio"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "anagramma",
@@ -1474,7 +1504,8 @@
               "p": "MARTE",
               "indizio": "Il pianeta rosso e desertico"
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -1590,7 +1621,8 @@
                 "avendo letto"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -1620,7 +1652,8 @@
               "perdere",
               "perdente · perduto"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -1674,7 +1707,8 @@
                 "Nuotante"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         }
       ]
     },
@@ -1802,7 +1836,8 @@
                 "How some"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -1888,7 +1923,8 @@
                 "some"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "componi",
@@ -1902,7 +1938,8 @@
             "How much homework has she got today?",
             "How much is a carton of milk?",
             "How many biscuits can you eat in a day?"
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "abbina",
@@ -1936,7 +1973,8 @@
               "How much homework has she got?",
               "Quanti compiti ha lei?"
             ]
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "memory",
@@ -1970,7 +2008,8 @@
               "bar of chocolate",
               "tavoletta di cioccolato"
             ]
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -2131,7 +2170,8 @@
                 "2002"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "memory",
@@ -2161,7 +2201,8 @@
               "Moneta unica",
               "euro"
             ]
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -2191,7 +2232,8 @@
               "Corte di giustizia",
               "Controlla che le leggi siano rispettate"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "ordina",
@@ -2205,7 +2247,8 @@
             "1992 – Trattato di Maastricht: nasce l'Unione Europea",
             "2002 – Arrivano monete e banconote in euro",
             "2026 – La Bulgaria è il 21° paese con l'euro"
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -2275,7 +2318,8 @@
                 "polizia"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -2408,7 +2452,8 @@
                 "L'Arcipelago Campano"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -2470,7 +2515,8 @@
                 "solfatare"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "cartina",
@@ -2517,7 +2563,8 @@
               "lat": 40.15,
               "lon": 18.49
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "cartina",
@@ -2578,7 +2625,8 @@
               "lon": 15.5,
               "tipo": "regione"
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "abbina",
@@ -2608,7 +2656,8 @@
               "Turismo",
               "Gargano, Tremiti, Salento"
             ]
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "anagramma",
@@ -2642,7 +2691,8 @@
               "p": "BARI",
               "indizio": "Il capoluogo"
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "scrivi",
@@ -2711,7 +2761,8 @@
                 "il grano duro"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -2845,7 +2896,8 @@
                 "2022"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -2899,7 +2951,8 @@
                 "tunica"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "cartina",
@@ -2948,7 +3001,8 @@
               "lon": 15.63,
               "tipo": "monte"
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "abbina",
@@ -2978,7 +3032,8 @@
               "Colline",
               "viti e ulivi"
             ]
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -3008,7 +3063,8 @@
               "p": "FIUMARE",
               "indizio": "Corsi d'acqua spesso asciutti"
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "scrivi",
@@ -3080,7 +3136,8 @@
                 "metano e petrolio"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -3213,7 +3270,8 @@
                 "Oggetti in vimini"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -3267,7 +3325,8 @@
                 "del sughero"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "cartina",
@@ -3314,7 +3373,8 @@
               "lat": 40.42,
               "lon": 15.0
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "cartina",
@@ -3375,7 +3435,8 @@
               "lon": 14.45,
               "tipo": "regione"
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -3405,7 +3466,8 @@
               "p": "MOZZARELLA",
               "indizio": "Si fa con il latte di bufala"
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "scrivi",
@@ -3475,7 +3537,8 @@
                 "i pomodori di San Marzano"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -3608,7 +3671,8 @@
                 "Da Tropea"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -3662,7 +3726,8 @@
                 "cavalli"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "cartina",
@@ -3709,7 +3774,8 @@
               "lat": 38.97,
               "lon": 16.31
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "cartina",
@@ -3764,7 +3830,8 @@
               "lon": 15.6,
               "tipo": "regione"
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "memory",
@@ -3794,7 +3861,8 @@
               "Bronzi di Riace",
               "Reggio Calabria"
             ]
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "anagramma",
@@ -3824,7 +3892,8 @@
               "p": "BERGAMOTTO",
               "indizio": "Agrume caratteristico"
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "scrivi",
@@ -3893,7 +3962,8 @@
                 "i Bronzi di Riace"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -4026,7 +4096,8 @@
                 "Per i trulli"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -4080,7 +4151,8 @@
                 "Gela"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "cartina",
@@ -4127,7 +4199,8 @@
               "lat": 37.49,
               "lon": 14.06
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "cartina",
@@ -4188,7 +4261,8 @@
               "lon": 11.99,
               "tipo": "regione"
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -4218,7 +4292,8 @@
               "p": "AGRUMI",
               "indizio": "Arance, mandarini e limoni"
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "scrivi",
@@ -4289,7 +4364,8 @@
                 "gli agrumi"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -4422,7 +4498,8 @@
                 "L'albanese"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -4476,7 +4553,8 @@
                 "miniere"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "cartina",
@@ -4523,7 +4601,8 @@
               "lat": 40.38,
               "lon": 9.69
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "cartina",
@@ -4590,7 +4669,8 @@
               "lon": 9.7,
               "tipo": "regione"
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "abbina",
@@ -4620,7 +4700,8 @@
               "Golfo di Cagliari",
               "saline"
             ]
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "anagramma",
@@ -4650,7 +4731,8 @@
               "p": "TIRSO",
               "indizio": "Uno dei fiumi principali"
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "scrivi",
@@ -4723,7 +4805,8 @@
                 "gli ovini"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -4840,7 +4923,8 @@
                 "Le navi"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "ordina",
@@ -4853,7 +4937,8 @@
             "Serse attacca via terra e via mare",
             "Termopili: sconfitti gli Spartani; Salamina: vincono gli Ateniesi",
             "Battaglia di Platea: i Persiani lasciano la Grecia"
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -4883,7 +4968,8 @@
               "trireme",
               "nave con tre file di remi"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "abbina",
@@ -4913,7 +4999,8 @@
               "Strada Reale",
               "da Persepoli al Mar Egeo"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -4975,7 +5062,8 @@
                 "2000"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "anagramma",
@@ -5005,7 +5093,8 @@
               "p": "ROSTRO",
               "indizio": "Sperone appuntito sulla prua della nave"
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -5083,7 +5172,8 @@
                 "Il maestro portate il libro."
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -5113,7 +5203,8 @@
               "Mi ordina: “Taci!”",
               "Mi ordina di tacere"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -5167,7 +5258,8 @@
                 "era"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -5221,7 +5313,8 @@
                 "c'è l'ho"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         }
       ]
     },
@@ -5323,7 +5416,8 @@
                 "Una ricetta"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -5353,7 +5447,8 @@
               "i nidi",
               "richiamano gli uccelli"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "ordina",
@@ -5366,7 +5461,8 @@
             "Capisce che il vero problema è l'ambiente",
             "Decide di ricominciare a piantare alberi",
             "Il progetto diventa la sua grande impresa"
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -5392,7 +5488,8 @@
               "p": "BIOLOGA",
               "indizio": "Il mestiere di Wangari"
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -5568,7 +5665,8 @@
                 "35"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -5598,7 +5696,8 @@
               "1/1",
               "100%"
             ]
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "memory",
@@ -5628,7 +5727,8 @@
               "1",
               "100%"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "ordina",
@@ -5639,7 +5739,8 @@
             "1% corrisponde a 6 alunni",
             "Moltiplico per 35: 6 × 35",
             "Il 35% corrisponde a 210 alunni"
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "completa",
@@ -5715,7 +5816,8 @@
                 "840"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "completa",
@@ -5769,7 +5871,8 @@
                 "6,794"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -5918,7 +6021,8 @@
                 "La lingua"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -5988,7 +6092,8 @@
                 "industria"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "abbina",
@@ -6026,7 +6131,8 @@
               "Sepino",
               "area archeologica romana"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "anagramma",
@@ -6052,7 +6158,8 @@
               "p": "TRANSUMANZA",
               "indizio": "Spostamento stagionale delle greggi"
             }
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "scrivi",
@@ -6119,7 +6226,8 @@
                 "il Mar Adriatico"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -6299,7 +6407,8 @@
                 "10⁵"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -6329,7 +6438,8 @@
               "10¹",
               "10"
             ]
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "memory",
@@ -6359,7 +6469,8 @@
               "10⁶",
               "dieci alla sesta"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -6429,7 +6540,8 @@
                 "migliaio"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "ordina",
@@ -6442,7 +6554,8 @@
             "10³",
             "10⁴",
             "10⁵"
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "ordina",
@@ -6455,7 +6568,8 @@
             "Bilione (10¹²)",
             "Biliardo (10¹⁵)",
             "Trilione (10¹⁸)"
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -6578,7 +6692,8 @@
                 "Una galassia"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -6608,7 +6723,8 @@
               "Nube di gas e polveri",
               "da qui nascono le stelle"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -6662,7 +6778,8 @@
                 "cometa"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "ordina",
@@ -6675,7 +6792,8 @@
             "La stella vive a lungo",
             "Espelle gli strati esterni",
             "Il nucleo si raffredda e si spegne"
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -6701,7 +6819,8 @@
               "p": "ANDROMEDA",
               "indizio": "Galassia vicina alla nostra"
             }
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "quiz",
@@ -6781,7 +6900,8 @@
                 "Cadono nel Sole"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -6896,7 +7016,8 @@
                 "Il dominio dei Macedoni"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "quiz",
@@ -6974,7 +7095,8 @@
                 "Stratego"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "completa",
@@ -7036,7 +7158,8 @@
                 "Crotone"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "ordina",
@@ -7049,7 +7172,8 @@
             "Versa il bronzo fuso dal foro in alto",
             "La cera sciolta esce dal foro in basso",
             "Il bronzo si indurisce e si elimina la forma esterna"
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "abbina",
@@ -7079,7 +7203,8 @@
               "Macedoni",
               "nuova potenza nel 338 a.C."
             ]
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "ordina",
@@ -7092,7 +7217,8 @@
             "Scoppia una pestilenza ad Atene (430 a.C.)",
             "Atene si arrende (404 a.C.)",
             "I Macedoni prevalgono sulle poleis (338 a.C.)"
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -7246,7 +7372,8 @@
                 "7 002"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -7316,7 +7443,8 @@
                 "11,15"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -7346,7 +7474,8 @@
               "8 000 − 2 500",
               "5 500"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "ordina",
@@ -7359,7 +7488,8 @@
             "5 000 − 2 400 = 2 600",
             "1 800 + 1 500 = 3 300",
             "7 000 − 3 100 = 3 900"
-          ]
+          ],
+          "id": "g4"
         }
       ]
     },
@@ -7489,7 +7619,8 @@
                 "quantità"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -7559,7 +7690,8 @@
                 "colore"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "abbina",
@@ -7597,7 +7729,8 @@
               "spesso",
               "di tempo"
             ]
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -7731,7 +7864,8 @@
                 "muri e muroni"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "quiz",
@@ -7845,7 +7979,8 @@
                 "aggettivo + aggettivo"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "quiz",
@@ -7959,7 +8094,8 @@
                 "è un avverbio"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "quiz",
@@ -8064,7 +8200,8 @@
                 "viaggio"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -8166,7 +8303,8 @@
                 "dello"
               ]
             }
-          ]
+          ],
+          "id": "g7"
         },
         {
           "tipo": "completa",
@@ -8268,7 +8406,8 @@
                 "infinito"
               ]
             }
-          ]
+          ],
+          "id": "g8"
         },
         {
           "tipo": "abbina",
@@ -8298,7 +8437,8 @@
               "bosco",
               "insieme di alberi d'alto fusto"
             ]
-          ]
+          ],
+          "id": "g11"
         },
         {
           "tipo": "abbina",
@@ -8328,7 +8468,8 @@
               "congiuntivo",
               "dubbio, desiderio"
             ]
-          ]
+          ],
+          "id": "g12"
         },
         {
           "tipo": "memory",
@@ -8358,308 +8499,2567 @@
               "posapiano",
               "verbo + avverbio"
             ]
-          ]
+          ],
+          "id": "g13"
         },
         {
-          "tipo": "scrivi",
-          "titolo": "Analisi grammaticale: che cos'è ogni parola?",
-          "domande": [
+          "id": "g14",
+          "tipo": "analisi",
+          "titolo": "Analisi: articoli, nomi e preposizioni",
+          "frasi": [
             {
-              "d": "Analisi grammaticale della frase «Il gatto dorme tranquillamente». Che cos'è la parola «Il»?",
-              "r": [
-                "articolo determinativo"
+              "f": "Il gatto dorme",
+              "p": [
+                {
+                  "w": "Il",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "gatto",
+                  "e": "nome comune di animale, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di animale",
+                      "animale"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "dorme",
+                  "e": "verbo, 3ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "3 coniugazione",
+                      "coniugazione 3",
+                      "3 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Il gatto dorme tranquillamente». Che cos'è la parola «dorme»?",
-              "r": [
-                "verbo"
+              "f": "Mario legge un libro",
+              "p": [
+                {
+                  "w": "Mario",
+                  "e": "nome proprio di persona, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "legge",
+                  "e": "verbo, 2ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "un",
+                  "e": "articolo indeterminativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "indeterminativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "libro",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Il gatto dorme tranquillamente». Che cos'è la parola «tranquillamente»?",
-              "r": [
-                "avverbio"
+              "f": "I fiori sono nel bosco",
+              "p": [
+                {
+                  "w": "I",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "fiori",
+                  "e": "nome comune di cosa, maschile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                },
+                {
+                  "w": "sono",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo presente, 3ª persona plurale",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona plurale",
+                      "3 plurale",
+                      "persona 3 plurale",
+                      "plurale 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "nel",
+                  "e": "preposizione articolata (composta)",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "articolata",
+                      "composta"
+                    ]
+                  ]
+                },
+                {
+                  "w": "bosco",
+                  "e": "nome comune di cosa, maschile singolare, collettivo, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "collettivo"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Una bambina legge un libro». Che cos'è la parola «Una»?",
-              "r": [
-                "articolo indeterminativo"
+              "f": "La casetta è in collina",
+              "p": [
+                {
+                  "w": "La",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "casetta",
+                  "e": "nome comune di cosa, femminile singolare, individuale, alterato, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "alterato",
+                      "diminutivo",
+                      "accrescitivo",
+                      "vezzeggiativo",
+                      "dispregiativo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "è",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "in",
+                  "e": "preposizione semplice",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "semplice"
+                    ]
+                  ]
+                },
+                {
+                  "w": "collina",
+                  "e": "nome comune di cosa, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Una bambina legge un libro». Che cos'è la parola «bambina»?",
-              "r": [
-                "nome comune",
-                "nome"
+              "f": "Il coraggio vince la paura",
+              "p": [
+                {
+                  "w": "Il",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "coraggio",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, astratto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "astratto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "vince",
+                  "e": "verbo, 2ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "la",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "paura",
+                  "e": "nome comune di cosa, femminile singolare, individuale, primitivo, astratto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "astratto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Domani andiamo al mare con gli amici». Che cos'è la parola «Domani»?",
-              "r": [
-                "avverbio"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Domani andiamo al mare con gli amici». Che cos'è la parola «al»?",
-              "r": [
-                "preposizione articolata"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Domani andiamo al mare con gli amici». Che cos'è la parola «con»?",
-              "r": [
-                "preposizione semplice",
-                "preposizione"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Mario mangia una mela rossa». Che cos'è la parola «Mario»?",
-              "r": [
-                "nome proprio"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Mario mangia una mela rossa». Che cos'è la parola «rossa»?",
-              "r": [
-                "aggettivo qualificativo",
-                "aggettivo"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Maria è felice e canta». Che cos'è la parola «e»?",
-              "r": [
-                "congiunzione"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Lui legge sempre il giornale». Che cos'è la parola «Lui»?",
-              "r": [
-                "pronome personale",
-                "pronome"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Lui legge sempre il giornale». Che cos'è la parola «sempre»?",
-              "r": [
-                "avverbio"
+              "f": "Le amiche di Anna giocano",
+              "p": [
+                {
+                  "w": "Le",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "amiche",
+                  "e": "nome comune di persona, femminile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                },
+                {
+                  "w": "di",
+                  "e": "preposizione semplice",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "semplice"
+                    ]
+                  ]
+                },
+                {
+                  "w": "Anna",
+                  "e": "nome proprio di persona, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "giocano",
+                  "e": "verbo, 1ª coniugazione, modo indicativo, tempo presente, 3ª persona plurale",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "1 coniugazione",
+                      "coniugazione 1",
+                      "1 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona plurale",
+                      "3 plurale",
+                      "persona 3 plurale",
+                      "plurale 3"
+                    ]
+                  ]
+                }
               ]
             }
           ]
         },
         {
-          "tipo": "scrivi",
-          "titolo": "Analisi grammaticale: genere e numero",
-          "domande": [
+          "id": "g15",
+          "tipo": "analisi",
+          "titolo": "Analisi: i verbi",
+          "frasi": [
             {
-              "d": "Analisi grammaticale della frase «Le bambine giocano nel giardino». Che cos'è la parola «Le»? Scrivi anche genere e numero.",
-              "r": [
-                "articolo determinativo femminile plurale",
-                "articolo determinativo f p",
-                "articolo determinativo plurale femminile"
+              "f": "Marco correva nel parco",
+              "p": [
+                {
+                  "w": "Marco",
+                  "e": "nome proprio di persona, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "correva",
+                  "e": "verbo, 2ª coniugazione, modo indicativo, tempo imperfetto, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "imperfetto"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "nel",
+                  "e": "preposizione articolata (composta)",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "articolata",
+                      "composta"
+                    ]
+                  ]
+                },
+                {
+                  "w": "parco",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Le bambine giocano nel giardino». Che cos'è la parola «bambine»? Scrivi anche genere e numero.",
-              "r": [
-                "nome comune femminile plurale",
-                "nome comune f p",
-                "nome comune plurale femminile",
-                "nome femminile plurale",
-                "nome f p",
-                "nome plurale femminile"
+              "f": "Domani canterò con gli amici",
+              "p": [
+                {
+                  "w": "Domani",
+                  "e": "avverbio di tempo",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di tempo",
+                      "tempo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "canterò",
+                  "e": "verbo, 1ª coniugazione, modo indicativo, tempo futuro, 1ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "1 coniugazione",
+                      "coniugazione 1",
+                      "1 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "futuro"
+                    ],
+                    [
+                      "1 persona singolare",
+                      "1 singolare",
+                      "persona 1 singolare",
+                      "singolare 1"
+                    ]
+                  ]
+                },
+                {
+                  "w": "con",
+                  "e": "preposizione semplice",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "semplice"
+                    ]
+                  ]
+                },
+                {
+                  "w": "gli",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "amici",
+                  "e": "nome comune di persona, maschile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Le bambine giocano nel giardino». Che cos'è la parola «giardino»? Scrivi anche genere e numero.",
-              "r": [
-                "nome comune maschile singolare",
-                "nome comune m s",
-                "nome comune singolare maschile",
-                "nome maschile singolare",
-                "nome m s",
-                "nome singolare maschile"
+              "f": "Chiudi la finestra",
+              "p": [
+                {
+                  "w": "Chiudi",
+                  "e": "verbo, 2ª coniugazione, modo imperativo, tempo presente, 2ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "imperativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "2 persona singolare",
+                      "2 singolare",
+                      "persona 2 singolare",
+                      "singolare 2"
+                    ]
+                  ]
+                },
+                {
+                  "w": "la",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "finestra",
+                  "e": "nome comune di cosa, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Un cane nero corre nel parco». Che cos'è la parola «Un»? Scrivi anche genere e numero.",
-              "r": [
-                "articolo indeterminativo maschile singolare",
-                "articolo indeterminativo m s",
-                "articolo indeterminativo singolare maschile"
+              "f": "Penso che Luca venga",
+              "p": [
+                {
+                  "w": "Penso",
+                  "e": "verbo, 1ª coniugazione, modo indicativo, tempo presente, 1ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "1 coniugazione",
+                      "coniugazione 1",
+                      "1 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "1 persona singolare",
+                      "1 singolare",
+                      "persona 1 singolare",
+                      "singolare 1"
+                    ]
+                  ]
+                },
+                {
+                  "w": "che",
+                  "e": "congiunzione",
+                  "t": [
+                    [
+                      "congiunzione"
+                    ]
+                  ]
+                },
+                {
+                  "w": "Luca",
+                  "e": "nome proprio di persona, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "venga",
+                  "e": "verbo, 3ª coniugazione, modo congiuntivo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "3 coniugazione",
+                      "coniugazione 3",
+                      "3 coniug"
+                    ],
+                    [
+                      "congiuntivo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Un cane nero corre nel parco». Che cos'è la parola «nero»? Scrivi anche genere e numero.",
-              "r": [
-                "aggettivo qualificativo maschile singolare",
-                "aggettivo qualificativo m s",
-                "aggettivo qualificativo singolare maschile",
-                "aggettivo maschile singolare",
-                "aggettivo m s",
-                "aggettivo singolare maschile"
+              "f": "Vorrei un libro",
+              "p": [
+                {
+                  "w": "Vorrei",
+                  "e": "verbo, 2ª coniugazione, modo condizionale, tempo presente, 1ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "condizionale"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "1 persona singolare",
+                      "1 singolare",
+                      "persona 1 singolare",
+                      "singolare 1"
+                    ]
+                  ]
+                },
+                {
+                  "w": "un",
+                  "e": "articolo indeterminativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "indeterminativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "libro",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Lo zio di Anna compra un libro». Che cos'è la parola «Lo»? Scrivi anche genere e numero.",
-              "r": [
-                "articolo determinativo maschile singolare",
-                "articolo determinativo m s",
-                "articolo determinativo singolare maschile"
+              "f": "Cantando Anna cammina",
+              "p": [
+                {
+                  "w": "Cantando",
+                  "e": "verbo, 1ª coniugazione, modo gerundio, tempo presente, persona indefinita",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "1 coniugazione",
+                      "coniugazione 1",
+                      "1 coniug"
+                    ],
+                    [
+                      "gerundio"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "persona indefinita",
+                      "indefinita"
+                    ]
+                  ]
+                },
+                {
+                  "w": "Anna",
+                  "e": "nome proprio di persona, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "cammina",
+                  "e": "verbo, 1ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "1 coniugazione",
+                      "coniugazione 1",
+                      "1 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Lo zio di Anna compra un libro». Che cos'è la parola «Anna»? Scrivi anche genere e numero.",
-              "r": [
-                "nome proprio femminile singolare",
-                "nome proprio f s",
-                "nome proprio singolare femminile"
+              "f": "Il treno è partito",
+              "p": [
+                {
+                  "w": "Il",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "treno",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "è",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "partito",
+                  "e": "verbo, 3ª coniugazione, modo participio, tempo passato, persona indefinita",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "3 coniugazione",
+                      "coniugazione 3",
+                      "3 coniug"
+                    ],
+                    [
+                      "participio"
+                    ],
+                    [
+                      "passato"
+                    ],
+                    [
+                      "persona indefinita",
+                      "indefinita"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Oggi le amiche mangiano una torta buona». Che cos'è la parola «amiche»? Scrivi anche genere e numero.",
-              "r": [
-                "nome comune femminile plurale",
-                "nome comune f p",
-                "nome comune plurale femminile",
-                "nome femminile plurale",
-                "nome f p",
-                "nome plurale femminile"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Oggi le amiche mangiano una torta buona». Che cos'è la parola «una»? Scrivi anche genere e numero.",
-              "r": [
-                "articolo indeterminativo femminile singolare",
-                "articolo indeterminativo f s",
-                "articolo indeterminativo singolare femminile"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Oggi le amiche mangiano una torta buona». Che cos'è la parola «buona»? Scrivi anche genere e numero.",
-              "r": [
-                "aggettivo qualificativo femminile singolare",
-                "aggettivo qualificativo f s",
-                "aggettivo qualificativo singolare femminile",
-                "aggettivo femminile singolare",
-                "aggettivo f s",
-                "aggettivo singolare femminile"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «I bambini mangiano mele rosse». Che cos'è la parola «I»? Scrivi anche genere e numero.",
-              "r": [
-                "articolo determinativo maschile plurale",
-                "articolo determinativo m p",
-                "articolo determinativo plurale maschile"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «I bambini mangiano mele rosse». Che cos'è la parola «mele»? Scrivi anche genere e numero.",
-              "r": [
-                "nome comune femminile plurale",
-                "nome comune f p",
-                "nome comune plurale femminile",
-                "nome femminile plurale",
-                "nome f p",
-                "nome plurale femminile"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «I bambini mangiano mele rosse». Che cos'è la parola «rosse»? Scrivi anche genere e numero.",
-              "r": [
-                "aggettivo qualificativo femminile plurale",
-                "aggettivo qualificativo f p",
-                "aggettivo qualificativo plurale femminile",
-                "aggettivo femminile plurale",
-                "aggettivo f p",
-                "aggettivo plurale femminile"
+              "f": "Partiremo domani",
+              "p": [
+                {
+                  "w": "Partiremo",
+                  "e": "verbo, 3ª coniugazione, modo indicativo, tempo futuro, 1ª persona plurale",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "3 coniugazione",
+                      "coniugazione 3",
+                      "3 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "futuro"
+                    ],
+                    [
+                      "1 persona plurale",
+                      "1 plurale",
+                      "persona 1 plurale",
+                      "plurale 1"
+                    ]
+                  ]
+                },
+                {
+                  "w": "domani",
+                  "e": "avverbio di tempo",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di tempo",
+                      "tempo"
+                    ]
+                  ]
+                }
               ]
             }
           ]
         },
         {
-          "tipo": "scrivi",
-          "titolo": "Analisi grammaticale: verbi, pronomi e altre parole",
-          "domande": [
+          "id": "g16",
+          "tipo": "analisi",
+          "titolo": "Analisi: aggettivi, pronomi e avverbi",
+          "frasi": [
             {
-              "d": "Analisi grammaticale della frase «Il libro è sul tavolo». Che cos'è la parola «è»?",
-              "r": [
-                "verbo",
-                "verbo essere"
+              "f": "Il mio cane corre velocemente",
+              "p": [
+                {
+                  "w": "Il",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "mio",
+                  "e": "aggettivo possessivo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "possessivo",
+                      "possessivi"
+                    ]
+                  ]
+                },
+                {
+                  "w": "cane",
+                  "e": "nome comune di animale, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di animale",
+                      "animale"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "corre",
+                  "e": "verbo, 2ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "velocemente",
+                  "e": "avverbio di modo",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di modo",
+                      "modo"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Il libro è sul tavolo». Che cos'è la parola «sul»?",
-              "r": [
-                "preposizione articolata"
+              "f": "Questo libro è bello",
+              "p": [
+                {
+                  "w": "Questo",
+                  "e": "aggettivo dimostrativo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "dimostrativo",
+                      "dimostrativi"
+                    ]
+                  ]
+                },
+                {
+                  "w": "libro",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "è",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "bello",
+                  "e": "aggettivo qualificativo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "qualificativo"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «Io»?",
-              "r": [
-                "pronome personale",
-                "pronome"
+              "f": "Luca è più alto di Marco",
+              "p": [
+                {
+                  "w": "Luca",
+                  "e": "nome proprio di persona, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "è",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "più alto",
+                  "e": "aggettivo qualificativo, comparativo di maggioranza",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "qualificativo"
+                    ],
+                    [
+                      "comparativo di maggioranza",
+                      "maggioranza"
+                    ]
+                  ]
+                },
+                {
+                  "w": "di",
+                  "e": "preposizione semplice",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "semplice"
+                    ]
+                  ]
+                },
+                {
+                  "w": "Marco",
+                  "e": "nome proprio di persona, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «ho»?",
-              "r": [
-                "verbo",
-                "verbo avere"
+              "f": "Alcuni amici non vengono",
+              "p": [
+                {
+                  "w": "Alcuni",
+                  "e": "aggettivo indefinito",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "indefinito",
+                      "indefiniti"
+                    ]
+                  ]
+                },
+                {
+                  "w": "amici",
+                  "e": "nome comune di persona, maschile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                },
+                {
+                  "w": "non",
+                  "e": "avverbio di negazione",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di negazione",
+                      "negazione"
+                    ]
+                  ]
+                },
+                {
+                  "w": "vengono",
+                  "e": "verbo, 3ª coniugazione, modo indicativo, tempo presente, 3ª persona plurale",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "3 coniugazione",
+                      "coniugazione 3",
+                      "3 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona plurale",
+                      "3 plurale",
+                      "persona 3 plurale",
+                      "plurale 3"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «ma»?",
-              "r": [
-                "congiunzione"
+              "f": "Ho tre matite qui",
+              "p": [
+                {
+                  "w": "Ho",
+                  "e": "verbo, coniugazione propria (avere), modo indicativo, tempo presente, 1ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "avere",
+                      "verbo avere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "1 persona singolare",
+                      "1 singolare",
+                      "persona 1 singolare",
+                      "singolare 1"
+                    ]
+                  ]
+                },
+                {
+                  "w": "tre",
+                  "e": "aggettivo numerale",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "numerale",
+                      "numerali"
+                    ]
+                  ]
+                },
+                {
+                  "w": "matite",
+                  "e": "nome comune di cosa, femminile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                },
+                {
+                  "w": "qui",
+                  "e": "avverbio di luogo",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di luogo",
+                      "luogo"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Io ho un cane ma non ho un gatto». Che cos'è la parola «non»?",
-              "r": [
-                "avverbio"
+              "f": "Forse piove domani",
+              "p": [
+                {
+                  "w": "Forse",
+                  "e": "avverbio di giudizio",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di giudizio",
+                      "giudizio"
+                    ]
+                  ]
+                },
+                {
+                  "w": "piove",
+                  "e": "verbo, 2ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "domani",
+                  "e": "avverbio di tempo",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di tempo",
+                      "tempo"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Mangiare frutta fa bene». Che cos'è la parola «Mangiare»?",
-              "r": [
-                "verbo",
-                "verbo infinito"
+              "f": "Quanti libri hai",
+              "p": [
+                {
+                  "w": "Quanti",
+                  "e": "aggettivo interrogativo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "interrogativo",
+                      "interrogativi"
+                    ]
+                  ]
+                },
+                {
+                  "w": "libri",
+                  "e": "nome comune di cosa, maschile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                },
+                {
+                  "w": "hai",
+                  "e": "verbo, coniugazione propria (avere), modo indicativo, tempo presente, 2ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "avere",
+                      "verbo avere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "2 persona singolare",
+                      "2 singolare",
+                      "persona 2 singolare",
+                      "singolare 2"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Mangiare frutta fa bene». Che cos'è la parola «bene»?",
-              "r": [
-                "avverbio"
+              "f": "Che cane simpatico",
+              "p": [
+                {
+                  "w": "Che",
+                  "e": "aggettivo esclamativo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "esclamativo",
+                      "esclamativi"
+                    ]
+                  ]
+                },
+                {
+                  "w": "cane",
+                  "e": "nome comune di animale, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di animale",
+                      "animale"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "simpatico",
+                  "e": "aggettivo qualificativo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "qualificativo"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «Noi»?",
-              "r": [
-                "pronome personale",
-                "pronome"
+              "f": "Anna è altissima",
+              "p": [
+                {
+                  "w": "Anna",
+                  "e": "nome proprio di persona, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "proprio"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "è",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "altissima",
+                  "e": "aggettivo qualificativo, superlativo assoluto",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "qualificativo"
+                    ],
+                    [
+                      "superlativo assoluto"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g17",
+          "tipo": "analisi",
+          "titolo": "Analisi completa",
+          "frasi": [
+            {
+              "f": "I bambini mangiano una mela rossa",
+              "p": [
+                {
+                  "w": "I",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "bambini",
+                  "e": "nome comune di persona, maschile plurale, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "plurale"
+                    ]
+                  ]
+                },
+                {
+                  "w": "mangiano",
+                  "e": "verbo, 1ª coniugazione, modo indicativo, tempo presente, 3ª persona plurale",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "1 coniugazione",
+                      "coniugazione 1",
+                      "1 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona plurale",
+                      "3 plurale",
+                      "persona 3 plurale",
+                      "plurale 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "una",
+                  "e": "articolo indeterminativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "indeterminativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "mela",
+                  "e": "nome comune di cosa, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "rossa",
+                  "e": "aggettivo qualificativo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "qualificativo"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «siamo»?",
-              "r": [
-                "verbo",
-                "verbo essere"
+              "f": "Oggi la maestra legge un libro",
+              "p": [
+                {
+                  "w": "Oggi",
+                  "e": "avverbio di tempo",
+                  "t": [
+                    [
+                      "avverbio"
+                    ],
+                    [
+                      "di tempo",
+                      "tempo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "la",
+                  "e": "articolo determinativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "determinativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "maestra",
+                  "e": "nome comune di persona, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "legge",
+                  "e": "verbo, 2ª coniugazione, modo indicativo, tempo presente, 3ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "2 coniugazione",
+                      "coniugazione 2",
+                      "2 coniug"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "presente"
+                    ],
+                    [
+                      "3 persona singolare",
+                      "3 singolare",
+                      "persona 3 singolare",
+                      "singolare 3"
+                    ]
+                  ]
+                },
+                {
+                  "w": "un",
+                  "e": "articolo indeterminativo",
+                  "t": [
+                    [
+                      "articolo"
+                    ],
+                    [
+                      "indeterminativo"
+                    ]
+                  ]
+                },
+                {
+                  "w": "libro",
+                  "e": "nome comune di cosa, maschile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "maschile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «a»?",
-              "r": [
-                "preposizione semplice",
-                "preposizione"
-              ]
-            },
-            {
-              "d": "Analisi grammaticale della frase «Noi siamo a scuola con la maestra». Che cos'è la parola «la»?",
-              "r": [
-                "articolo determinativo"
+              "f": "Sono stata in montagna con mia cugina",
+              "p": [
+                {
+                  "w": "sono stata",
+                  "e": "verbo, coniugazione propria (essere), modo indicativo, tempo passato, 1ª persona singolare",
+                  "t": [
+                    [
+                      "verbo"
+                    ],
+                    [
+                      "essere",
+                      "verbo essere"
+                    ],
+                    [
+                      "propria",
+                      "coniugazione propria"
+                    ],
+                    [
+                      "indicativo"
+                    ],
+                    [
+                      "passato"
+                    ],
+                    [
+                      "1 persona singolare",
+                      "1 singolare",
+                      "persona 1 singolare",
+                      "singolare 1"
+                    ]
+                  ]
+                },
+                {
+                  "w": "in",
+                  "e": "preposizione semplice",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "semplice"
+                    ]
+                  ]
+                },
+                {
+                  "w": "montagna",
+                  "e": "nome comune di cosa, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di cosa",
+                      "cosa"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                },
+                {
+                  "w": "con",
+                  "e": "preposizione semplice",
+                  "t": [
+                    [
+                      "preposizione"
+                    ],
+                    [
+                      "semplice"
+                    ]
+                  ]
+                },
+                {
+                  "w": "mia",
+                  "e": "aggettivo possessivo",
+                  "t": [
+                    [
+                      "aggettivo"
+                    ],
+                    [
+                      "possessivo",
+                      "possessivi"
+                    ]
+                  ]
+                },
+                {
+                  "w": "cugina",
+                  "e": "nome comune di persona, femminile singolare, individuale, primitivo, concreto",
+                  "t": [
+                    [
+                      "nome",
+                      "sostantivo"
+                    ],
+                    [
+                      "comune"
+                    ],
+                    [
+                      "di persona",
+                      "persona"
+                    ],
+                    [
+                      "concreto"
+                    ],
+                    [
+                      "primitivo"
+                    ],
+                    [
+                      "individuale"
+                    ],
+                    [
+                      "femminile"
+                    ],
+                    [
+                      "singolare"
+                    ]
+                  ]
+                }
               ]
             }
           ]
@@ -8812,7 +11212,8 @@
                 "Solo plurale: homeworks"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -8922,7 +11323,8 @@
                 "peares"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "abbina",
@@ -8960,7 +11362,8 @@
               "trousers",
               "solo plurale"
             ]
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -8998,7 +11401,8 @@
               "p": "HOMEWORK",
               "indizio": "Compiti (non numerabile)"
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -9117,7 +11521,8 @@
                 "Il Saggio"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "quiz",
@@ -9195,7 +11600,8 @@
                 "Il Faro"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "quiz",
@@ -9291,7 +11697,8 @@
                 "Un solo anno"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -9361,7 +11768,8 @@
                 "caccia"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "ordina",
@@ -9375,7 +11783,8 @@
             "333 a.C. Battaglia di Isso",
             "326 a.C. Alessandro arriva al fiume Indo",
             "323 a.C. Morte di Alessandro"
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "abbina",
@@ -9413,7 +11822,8 @@
               "Pergamo",
               "Capitale di un regno ellenistico"
             ]
-          ]
+          ],
+          "id": "g6"
         },
         {
           "tipo": "memory",
@@ -9443,7 +11853,8 @@
               "323 a.C.",
               "Morte Alessandro"
             ]
-          ]
+          ],
+          "id": "g7"
         }
       ]
     },
@@ -9489,7 +11900,8 @@
               "Nome sovrabbondante",
               "il muro / le mura"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "quiz",
@@ -9567,7 +11979,8 @@
                 "Composto"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -9637,7 +12050,8 @@
                 "una"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "completa",
@@ -9685,7 +12099,8 @@
                 "sono"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "quiz",
@@ -9763,7 +12178,8 @@
                 "ha perso"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -9935,7 +12351,8 @@
                 "0 al dividendo"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -9973,7 +12390,8 @@
               "Dividendo e divisore",
               "termini della divisione"
             ]
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -10083,7 +12501,8 @@
                 "sottraendi"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "quiz",
@@ -10377,7 +12796,8 @@
                 "226,15"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -10644,7 +13064,8 @@
               ],
               "img": "geo-abruzzo/cartina-abruzzo.jpg"
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "completa",
@@ -10754,7 +13175,8 @@
                 "lagunare"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "abbina",
@@ -10792,7 +13214,8 @@
               "L'Aquila",
               "capoluogo, terremoto 2009"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "scrivi",
@@ -10864,7 +13287,8 @@
                 "le Marche"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -10944,7 +13368,8 @@
               ],
               "img": "sci-cellula/cellula-vegetale.png"
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "quiz",
@@ -11009,7 +13434,8 @@
                 "la membrana"
               ]
             }
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "ordina",
@@ -11021,7 +13447,8 @@
             "Organo",
             "Apparato",
             "Organismo"
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "abbina",
@@ -11051,7 +13478,8 @@
               "Sistema",
               "tessuti molto simili"
             ]
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -11097,7 +13525,8 @@
                 "liquido"
               ]
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -11146,7 +13575,8 @@
             "alba pratalia araba",
             "et albo versorio teneba",
             "et negro semen seminaba"
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "ordina",
@@ -11157,7 +13587,8 @@
             "entro quei confini che qui si descrivono,",
             "le possedette per 30 anni",
             "il monastero di san Benedetto."
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "completa",
@@ -11195,7 +13626,8 @@
                 "Pauli"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -11233,7 +13665,8 @@
                 "albo"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "completa",
@@ -11271,7 +13704,8 @@
                 "300"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "componi",
@@ -11285,7 +13719,8 @@
             "alba pratalia araba",
             "et albo versorio teneba",
             "et negro semen seminaba"
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "componi",
@@ -11298,7 +13733,8 @@
             "Spingeva avanti a sé i buoi",
             "arava bianchi prati",
             "e seminava un nero seme"
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -11364,7 +13800,8 @@
               "pain in the knee",
               "dolore al ginocchio"
             ]
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "memory",
@@ -11394,7 +13831,8 @@
               "throat",
               "sore throat"
             ]
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "quiz",
@@ -11472,7 +13910,8 @@
                 "a cough"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -11534,7 +13973,8 @@
                 "cough"
               ]
             }
-          ]
+          ],
+          "id": "g3"
         },
         {
           "tipo": "componi",
@@ -11545,7 +13985,8 @@
             "I've got a pain in my knee",
             "I've got a temperature and a backache",
             "Have you got any medicine for me"
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "anagramma",
@@ -11575,7 +14016,8 @@
               "p": "TEMPERATURE",
               "indizio": "febbre"
             }
-          ]
+          ],
+          "id": "g5"
         }
       ]
     },
@@ -11671,7 +14113,8 @@
                 "a vedere"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "abbina",
@@ -11709,7 +14152,8 @@
               "clavicola",
               "la spalla"
             ]
-          ]
+          ],
+          "id": "g4"
         },
         {
           "tipo": "completa",
@@ -11763,7 +14207,8 @@
                 "vuoto"
               ]
             }
-          ]
+          ],
+          "id": "g5"
         },
         {
           "tipo": "anagramma",
@@ -11789,7 +14234,8 @@
               "p": "FEMORE",
               "indizio": "l'osso più lungo della gamba"
             }
-          ]
+          ],
+          "id": "g6"
         }
       ]
     },
@@ -11887,7 +14333,8 @@
                 "diventare grandi"
               ]
             }
-          ]
+          ],
+          "id": "g0"
         },
         {
           "tipo": "ordina",
@@ -11899,7 +14346,8 @@
             "Pensa ai fratelli e alla pagella",
             "Apre gli occhi e vede lo strofinaccio sulla spalla",
             "Pensa alla pila di piatti che lo aspetta a casa"
-          ]
+          ],
+          "id": "g1"
         },
         {
           "tipo": "quiz",
@@ -11977,7 +14425,8 @@
                 "non hanno personaggi"
               ]
             }
-          ]
+          ],
+          "id": "g2"
         },
         {
           "tipo": "completa",
@@ -12023,7 +14472,8 @@
                 "gioco"
               ]
             }
-          ]
+          ],
+          "id": "g4"
         }
       ]
     }

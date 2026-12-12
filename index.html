@@ -95,6 +95,7 @@ nav button.on{opacity:1;background:rgba(255,255,255,.14)}
 .avatars{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 .avatars button{font-size:34px;width:58px;height:58px;border-radius:50%;background:#fff;border:3px solid transparent}
 .avatars button.on{border-color:var(--inchiostro)}
+/* analisi */.analisi{display:grid;gap:8px;width:min(760px,100%);max-height:58vh;overflow:auto}.riga-an{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;background:rgba(255,255,255,.55);border-radius:var(--r-s);padding:6px 10px}.riga-an b{font-size:21px;min-width:90px}.riga-an input{flex:1;min-width:220px;font-size:17px;padding:5px 10px}.riga-an .corr{flex-basis:100%;font-weight:800;color:#8a1c14;font-size:15px}.istr-an{font-size:17px;font-weight:700;text-align:center;margin-bottom:6px}.prom-an{font-size:15px;background:#fff;color:var(--inchiostro);border:3px solid var(--inchiostro);border-radius:var(--r-s);padding:8px 12px;margin:4px 0 8px;max-width:760px;text-align:left}
 input[type=text].giusta{background:#d8f5e3;border-color:#2BB673}input[type=text].sbagliata{background:#fde0e0;border-color:#E5383B}
 input[type=text]{font:inherit;font-size:22px;padding:8px 14px;border:3px solid var(--inchiostro);border-radius:var(--r-s);width:min(320px,100%);color:var(--inchiostro)}
 
@@ -418,7 +419,8 @@ const TIPI = {
   componi:   { nome: 'Componi la frase', ico: '🧩' },
   categorie: { nome: 'Dividi in gruppi', ico: '🗂️' },
   cartina:   { nome: 'Cartina muta', ico: '🗺️' },
-  scrivi:    { nome: 'Scrivi la risposta', ico: '⌨️' }
+  scrivi:    { nome: 'Scrivi la risposta', ico: '⌨️' },
+  analisi:   { nome: 'Analisi grammaticale', ico: '🔎' }
 };
 // Cartine mute: lat/lon -> posizione in % sull'immagine (proiezione dello script che ha fatto l'SVG)
 const MAPPE = {
@@ -459,7 +461,7 @@ async function aggiornaDati() {
     if (!r.ok) throw 0;
     const nuovi = await r.json();
     const prima = DATI;
-    DATI = nuovi; salva('ae_dati', DATI);
+    DATI = nuovi; salva('ae_dati', DATI); migraStelle();
     if (prima && nuovi.versione > prima.versione) {
       const idPrima = new Set(prima.temi.map(t => t.id));
       const n = nuovi.temi.filter(t => !idPrima.has(t.id)).length;
@@ -523,8 +525,25 @@ function temaDelCompito(c) {
 }
 const materie = () => ({ ...MATERIE_BASE, ...(DATI?.materie || {}) });
 const tema = id => DATI?.temi.find(t => t.id === id);
-const chiaveG = (tid, i) => tid + '#' + i;
-function stelleTema(t) { return t.giochi.reduce((s, _, i) => s + (PROG.giochi[chiaveG(t.id, i)]?.stelle || 0), 0); }
+// i progressi dei giochi sono legati all'id del gioco ("g3"), non alla posizione: se un gioco viene tolto non sposta le stelle degli altri
+const chiaveG = (tid, i) => tid + '#' + (tema(tid)?.giochi[i]?.id ?? i);
+// stelle del tema = tutte quelle guadagnate nel tema, anche in giochi che poi sono stati tolti
+function stelleTema(t) { return Object.entries(PROG.giochi).reduce((s, [k, g]) => s + (k.startsWith(t.id + '#') ? (g.stelle || 0) : 0), 0); }
+// una volta per tema: le chiavi vecchie "tema#3" (posizione) passano a "tema#g3" (id del gioco)
+function migraStelle() {
+  if (!DATI?.temi || !PROG?.giochi) return;
+  PROG.mig = PROG.mig || {}; let mod = false;
+  DATI.temi.forEach(t => {
+    if (PROG.mig[t.id] || !t.giochi.some(g => g.id)) return;
+    t.giochi.forEach(g => {
+      const m = /^g(\d+)$/.exec(g.id || ''); if (!m) return;
+      const vecchia = t.id + '#' + m[1], nuova = t.id + '#' + g.id, v = PROG.giochi[vecchia];
+      if (v) { const n = PROG.giochi[nuova]; PROG.giochi[nuova] = n ? { record: Math.max(n.record || 0, v.record || 0), stelle: Math.max(n.stelle || 0, v.stelle || 0), ultima: Math.max(n.ultima || 0, v.ultima || 0) } : v; delete PROG.giochi[vecchia]; }
+    });
+    PROG.mig[t.id] = 1; mod = true;
+  });
+  if (mod) salva('ae_prog', PROG);
+}
 function stelleTotali() { return Object.values(PROG.giochi).reduce((s, g) => s + (g.stelle || 0), 0); }
 const str = n => '⭐'.repeat(n) + '<span style="opacity:.25">' + '⭐'.repeat(3 - n) + '</span>';
 
@@ -1225,6 +1244,12 @@ function coriandoli() {
 }
 
 /* ---------- i giochi ---------- */
+const PROMEMORIA_ANALISI = `<b>Verbo</b>: voce (essere/avere), coniugazione (propria, 1ª -are, 2ª -ere, 3ª -ire), modo (indicativo, congiuntivo, condizionale, imperativo, gerundio, participio), tempo (presente, passato, imperfetto, futuro), persona (1ª, 2ª, 3ª singolare o plurale; indefinita per gerundio e participio).<br>
+<b>Articolo</b>: determinativo o indeterminativo.<br><b>Preposizione</b>: semplice o articolata (composta).<br>
+<b>Nome</b>: comune o proprio; di cosa, di animale o di persona; concreto o astratto; primitivo, derivato o alterato; individuale o collettivo; genere e numero.<br>
+<b>Aggettivo qualificativo</b>: comparativo di maggioranza, minoranza o uguaglianza; superlativo relativo o assoluto.<br>
+<b>Aggettivi e pronomi</b>: possessivi, indefiniti, numerali, interrogativi, esclamativi, dimostrativi.<br>
+<b>Avverbio</b>: di luogo, di tempo, di modo, di negazione o di giudizio. <b>Congiunzione</b>.`;
 const MOTORI = {
   /* domande a scelta: quiz, completa (r[0] = giusta) */
   quiz(p, g) { scelte(p, (g.domande || []).map(d => ({ testo: esc(d.d), giusta: d.r[0], opz: d.r, img: d.img })), 18); },
@@ -1426,6 +1451,48 @@ const MOTORI = {
       setTimeout(() => inp.focus(), 50);
     };
     giro();
+  },
+
+  /* analisi grammaticale: nessun timer. frasi: [{ f, p: [{ w: "parola", e: "analisi completa", t: [[varianti del tratto 1], [tratto 2], ...] }] }] */
+  analisi(p, g) {
+    const lista = mescola(g.frasi || []).slice(0, 4); G.totale = lista.length; hud();
+    $('.timer', G.el).hidden = true;
+    const NM = { prima: '1', seconda: '2', terza: '3', '1a': '1', '2a': '2', '3a': '3', primo: '1', secondo: '2', terzo: '3', sing: 'singolare', plur: 'plurale', pl: 'plurale', masch: 'maschile', femm: 'femminile', m: 'maschile', f: 'femminile', s: 'singolare', p: 'plurale', pers: 'persona', coniug: 'coniugazione' };
+    const norm = x => ' ' + String(x ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[°ºª]/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean).map(t => NM[t] || t).join(' ') + ' ';
+    const ha = (testo, v) => testo.includes(norm(v));
+    let i = 0;
+    const giro = () => {
+      if (i >= lista.length) return fine();
+      const fr = lista[i];
+      p.innerHTML = `<div class="domanda" style="font-size:24px;margin:2px 0 6px">${esc(fr.f)}</div>
+        <div class="istr-an">${esc(g.istruzione || 'Scrivi l\'analisi grammaticale di ogni parola.')} <button class="btn piccolo bianco" id="prom">📋 Promemoria</button></div>
+        <div class="prom-an" hidden>${PROMEMORIA_ANALISI}</div>
+        <div class="analisi">${fr.p.map((u, n) => `<div class="riga-an"><b>${esc(u.w)}</b><input type="text" data-n="${n}" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="che cos'è? (scrivi tutto)" aria-label="${esc(u.w)}"></div>`).join('')}</div>
+        <div class="azioni" style="justify-content:center;margin-top:10px"><button class="btn" id="invia">✔️ Controlla</button></div>`;
+      $('#prom', p).onclick = () => { const b = $('.prom-an', p); b.hidden = !b.hidden; };
+      const campi = [...p.querySelectorAll('.analisi input')]; campi[0]?.focus();
+      campi.forEach((c, n) => c.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (campi[n + 1] || $('#invia', p)).focus(); } });
+      let fatto = false;
+      $('#invia', p).onclick = () => {
+        if (fatto) return;
+        const vuoto = campi.find(c => !c.value.trim());
+        if (vuoto) { vuoto.focus(); vuoto.classList.add('scuoti'); setTimeout(() => vuoto.classList.remove('scuoti'), 400); return; }
+        fatto = true; let giuste = 0;
+        campi.forEach((c, n) => {
+          const u = fr.p[n], testo = norm(c.value), manca = u.t.filter(tr => !tr.some(v => ha(testo, v)));
+          c.disabled = true;
+          if (!manca.length) { giuste++; c.classList.add('giusta'); }
+          else { c.classList.add('sbagliata'); c.parentElement.insertAdjacentHTML('beforeend', `<small class="corr">✔️ ${esc(u.e)}<br>Manca: ${esc(manca.map(tr => tr[0]).join(', '))}</small>`); }
+        });
+        G.punti += giuste * 2;
+        const tutte = giuste === campi.length;
+        if (tutte) bene($('.analisi', p), 10); else { G.errori++; G.serie = 0; suono('ko'); miaDice('sbagliata'); hud(); }
+        avanza(); i++;
+        if (tutte) setTimeout(giro, 1100);
+        else { const b = $('#invia', p); b.disabled = false; b.textContent = 'Avanti ➡️'; b.onclick = () => giro(); }
+      };
+    };
+    giro();
   }
 };
 
@@ -1464,6 +1531,7 @@ function stringi(el) {
 addEventListener('resize', () => { const a = $('#app'); a.querySelectorAll('.saluto h1, .quaderno .etichetta').forEach(t => t.style.fontSize = ''); stringi(a); });
 /* ---------- avvio ---------- */
 $('#navZaino').onclick = () => mostraOrario();
+migraStelle();
 render();
 aggiornaDati();
 document.addEventListener('visibilitychange', () => { if (!document.hidden) aggiornaDati(); else if (cloudT) salvaOnline(false); });

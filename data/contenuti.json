@@ -1,6 +1,6 @@
 {
-  "versione": 23,
-  "aggiornato": "2026-12-12",
+  "versione": 24,
+  "aggiornato": "2026-12-14",
   "materie": {
     "matematica": {
       "nome": "Matematica",
@@ -14474,6 +14474,524 @@
             }
           ],
           "id": "g4"
+        }
+      ]
+    },
+    {
+      "id": "sto-italici-etruschi",
+      "materia": "storia",
+      "titolo": "I popoli italici, i Celti e gli Etruschi",
+      "fonte": "Storia 5, pag. 58-63, 66-67, 70-71",
+      "parole": [
+        "italic",
+        "etrusc",
+        "celti",
+        "villanov"
+      ],
+      "pagine": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        66,
+        67,
+        70,
+        71
+      ],
+      "giochi": [
+        {
+          "tipo": "quiz",
+          "titolo": "I popoli italici",
+          "domande": [
+            {
+              "d": "Intorno al 6000 a.C. da chi era abitata l'Italia?",
+              "r": [
+                "Da popoli nomadi",
+                "Da villaggi stabili",
+                "Dai Romani",
+                "Dai Greci"
+              ]
+            },
+            {
+              "d": "Quando comparvero in Italia i primi villaggi stabili?",
+              "r": [
+                "Intorno al 5000 a.C.",
+                "Intorno al 6000 a.C.",
+                "Intorno al 500 a.C.",
+                "Intorno al 1000 d.C."
+              ]
+            },
+            {
+              "d": "Chi introdusse l'alfabeto e la moneta tra i popoli italici?",
+              "r": [
+                "I Greci e i Fenici",
+                "I Romani",
+                "I Celti",
+                "I Camuni"
+              ]
+            },
+            {
+              "d": "Perché l'Italia attirava altre popolazioni?",
+              "r": [
+                "Per il clima mite e la posizione al centro del Mediterraneo",
+                "Perché non c'erano montagne",
+                "Perché era disabitata",
+                "Perché aveva molti deserti"
+              ]
+            },
+            {
+              "d": "Che cosa ci hanno lasciato i Camuni, che abitavano in Valcamonica?",
+              "r": [
+                "Numerose incisioni rupestri",
+                "Torri di pietra",
+                "Palafitte",
+                "Urne a forma di capanna"
+              ]
+            },
+            {
+              "d": "Che cos'è l'ambra, lavorata dai Veneti?",
+              "r": [
+                "Una resina fossile simile al vetro, di colore giallo dorato",
+                "Un metallo grigio",
+                "Una pietra nera",
+                "Un tipo di ceramica"
+              ]
+            },
+            {
+              "d": "Di che cosa si occupavano i Veneti?",
+              "r": [
+                "Allevavano cavalli e lavoravano bronzo e ambra",
+                "Costruivano nuraghi",
+                "Vivevano su palafitte",
+                "Erano guerrieri venuti dall'Asia"
+              ]
+            },
+            {
+              "d": "Quale popolo si dedicava alla pesca e alla pastorizia e ha lasciato molte stele di pietra?",
+              "r": [
+                "I Liguri",
+                "I Sanniti",
+                "I Sardi",
+                "I Bruzi"
+              ]
+            },
+            {
+              "d": "Che cosa caratterizzava la civiltà delle Terramare, in Emilia?",
+              "r": [
+                "Villaggi su palafitte e agricoltura",
+                "Torri a tronco di cono",
+                "Incisioni sulle rocce",
+                "Navi da guerra"
+              ]
+            },
+            {
+              "d": "Quale popolo italico viveva nel Lazio e più tardi avrebbe fondato Roma?",
+              "r": [
+                "I Latini",
+                "I Sabini",
+                "I Piceni",
+                "I Lucani"
+              ]
+            },
+            {
+              "d": "Chi erano i Sanniti?",
+              "r": [
+                "Abili guerrieri degli Appennini, nemici temibili per i Romani",
+                "Pescatori della Liguria",
+                "Costruttori di nuraghi",
+                "Commercianti fenici"
+              ]
+            },
+            {
+              "d": "Che cosa sono i nuraghi costruiti dai Sardi?",
+              "r": [
+                "Torri in pietra a tronco di cono, per difesa e culto",
+                "Tombe a pozzo",
+                "Tempi greci",
+                "Palafitte sul mare"
+              ]
+            },
+            {
+              "d": "Che cosa è il villaggio di Barumini, in Sardegna?",
+              "r": [
+                "Il villaggio nuragico più grande e meglio conservato, patrimonio UNESCO dal 1997",
+                "Una colonia greca",
+                "Un parco con 300 000 incisioni",
+                "Una città etrusca"
+              ]
+            },
+            {
+              "d": "Quali erano le popolazioni che abitavano in Calabria?",
+              "r": [
+                "Lucani, Itali e Bruzi",
+                "Messapi e Japigi",
+                "Sicani e Siculi",
+                "Piceni e Umbri"
+              ]
+            }
+          ],
+          "id": "g0"
+        },
+        {
+          "tipo": "quiz",
+          "titolo": "Celti e Villanoviani",
+          "domande": [
+            {
+              "d": "Da dove era originario il popolo dei Celti?",
+              "r": [
+                "Dalle steppe dell'Asia",
+                "Dalla Sardegna",
+                "Dalla Grecia",
+                "Dall'Africa"
+              ]
+            },
+            {
+              "d": "Dove si stabilirono alcune comunità celtiche intorno al VI secolo a.C.?",
+              "r": [
+                "Nella Pianura Padana",
+                "In Sicilia",
+                "In Puglia",
+                "In Sardegna"
+              ]
+            },
+            {
+              "d": "Chi erano i druidi?",
+              "r": [
+                "Sacerdoti e giudici, i saggi dei Celti",
+                "Guerrieri a cavallo",
+                "Artigiani dell'ambra",
+                "Re delle tribù"
+              ]
+            },
+            {
+              "d": "Chi era a capo di ogni tribù celtica?",
+              "r": [
+                "Un re affiancato dai druidi",
+                "Un lucumone",
+                "Un console",
+                "Un tiranno"
+              ]
+            },
+            {
+              "d": "Perché i Celti non costruirono templi in onore degli dèi?",
+              "r": [
+                "Perché consideravano sacri fiumi, laghi e foreste",
+                "Perché non avevano dèi",
+                "Perché non sapevano costruire",
+                "Perché vivevano in tende"
+              ]
+            },
+            {
+              "d": "Che cosa significa che i Celti erano politeisti?",
+              "r": [
+                "Veneravano molte divinità, soprattutto le forze della natura",
+                "Credevano in un solo dio",
+                "Non credevano in nessun dio",
+                "Veneravano solo i re"
+              ]
+            },
+            {
+              "d": "Com'erano le case dei Celti?",
+              "r": [
+                "Circolari, di una sola stanza, con il fuoco al centro",
+                "Quadrate con un cortile",
+                "Torri di pietra",
+                "Palafitte su più piani"
+              ]
+            },
+            {
+              "d": "Che cosa succedeva a chi non rispettava le decisioni dei druidi?",
+              "r": [
+                "Veniva allontanato dalla tribù",
+                "Veniva messo in prigione",
+                "Diventava re",
+                "Pagava una moneta"
+              ]
+            },
+            {
+              "d": "Che cosa lavoravano i Celti per realizzare armi e gioielli?",
+              "r": [
+                "Metalli e ambra",
+                "Solo legno",
+                "Solo ceramica",
+                "Solo vetro"
+              ]
+            },
+            {
+              "d": "Che cosa fecero i Villanoviani con i corpi dei defunti?",
+              "r": [
+                "Li cremavano e conservavano le ceneri in urne",
+                "Li lasciavano sulle rocce",
+                "Li mettevano nelle piramidi",
+                "Li seppellivano nei nuraghi"
+              ]
+            },
+            {
+              "d": "Perché la civiltà si chiama \"villanoviana\"?",
+              "r": [
+                "Perché uno dei più antichi insediamenti fu trovato a Villanova, vicino a Bologna",
+                "Perché viveva nei villaggi nuovi",
+                "Perché fondò la città di Villanova in Sardegna",
+                "Perché i suoi abitanti erano contadini"
+              ]
+            },
+            {
+              "d": "Come erano fatte le urne dei Villanoviani?",
+              "r": [
+                "Un grosso vaso chiuso da un elmo per gli uomini e da una ciotola per le donne",
+                "Una capanna di legno chiusa da un tetto di paglia",
+                "Una statua di pietra",
+                "Una piccola barca"
+              ]
+            },
+            {
+              "d": "Dove venivano poste le urne dei Villanoviani?",
+              "r": [
+                "In tombe a pozzo, in necropoli fuori dal villaggio",
+                "Dentro le case",
+                "Sulle cime dei monti",
+                "In mare"
+              ]
+            },
+            {
+              "d": "Che cosa impararono i Villanoviani dai Greci?",
+              "r": [
+                "L'uso del tornio per fare i vasi",
+                "A usare le palafitte",
+                "A costruire archi",
+                "A scrivere sulle stele"
+              ]
+            },
+            {
+              "d": "In quale zona vissero i Villanoviani, dove poi fiorì la civiltà etrusca?",
+              "r": [
+                "Tra il fiume Arno e il fiume Tevere",
+                "Tra Po e Adige",
+                "Tra Alpi e Po",
+                "Nella valle dell'Oglio"
+              ]
+            }
+          ],
+          "id": "g1"
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Gli Etruschi: lavoro e governo",
+          "domande": [
+            {
+              "d": "Come si chiama la tecnica con cui gli orafi etruschi saldavano minuscole sfere d'oro?",
+              "r": [
+                "granulazione"
+              ]
+            },
+            {
+              "d": "Con quali sottilissimi fili d'oro gli orafi etruschi facevano i gioielli? Come si chiamano questi gioielli?",
+              "r": [
+                "filigrana d'oro",
+                "filigrana"
+              ]
+            },
+            {
+              "d": "Come si chiama la ceramica nera e splendente inventata dagli Etruschi?",
+              "r": [
+                "bucchero"
+              ]
+            },
+            {
+              "d": "Che cosa fecero gli Etruschi alle paludi per coltivare i campi?",
+              "r": [
+                "le prosciugarono",
+                "prosciugarono",
+                "prosciugamento",
+                "bonifica"
+              ]
+            },
+            {
+              "d": "Oltre a oro e argento, quale metallo lavoravano gli Etruschi?",
+              "r": [
+                "ferro"
+              ]
+            },
+            {
+              "d": "Oltre a cereali e viti, quale pianta coltivavano gli Etruschi?",
+              "r": [
+                "ulivi",
+                "ulivo",
+                "olivi",
+                "olivo",
+                "olive"
+              ]
+            },
+            {
+              "d": "Che tipo di commercio praticavano gli Etruschi?",
+              "r": [
+                "via mare",
+                "commercio via mare",
+                "marittimo",
+                "per mare"
+              ]
+            },
+            {
+              "d": "In quale città si trova la tomba con gli affreschi di caccia e pesca?",
+              "r": [
+                "Tarquinia"
+              ]
+            },
+            {
+              "d": "Come si chiama l'alleanza economica e militare di dodici città etrusche?",
+              "r": [
+                "Lega Etrusca",
+                "lega"
+              ]
+            },
+            {
+              "d": "Come si chiamava il re di ogni città etrusca?",
+              "r": [
+                "lucumone"
+              ]
+            },
+            {
+              "d": "Su quale lago si riunivano le città della Lega per celebrare riti e giochi?",
+              "r": [
+                "Lago di Bolsena",
+                "Bolsena"
+              ]
+            },
+            {
+              "d": "Come si chiamavano i membri delle famiglie ricche che possedevano le terre?",
+              "r": [
+                "aristocratici",
+                "aristocratico"
+              ]
+            },
+            {
+              "d": "Oltre che capo militare, che altro era il lucumone?",
+              "r": [
+                "capo religioso",
+                "religioso"
+              ]
+            },
+            {
+              "d": "Qual era la classe sociale più bassa nella società etrusca?",
+              "r": [
+                "schiavi",
+                "gli schiavi"
+              ]
+            }
+          ],
+          "id": "g2"
+        },
+        {
+          "tipo": "scrivi",
+          "titolo": "Le città e la vita degli Etruschi",
+          "domande": [
+            {
+              "d": "Come si chiama la parte alta della città etrusca dove sorgevano i templi?",
+              "r": [
+                "acropoli"
+              ]
+            },
+            {
+              "d": "Com'erano le porte d'ingresso alle città etrusche?",
+              "r": [
+                "ad arco",
+                "arco"
+              ]
+            },
+            {
+              "d": "Come si chiama la pietra a forma di cuneo al centro dell'arco?",
+              "r": [
+                "chiave di volta"
+              ]
+            },
+            {
+              "d": "Dove si raccoglieva l'acqua piovana nelle città etrusche?",
+              "r": [
+                "cisterne",
+                "nelle cisterne",
+                "cisterna"
+              ]
+            },
+            {
+              "d": "In che modo si intersecavano le strade etrusche?",
+              "r": [
+                "ad angolo retto",
+                "angolo retto"
+              ]
+            },
+            {
+              "d": "Di quali materiali erano fatte le case etrusche, oltre all'argilla?",
+              "r": [
+                "legno"
+              ]
+            },
+            {
+              "d": "Di che materiale erano le fondamenta delle case etrusche?",
+              "r": [
+                "pietra"
+              ]
+            },
+            {
+              "d": "Con che cosa erano realizzate le mura che difendevano le città?",
+              "r": [
+                "blocchi di pietra",
+                "pietra",
+                "pietre",
+                "blocchi di pietra sovrapposti"
+              ]
+            },
+            {
+              "d": "Vicino a quale elemento naturale sorgevano spesso le città etrusche, sulle alture?",
+              "r": [
+                "mare",
+                "il mare"
+              ]
+            },
+            {
+              "d": "Quale tra queste città è etrusca: Tarquinia, Cerveteri, Veio, Vulci, Volterra e ...?",
+              "r": [
+                "Populonia"
+              ]
+            },
+            {
+              "d": "In quale città umbra si trova un famoso arco etrusco?",
+              "r": [
+                "Perugia"
+              ]
+            },
+            {
+              "d": "Come sarà chiamato in epoca romana il mantello etrusco appoggiato a una spalla?",
+              "r": [
+                "toga"
+              ]
+            },
+            {
+              "d": "Che cosa portavano ai piedi uomini e donne etruschi?",
+              "r": [
+                "sandali",
+                "sandali in cuoio",
+                "i sandali"
+              ]
+            },
+            {
+              "d": "Oltre ai flauti, quale strumento suonavano nei banchetti?",
+              "r": [
+                "arpe",
+                "arpa",
+                "l'arpa"
+              ]
+            },
+            {
+              "d": "Nei dipinti etruschi come viene sempre rappresentata la coppia degli sposi?",
+              "r": [
+                "unita",
+                "insieme"
+              ]
+            }
+          ],
+          "id": "g3"
         }
       ]
     }
